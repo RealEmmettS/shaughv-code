@@ -50,8 +50,7 @@ The same `SKILL.md` is hosted at [the standalone CDN download](https://cdn.shaug
 Save it as `shaughv-cdn/SKILL.md` inside your agent's skill directory; no other
 plugin files are needed. The [Quickstart install card](https://cdn.shaughv.com/quickstart#install-the-cdn-skill) has commands for Codex, Claude Code, Cursor, and Grok Build, a downloadable `.skill` package, and update instructions.
 The maintained source is `skills/shaughv-cdn/SKILL.md` in this repository.
-Refresh a skills-only global installation with `npx skills update shaughv-cdn -g -y`;
-for a manual download, replace that file with the latest download.
+To refresh the standalone skill, rerun your selected agent’s install command at the same scope. This also updates harness-specific copies on Windows. For a manual installation, replace the file with the latest download.
 
 ## Update
 
