@@ -111,7 +111,7 @@ controls, rows keep even gaps and content still lines up with its heading.
    existing site.
 2. Read [the type guide](references/fonts.md). Resolve `fonts.all.defaults`
    for sans, monospace and serif. Makira and Geist Mono can each serve display,
-   UI or body text. Geist Serif is the default serif. For websites, load the selected family
+   UI or body text. The [approved pairing](https://cdn.shaughv.com/fonts#makira-headings-and-geist-sans-body) uses Makira for titles and headings with Geist Sans for body text. Geist Mono is optional for buttons and interactive elements in any pairing when it fits the project. Read the live typography guidance for other combinations. Geist Serif is the default serif. For websites, load the selected family
    through its current catalog stylesheet. SHAUGHV can bundle Makira in its mobile
    apps for offline use. For bundling, preloads or downloads, select the exact
    face and format from the live family metadata.

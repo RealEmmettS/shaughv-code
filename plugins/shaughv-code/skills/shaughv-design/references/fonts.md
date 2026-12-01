@@ -11,6 +11,8 @@ When updating an existing site, keep its deliberate type choices unless the
 task calls for a change. Installing the paired footer alone does not require
 replacing the site's typography.
 
+One approved combination uses Makira titles and headings with Geist Sans body text. Load Geist Sans separately and use its CSS family name `"Geist"`. Across pairings, choose Geist Mono for buttons and other interactive elements when it suits the design system. The [live font guide](https://cdn.shaughv.com/fonts#makira-headings-and-geist-sans-body) includes the stylesheets and an example.
+
 ## Current family choices
 
 Use `shaughv-cdn` to fetch `/agents` and `/tree.json` before online integration.

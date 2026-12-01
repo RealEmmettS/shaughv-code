@@ -1,5 +1,11 @@
 # Human Changelog
 
+## Ask your agent about the CDN
+
+### Improved
+- Ask how to use a font, component, or download and your agent can explain it with an example and a link to the current guide. Newly published pages are available the next time you ask.
+- You can pair Makira headings with Geist Sans paragraphs and use Geist Mono on buttons when it fits your design.
+
 ## Makira in SHAUGHV apps
 
 ### Fixed

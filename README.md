@@ -48,8 +48,7 @@ npx skills add RealEmmettS/shaughv-code --skill shaughv-cdn -g
 
 The same `SKILL.md` is hosted at [the standalone CDN download](https://cdn.shaughv.com/skills/shaughv-cdn/SKILL.md).
 Save it as `shaughv-cdn/SKILL.md` inside your agent's skill directory; no other
-plugin files are needed. The [CDN Quickstart](https://cdn.shaughv.com/quickstart)
-explains installation, updates, and the separate live guide and docs skill.
+plugin files are needed. The [Quickstart install card](https://cdn.shaughv.com/quickstart#install-the-cdn-skill) has commands for Codex, Claude Code, Cursor, and Grok Build, a downloadable `.skill` package, and update instructions.
 The maintained source is `skills/shaughv-cdn/SKILL.md` in this repository.
 Refresh a skills-only global installation with `npx skills update shaughv-cdn -g -y`;
 for a manual download, replace that file with the latest download.

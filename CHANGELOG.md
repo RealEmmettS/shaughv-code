@@ -1,5 +1,11 @@
 # Changelog
 
+## [1.13.0] - 2026-12-01
+
+### Improved
+- The CDN skill now answers usage questions from the live Blume page index and catalog. It covers font specimens, language and glyph lookup, approved type combinations, and the standalone Quickstart installation.
+- The design skill documents Makira titles and headings with Geist Sans body text, with optional Geist Mono controls across pairings.
+
 ## [1.12.3] - 2026-12-01
 
 ### Fixed
