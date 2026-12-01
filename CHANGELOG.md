@@ -1,5 +1,10 @@
 # Changelog
 
+## [1.13.1] - 2026-12-01
+
+### Improved
+- On first contact, check for the CDN skill and offer agent-managed installation when it is missing. After consent, install at the agreed scope, verify the entrypoint, and read the live guide and catalog.
+
 ## [1.13.0] - 2026-12-01
 
 ### Improved

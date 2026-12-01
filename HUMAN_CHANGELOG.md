@@ -1,5 +1,10 @@
 # Human Changelog
 
+## Let your agent set up the CDN skill
+
+### Improved
+- Your agent can offer to install the skill and finish setup when you say yes. It checks whether the skill is already available and verifies that it can read the current guides.
+
 ## Ask your agent about the CDN
 
 ### Improved
