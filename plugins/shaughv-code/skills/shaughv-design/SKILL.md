@@ -111,9 +111,10 @@ controls, rows keep even gaps and content still lines up with its heading.
    existing site.
 2. Read [the type guide](references/fonts.md). Resolve `fonts.all.defaults`
    for sans, monospace and serif. Makira and Geist Mono can each serve display,
-   UI or body text. Geist Serif is the default serif. Load the selected family
-   through its current catalog stylesheet. For a direct preload or download
-   use the exact face and format listed in the live family metadata.
+   UI or body text. Geist Serif is the default serif. For websites, load the selected family
+   through its current catalog stylesheet. SHAUGHV can bundle Makira in its mobile
+   apps for offline use. For bundling, preloads or downloads, select the exact
+   face and format from the live family metadata.
 3. Use [the brand mark guide](BRANDMARK.md) for logos. The hosted animated mark
    uses the shared stylesheet and one script per page. Allow at least 64px on
    both axes for animation and respect reduced motion. For fixed exports use

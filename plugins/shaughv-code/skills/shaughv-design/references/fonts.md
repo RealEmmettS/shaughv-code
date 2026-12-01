@@ -122,8 +122,9 @@ static Paper Mono faces.
 ## Rights and source integrity
 
 Paper Mono and the Geist families use SIL OFL 1.1 with their copyright notices. Preserve
-them when copying its static or variable files. Makira is licensed for
-authorized SHAUGHV use; a public URL does not grant general redistribution.
+them when copying its static or variable files. SHAUGHV’s Makira license covers web hosting and bundling the font in its apps,
+including mobile apps for offline use. Preserve its embedded notices. Third parties
+need their own permission to redistribute the font files.
 Gail Rock and the optional families retain their own ownership and license
 metadata. Do not invent an open license or add new font binaries to public
 repositories just because the CDN serves them. Prefer hosted stylesheets.

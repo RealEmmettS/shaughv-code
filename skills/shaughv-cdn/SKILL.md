@@ -87,8 +87,11 @@ JSON. Follow newly listed pages too. Look up actual imports in the asset tree.
   Use the current hosted stylesheet for website defaults; bundled design-kit
   font files do not establish the current CDN release.
 - Preserve `crossorigin` on cross-origin font preloads.
-- Link to CDN-hosted assets. Do not mirror licensed or brand-owned files unless
-  the user explicitly authorizes redistribution.
+- SHAUGHV is licensed to bundle Makira in its apps, including mobile apps for
+  offline use. Select the required faces from `fonts.makira.details.faces` and
+  preserve their embedded notices. See `fonts.makira.details.license` for scope.
+  Link to CDN assets on websites. Mirror licensed files or brand artwork only
+  with explicit authorization for that use.
 
 Walk `tree` recursively for the complete file list. An object with `url` is a file leaf. Read its `type`, `bytes`, `kind` and optional `embed`. Use the entry for the exact variant required. Read `usage.cors` and the resource’s notices before reusing a download.
 

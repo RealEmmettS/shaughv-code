@@ -1,5 +1,10 @@
 # Changelog
 
+## [1.12.3] - 2026-12-01
+
+### Fixed
+- Clarify in the CDN and design skills that SHAUGHV’s Makira license covers bundling the font in its mobile apps for offline use. Point agents to the catalog for the current faces and license scope.
+
 ## [1.12.2] - 2026-11-25
 
 ### Improved

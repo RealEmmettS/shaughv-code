@@ -1,5 +1,10 @@
 # Human Changelog
 
+## Makira in SHAUGHV apps
+
+### Fixed
+- The guides now explain that SHAUGHV can ship Makira inside its mobile apps so text can use the font offline.
+
 ## Compare choices at a glance
 
 ### Improved
