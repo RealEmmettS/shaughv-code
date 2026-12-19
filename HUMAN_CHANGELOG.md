@@ -1,5 +1,11 @@
 # Human Changelog
 
+## Make the hand meet the key
+
+### Improved
+- Follow the print shop from a still picture to a working scene. The guide shows how to separate the fingers, fill the spaces behind them and make each letter appear when the key goes down.
+- See how a single engraved hand can bend and tap a name, and where to download either Nano Banana tool.
+
 ## Give each site a response of its own
 
 ### Added

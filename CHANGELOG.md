@@ -1,5 +1,11 @@
 # Changelog
 
+## [1.14.1] - 2026-12-19
+
+### Improved
+- Expanded `shaughv-cdn` and `shaughv-design` with examples of Nano Banana SVG masks, registered texture and repair layers, joint pivots and contact-driven motion. The portfolio hand demonstrates CSS clips of one PNG engraving.
+- Linked the CDN extraction guide and documented bundle lookup by skill ID, download URL and digest for both Nano Banana tools.
+
 ## [1.14.0] - 2026-12-19
 
 ### Added

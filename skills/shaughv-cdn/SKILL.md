@@ -1,6 +1,6 @@
 ---
 name: shaughv-cdn
-description: Answer questions about the SHAUGHV CDN and integrate its fonts, approved typography pairings, brand art, palettes, cursor, dropdowns, ambient backgrounds, motion, footers and other hosted resources. Apply the CDN motion and interaction standard to responsive animation, scroll storytelling and parallax. Find optional Nano Banana workflows on the CDN. Use for cdn.shaughv.com or cdn.emmetts.dev links, Blume documentation, installation, examples, licensing, asset discovery, and troubleshooting. Consult the live guides and catalog for current instructions.
+description: Answer questions about the SHAUGHV CDN and integrate its fonts, approved typography pairings, brand art, palettes, cursor, dropdowns, ambient backgrounds, motion, footers and other hosted resources. Apply the CDN motion and interaction standard to responsive animation, scroll storytelling, parallax, extraction, rigging and puppeteering. Find optional Nano Banana workflows on the CDN. Use for cdn.shaughv.com or cdn.emmetts.dev links, Blume documentation, installation, examples, licensing, asset discovery, and troubleshooting. Consult the live guides and catalog for current instructions.
 ---
 
 # Use the SHAUGHV CDN
@@ -70,6 +70,30 @@ optional production tools. Use the [skills catalog](https://cdn.shaughv.com/reco
 for the matching ID, current download, digest, dependencies and setup notes.
 Follow the approval process below. Keep credentials and generation calls out
 of the delivered site. Keep official marks, live type and real UI intact.
+
+### Extract and animate a character or prop
+
+Read [Extraction, rigging and puppeteering](https://cdn.shaughv.com/motion-and-interaction#extraction-rigging-and-puppeteering).
+For downloads, look up `nano-banana` and `nano-banana-parallax` in the catalog
+and offer each entry’s current `download_url` with its digest. The
+[picker](https://cdn.shaughv.com/recommended-skills) also lists setup options.
+
+1. Preserve a complete still. At [Shaughv’s desk](https://shaughv.com/),
+   Nano Banana SVG traces define the fingers and key tops. Use those outlines
+   to cut shaded pixels from the art. Record each piece’s crop, original
+   position and joint pins in a common coordinate system.
+2. Move the piece aside. Paint what it uncovered on a separate layer aligned
+   with the still. The printmaker’s shirt, far arm, board and bare handle
+   need this repair so the moving hand leaves no hole or duplicate behind.
+3. Pivot solid pieces around their pins, overlap the joins and drive both
+   sides of a contact from one event. Depress the key and type on screen
+   when the fingertip lands. Separate paper only after the blade crosses it.
+   Check the reach, contact, release and return in slow motion.
+
+For a simpler rig, [Emmett’s pointing hand](https://emmettshaughnessy.com/)
+uses three overlapping CSS clips of one PNG engraving. The wrist, finger and
+tip rotate around separate origins. Use that approach when a small bend
+can stay within the overlap.
 
 ## Apply the current guidelines
 
