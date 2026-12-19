@@ -1,6 +1,6 @@
 ---
 name: shaughv-design
-description: Design and implement SHAUGHV-branded websites, app screens, footers and visual assets for a specific project. Explore the live CDN’s typography, palettes, artwork, component previews and recommendations, then apply them to the project’s framework, layout, navigation and accessible interaction states. Use for responsive animation, interactive illustrations, scroll storytelling, parallax, paired logos, live or fixed footer styles, the animated mark, loader, cursor, frosted dropdowns, optional ambient motion and project-specific visual or UX refinements.
+description: Design and implement SHAUGHV-branded websites, app screens, footers and visual assets for a specific project. Explore the live CDN’s typography, palettes, artwork, component previews and recommendations, then apply them to the project’s framework, layout, navigation and accessible interaction states. Use the interactive motion studies to recreate a behavior or invent a new one. Use for responsive animation, interactive illustrations, scroll storytelling, parallax, paired logos, live or fixed footer styles, the animated mark, loader, cursor, frosted dropdowns, optional ambient motion and project-specific visual or UX refinements.
 ---
 
 # SHAUGHV Design Skill
@@ -86,6 +86,26 @@ to explain the project.
   still, trace moving parts, repair exposed surfaces in place and bind each
   contact to its visible result. Find the optional Nano Banana and Nano Banana
   Parallax [downloads](https://cdn.shaughv.com/recommended-skills) by name.
+
+### Adapt a motion study
+
+Find [Motion studies](https://cdn.shaughv.com/motion-studies) through
+`usage.documentation.motion_studies`. Read [How to use a study](https://cdn.shaughv.com/motion-studies#how-to-use-a-study)
+and the chosen example’s instructions. Switch labels on to follow the parts
+and off to judge the result. Include the study link when explaining the work.
+
+Identify the action and the relationship it demonstrates. For example,
+hovering or focusing a project row animates that project’s print. A music
+library could use the selected track’s ID to highlight its waveform and
+show its duration. Keep the title, waveform and time on the same track when
+selection changes quickly. Skip stale callbacks from the previous selection.
+
+Start with useful HTML and a still state. Add the input, a bounded state
+change and one response before adding secondary motion. Choose the subject’s
+own materials, proportions, timing and range of travel. Test the limits,
+reverse the action halfway through and resize while active. Check keyboard
+focus, touch, reduced motion, missing artwork and a cold page load against
+the same expected result. Review the clip with labels hidden.
 
 ### Visible choices and optional details
 
