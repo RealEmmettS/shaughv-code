@@ -81,8 +81,11 @@ to explain the project.
   poster, copy and working links before scripts run or if images fail.
 - Plan joint limits, contact points and layer order. Reverse a scroll sequence
   from its current position and ease an interrupted gesture from the current pose.
-  See [the production and review checklist](README.md#animation-and-motion) for
-  optional Nano Banana workflows, performance checks and examples.
+  For puppeteering, read [the extraction and rigging guide](https://cdn.shaughv.com/motion-and-interaction#extraction-rigging-and-puppeteering)
+  and [the production checklist](README.md#animation-and-motion). Keep a full
+  still, trace moving parts, repair exposed surfaces in place and bind each
+  contact to its visible result. Find the optional Nano Banana and Nano Banana
+  Parallax [downloads](https://cdn.shaughv.com/recommended-skills) by name.
 
 ### Visible choices and optional details
 

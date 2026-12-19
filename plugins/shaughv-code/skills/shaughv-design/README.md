@@ -210,8 +210,37 @@ the prop. Limit reach and return to a natural pose if a target moves behind
 the figure. Synchronize the response, such as a key sinking under a finger.
 Let keyboard focus and taps expose the same content as hover.
 
+**Extract, rig and puppeteer.** Follow the [worked examples](https://cdn.shaughv.com/motion-and-interaction#extraction-rigging-and-puppeteering)
+for the relevant material. Keep the reference artwork and editable masks
+together so another artist can adjust the movement.
+
+1. Start from a complete still. The desk scene uses Nano Banana SVG traces
+   around the key tops and digits. Cut the shaded artwork with the paths.
+   Pack the pieces into an image atlas, recording each source rectangle,
+   scale and original placement. Measure fingertip, knuckle, wrist and key
+   positions in the same scene coordinates. Reassemble the resting pose over
+   the still to catch drift before animating.
+2. Hide each moving piece in turn and fill the area it reveals. Align each
+   repair layer with the original crop. For the printmaker this exposed the
+   shirt, far arm, cutting board and walnut grip. Keep a patch behind the
+   elbow and a sleeve edge above the upper arm to cover rotating joins.
+3. Drive a movement from its contact. Lower the fingertip and keycap together
+   and enter the character at the instant of contact. For a cutter, move
+   the handle around a fixed bearing, constrain the hand to its grip and
+   separate the sheet only when the blade covers both margins. Transfer the
+   hand to the paper corner, keep the grip clean while exposed and track the
+   same print until it rests on the stack.
+4. For a small gesture, use the portfolio hand as a simpler example. Three
+   copies of a single PNG engraving share the original alignment. Overlapping
+   CSS clips isolate the wrist, finger and fingertip. Set their transform
+   origins at the joints, nest the tip under the finger and check that the
+   tap still lands on the intended letter after the mobile layout rotates.
+
 **Choose tools when they help.** Both skills below are optional. Get the
 current download, digest, setup and scope instructions from the [catalog](https://cdn.shaughv.com/recommended-skills/catalog.json).
+Use `download_url` for the bundle matching each ID, `nano-banana` or
+`nano-banana-parallax`. The [download table](https://cdn.shaughv.com/recommended-skills)
+links the instructions separately.
 Check existing installations. Confirm the chosen agent, scope and exact
 changes before installing or updating. Obtain approval for separate setup
 and paid generation. Keep credentials, generation calls and raw intermediates
