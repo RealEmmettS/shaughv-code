@@ -1,5 +1,11 @@
 # Changelog
 
+## [1.15.0] - 2026-12-19
+
+### Added
+- Both `shaughv-cdn` and `shaughv-design` now discover Motion studies through `usage.documentation.motion_studies`. The guides cover inspecting labelled examples, reproducing their behavior and adapting the interaction to a different subject.
+- Added trail and music examples with checks for synchronized state, interrupted input, responsive layouts and accessible fallbacks.
+
 ## [1.14.1] - 2026-12-19
 
 ### Improved

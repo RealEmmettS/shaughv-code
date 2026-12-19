@@ -1,5 +1,11 @@
 # Human Changelog
 
+## Build a new interaction from a working example
+
+### Added
+- Your agent can turn labels on to study how the moving parts fit together, then turn them off to see what a visitor would understand.
+- See how a drawing that follows your scroll could become a trail map, or how a project preview could help you browse music. Both examples include checks for what happens when you change direction or select something else.
+
 ## Make the hand meet the key
 
 ### Improved

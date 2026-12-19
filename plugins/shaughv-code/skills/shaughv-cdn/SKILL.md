@@ -1,6 +1,6 @@
 ---
 name: shaughv-cdn
-description: Answer questions about the SHAUGHV CDN and integrate its fonts, approved typography pairings, brand art, palettes, cursor, dropdowns, ambient backgrounds, motion, footers and other hosted resources. Apply the CDN motion and interaction standard to responsive animation, scroll storytelling, parallax, extraction, rigging and puppeteering. Find optional Nano Banana workflows on the CDN. Use for cdn.shaughv.com or cdn.emmetts.dev links, Blume documentation, installation, examples, licensing, asset discovery, and troubleshooting. Consult the live guides and catalog for current instructions.
+description: Answer questions about the SHAUGHV CDN and integrate its fonts, approved typography pairings, brand art, palettes, cursor, dropdowns, ambient backgrounds, motion, footers and other hosted resources. Use the interactive motion studies to explain how a site responds and adapt that behavior for a new project. Apply the CDN standard to responsive animation, scroll storytelling, parallax, extraction, rigging and puppeteering. Find optional Nano Banana workflows on the CDN. Use for cdn.shaughv.com or cdn.emmetts.dev links, Blume documentation, installation, examples, licensing, asset discovery, and troubleshooting. Consult the live guides and catalog for current instructions.
 ---
 
 # Use the SHAUGHV CDN
@@ -70,6 +70,30 @@ optional production tools. Use the [skills catalog](https://cdn.shaughv.com/reco
 for the matching ID, current download, digest, dependencies and setup notes.
 Follow the approval process below. Keep credentials and generation calls out
 of the delivered site. Keep official marks, live type and real UI intact.
+
+### Recreate a behavior from a motion study
+
+Follow `usage.documentation.motion_studies` to [Motion studies](https://cdn.shaughv.com/motion-studies).
+Read [How to use a study](https://cdn.shaughv.com/motion-studies#how-to-use-a-study)
+and the individual study’s instructions. Choose the example by what the
+visitor controls. Try it with labels on, then turn them off to judge whether
+the effect explains itself. If only the written guide is available, identify
+which behavior still needs a live check.
+
+1. For a walkthrough, name the study and link to it. Explain the trigger,
+   the changing value, the visible response and the rule that keeps the
+   pieces together. Distinguish what you observed from how you would build it.
+2. To implement it, reproduce the smallest working action with real content.
+   Use one state value to drive related outputs. Define its limits and what
+   happens on release, reversal, resize and a second input during playback.
+3. To invent a variation, keep the relationship and choose a new subject.
+   The print shop’s reversible drawing could become a trail guide. As a
+   visitor changes distance, reveal the route to that point and update
+   the elevation label from the same distance. Use actual route data.
+4. Verify the first, middle and last states in both directions. Stop halfway
+   and change the input. Confirm that touch and keyboard reach the same
+   results, reduced motion shows the selected state immediately and a
+   useful static view survives missing assets or scripts.
 
 ### Extract and animate a character or prop
 
