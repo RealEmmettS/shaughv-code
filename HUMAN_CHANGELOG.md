@@ -1,5 +1,14 @@
 # Human Changelog
 
+## Give each site a response of its own
+
+### Added
+- Your agent can plan how a page responds when you change a setting, scroll back or interrupt a gesture. It checks the result on a phone, with a keyboard and with less motion.
+- For illustrated stories, the guides show when Nano Banana can help separate artwork into layers and how Nano Banana Parallax can help those layers move together.
+
+### Improved
+- The guides keep the site’s own lettering and controls intact when borrowing ideas from earlier designs.
+
 ## Let your agent set up the CDN skill
 
 ### Improved

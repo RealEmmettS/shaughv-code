@@ -1,6 +1,6 @@
 ---
 name: shaughv-design
-description: Design and implement SHAUGHV-branded websites, app screens, footers and visual assets for a specific project. Explore the live CDN’s typography, palettes, artwork, component previews and recommendations, then apply them to the project’s framework, layout, navigation and accessible interaction states. Use for paired logos, live or fixed footer styles, the animated mark, loader, cursor, frosted dropdowns, optional ambient motion and project-specific visual or UX refinements.
+description: Design and implement SHAUGHV-branded websites, app screens, footers and visual assets for a specific project. Explore the live CDN’s typography, palettes, artwork, component previews and recommendations, then apply them to the project’s framework, layout, navigation and accessible interaction states. Use for responsive animation, interactive illustrations, scroll storytelling, parallax, paired logos, live or fixed footer styles, the animated mark, loader, cursor, frosted dropdowns, optional ambient motion and project-specific visual or UX refinements.
 ---
 
 # SHAUGHV Design Skill
@@ -55,14 +55,34 @@ on the active field, the available choices and clear save feedback. Use the
 project's existing layout for both cases. Translate the selected references
 into that project's layout component, theme tokens, control states and footer.
 
-Give motion a specific job. A magnetic outline previews the clickable area. A
-frosted select can track keyboard focus as the visitor moves through options.
-The field ripple settles on focus and the typing caret follows insertion. Use
-the hosted behaviors so these small interactions feel related. For a playful
-moment, try the brand reveal in a hero or a bounded ambient field in an empty
-part of the layout. Preview it with the real text and controls. Keep decoration
-out of the reading path, retain feedback on touch, and make reduced motion
-communicate the same state immediately.
+### Build a distinctive interaction
+
+Use the [motion and interaction standard](https://cdn.shaughv.com/motion-and-interaction)
+from `usage.documentation.motion_and_interaction` and
+`usage.site_defaults.motion_and_interaction`. The live CDN takes precedence
+over kit examples and optional production workflows. Retain the hosted cursor,
+selects and paired footer. Keep the [mark and loader](https://cdn.shaughv.com/motion)
+faithful to their own specifications.
+
+Give each site at least one response specific to its purpose. Describe the
+visitor’s action, the first visible feedback, the result and how to reverse or
+interrupt it. A story might draw itself as the reader scrolls. An editor might
+show the exact output under the current settings. Keep essential actions
+available throughout. Generic reveals and the shared controls alone do little
+to explain the project.
+
+- Study how [Shaughv](https://shaughv.com/) connects fingers, keys and screen
+  content, and how [Emmett’s portfolio](https://emmettshaughnessy.com/) uses an
+  engraved hand to invite interaction with the name. Choose an equivalent detail
+  rooted in this project. Let new input take over from idle motion immediately.
+- Sketch both phone and desktop states. Preserve the useful result for touch
+  and keyboard. Keep controls semantic, text selectable and focus visible.
+  Remove travel and idle loops under reduced motion. Provide an informative
+  poster, copy and working links before scripts run or if images fail.
+- Plan joint limits, contact points and layer order. Reverse a scroll sequence
+  from its current position and ease an interrupted gesture from the current pose.
+  See [the production and review checklist](README.md#animation-and-motion) for
+  optional Nano Banana workflows, performance checks and examples.
 
 ### Visible choices and optional details
 
@@ -141,14 +161,14 @@ controls, rows keep even gaps and content still lines up with its heading.
    consult the closer UI kit. Keep production components in the project's
    framework and use its existing conventions for layout and navigation.
 
-## Content rules you must follow
+## Write for the destination
 
-- **Pronouns:** first person singular (`I`, `my`). Never "we".
-- **Casing:** UPPERCASE for headlines, nav, buttons, labels, eyebrows. Sentence case for body. Apply via CSS, not source.
-- **No emoji.** Ever.
-- **Iconography:** Lucide (line icons) for UI; the SHAUGHV mark from `assets/` for brand presence. Never draw your own SVG icons.
-- **Punctuation:** em-dashes with hair spaces; `/` as a glyph separator (often coloured sage); `◆` as the only Unicode "icon" allowed (used as a marquee separator).
-- **Tone:** confident, dry, slightly understated. Opening-title-sequence energy, not startup-dashboard.
+Use first person singular for Emmett’s work. Keep prose in sentence case,
+short and concrete, with room for dry humor. Avoid emoji and unconfirmed
+availability claims. Match the destination’s labels and buttons. When a kit
+uses uppercase, apply that styling in CSS. Prefer Lucide for new line icons
+where appropriate and preserve the project’s existing controls and official
+identity artwork.
 
 ## When the brief is open
 
@@ -216,3 +236,8 @@ appropriate existing stack for a website or a static format for an export.
   scripts are unavailable. Reload around New Year in two viewer timezones
   and check the year and both rightsholder names in the footer. In a routed app, revisit the page and check for a
   duplicate mount. Verify reduced motion and touch behavior for effects used.
+- Review full-speed clips on desktop and mobile, including reverse input and
+  interruption. Step through the contacts and transition boundaries. Confirm
+  gestures work with keyboard and touch, movement stops when requested, and
+  performance holds up with a cold cache. Report the devices, checks and any
+  untested cases.

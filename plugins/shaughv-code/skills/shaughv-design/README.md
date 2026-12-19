@@ -67,13 +67,13 @@ How copy is written across SHAUGHV surfaces.
 
 ### Pronouns
 
-- **First person singular** (`I`, `my`, `me`) — about the work and about availability.
+- **First person singular** (`I`, `my`, `me`) for the work. Make availability claims only when Emmett confirms them.
 - **Second person** (`you`, `your`) — addressed only when asking the reader to act (CTAs, contact prompts).
 - **Never "we"** unless quoting a client.
 
 ### Casing rules
 
-This is the most distinctive part of the system — it's intentionally bimodal:
+Use the destination’s casing. The table describes the bundled kit. A site that uses sentence-case actions can keep them.
 
 | Class | Rule | Examples |
 |---|---|---|
@@ -83,12 +83,12 @@ This is the most distinctive part of the system — it's intentionally bimodal:
 
 Apply uppercase via CSS (`text-transform: uppercase`), not in source — preserves screen-reader pronunciation.
 
-### Tone examples (literal copy in production)
+### Tone examples from the kit
 
-- **Hero eyebrow:** `Digital Craftsman` — the SHAUGHV positioning, always uppercase.
+- **Hero eyebrow** · `Digital Craftsman`
 - **Hero body:** *"Software developer, educator, and founder. I've been shipping apps and teaching technology since 2017 — and I'm just getting started."*
 - **About card:** *"I am a web developer and designer with a passion for creating functional, minimalist, and interactive digital experiences."*
-- **Vintage tagline:** *"I make websites that look good and actually work. Currently hunting for my next project."*
+- **Vintage tagline** · *"I make websites that look good and actually work."*
 - **Principles:** *"Less but better — ship intentional interfaces."* / *"Prototype, validate, and refine quickly."*
 - **CTA copy:** `VIEW SELECTED WORKS`, `GET IN TOUCH`, `SEE MORE WORKS →`
 - **404 (vintage):** *"Oops. This page doesn't exist. No worries, head back home and we'll get you sorted."*
@@ -187,9 +187,61 @@ background:
 
 Never as button fills, never as text fills, never as full-bleed backgrounds.
 
-### Animation & motion
+### Animation and motion
 
-Motion is **decisive and brief** — never decorative.
+Read the [live standard](https://cdn.shaughv.com/motion-and-interaction) for
+every CDN site. Give the visitor at least one interaction that explains the
+content or improves their task. Scale the work to the project. A utility might
+recalculate a small graph as a slider moves. A portfolio could unfold a scene
+across several sections. Keep the existing CDN defaults and the destination’s
+navigation, accessible controls and identity intact.
+
+**Plan the movement.** For the [print shop](https://shaughv.com/), paper
+advances, the cutter makes contact and a hand lifts the print. Each movement
+has a cause. For [Emmett’s name](https://emmettshaughnessy.com/), an engraved
+hand draws attention to the letters and changes orientation on a narrow screen.
+Write down what prompts each action, which element leads, where the movement
+settles and what to show if a visitor changes direction midway.
+
+**Build the response.** Keep the visual state tied to the current input.
+For scroll, derive positions from one reversible progress value. For a figure,
+anchor the shoulders, connect elbows to wrists and keep fingertips aligned with
+the prop. Limit reach and return to a natural pose if a target moves behind
+the figure. Synchronize the response, such as a key sinking under a finger.
+Let keyboard focus and taps expose the same content as hover.
+
+**Choose tools when they help.** Both skills below are optional. Get the
+current download, digest, setup and scope instructions from the [catalog](https://cdn.shaughv.com/recommended-skills/catalog.json).
+Check existing installations. Confirm the chosen agent, scope and exact
+changes before installing or updating. Obtain approval for separate setup
+and paid generation. Keep credentials, generation calls and raw intermediates
+out of the deployed site.
+
+- [Nano Banana](https://cdn.shaughv.com/recommended-skills/nano-banana/SKILL.md)
+  can prepare original backgrounds, transparent objects, masks and depth maps.
+  Keep an untouched source. Inspect cut edges against light and dark fields,
+  then restack at the intended scale. Keep live type, product UI and official
+  brand artwork separate from generated scenery.
+- [Nano Banana Parallax](https://cdn.shaughv.com/recommended-skills/nano-banana-parallax/SKILL.md)
+  can help stage a background, subject and foreground with different travel.
+  Match perspective and light. Leave room behind the last line of copy and
+  beyond the moving edges. Recompose for portrait, keep the normal scroll
+  path usable and remove pointer drift for touch and reduced motion. A fixed
+  scene count, 4K delivery and hidden navigation are creative choices.
+
+**Verify the result.** Load an appropriately sized first frame, defer later
+layers, pause work outside the viewport and release resources on teardown.
+Check cold start, frame pacing and input delay on a phone. Record short clips
+at desktop, short laptop and portrait widths. Watch forward and backward,
+then step through contact, maximum reach, interrupted movement and both sides
+of each layer swap. Check contrast behind moving text, exposed edges, focus,
+touch and keyboard operation. With reduced motion or unavailable scripts,
+verify that the content, final state and next action still make sense.
+
+#### Timing examples from the vintage kit
+
+These timings describe the bundled example. Apply the live component guides
+to shared controls, the mark and the loader.
 
 | Pattern | Tokens | Used for |
 |---|---|---|
@@ -202,7 +254,7 @@ Motion is **decisive and brief** — never decorative.
 | Marquee ticker | `translateX(0 → -50%)`, 50s linear infinite (25s on mobile) | /works domain ticker |
 | Layout spring | Framer `layoutId` with `type: spring, stiffness: 400, damping: 40` | Filter-chip active-bg slide |
 
-**Easing rules:**
+**Easing in this kit**
 - Use `--ease-brutalist` for hero / headline reveals.
 - Use `--ease-out-cubic` for everything else (button hovers, transitions).
 - No bounces. No springs on hover transitions. Springs only on layout-id morphs.
@@ -280,7 +332,7 @@ The brand uses **two icon resources**:
    **When the target framework cannot run the JS drop-in** (slide exports, PDF, image consumers, frameworks where you cannot mount a real DOM node), fall back to embedding `assets/SHAUGHV-Official.svg` directly — it is the source-of-truth static wordmark and works anywhere SVG works.
 
 **Rules:**
-- **Never draw your own SVG icons.** If a glyph isn't in Lucide, use a Lucide stand-in or omit.
+- Prefer Lucide for new control icons in this kit. Preserve existing CDN controls and icons.
 - **Never use emoji as iconography** (or anywhere — see Content Fundamentals).
 - **Never use Unicode characters as icons** with one exception: `◆` (`\u25C6`) as a marquee separator in the orange brand color.
 - The JS-rendered mark uses `currentColor`. Standalone SVG images and supplied PNG/favicon variants have their own color behavior; preserve the artwork and use the integration described in `BRANDMARK.md`.

@@ -1,6 +1,6 @@
 ---
 name: shaughv-cdn
-description: Answer questions about the SHAUGHV CDN and integrate its fonts, approved typography pairings, brand art, palettes, cursor, dropdowns, ambient backgrounds, motion, footers and other hosted resources. Use for cdn.shaughv.com or cdn.emmetts.dev links, Blume documentation, installation, examples, licensing, asset discovery, and troubleshooting. Consult the live guides and catalog for current instructions.
+description: Answer questions about the SHAUGHV CDN and integrate its fonts, approved typography pairings, brand art, palettes, cursor, dropdowns, ambient backgrounds, motion, footers and other hosted resources. Apply the CDN motion and interaction standard to responsive animation, scroll storytelling and parallax. Find optional Nano Banana workflows on the CDN. Use for cdn.shaughv.com or cdn.emmetts.dev links, Blume documentation, installation, examples, licensing, asset discovery, and troubleshooting. Consult the live guides and catalog for current instructions.
 ---
 
 # Use the SHAUGHV CDN
@@ -40,9 +40,40 @@ The [CDN homepage](https://cdn.shaughv.com/) introduces the site and its deliver
 | Skills | [Recommended skills](https://cdn.shaughv.com/recommended-skills), their [catalog](https://cdn.shaughv.com/recommended-skills/catalog.json) and [discovery index](https://cdn.shaughv.com/recommended-skills/.well-known/agent-skills/index.json) describe optional packages, configuration and installation. The [standalone CDN skill](https://cdn.shaughv.com/skills/shaughv-cdn/SKILL.md) is the separately installable version of these instructions. |
 | Machine clients | Start with the [compact index](https://cdn.shaughv.com/llms.txt) or [full Markdown corpus](https://cdn.shaughv.com/llms-full.txt). Use the [page index](https://cdn.shaughv.com/api/docs/pages.json) for individual pages and the [generated documentation skill](https://cdn.shaughv.com/skill.md) for navigation. [OpenAPI](https://cdn.shaughv.com/openapi.json) and the [AI catalog](https://cdn.shaughv.com/.well-known/ai-catalog.json) describe discovery to tools. |
 
+## Design motion around a visitor’s action
+
+For CDN websites read `usage.site_defaults.motion_and_interaction` and follow
+`usage.documentation.motion_and_interaction` to the [motion and interaction guide](https://cdn.shaughv.com/motion-and-interaction).
+The [hosted mark and loader](https://cdn.shaughv.com/motion) keep their own
+geometry, timing and reduced-motion behavior. Preserve the current site
+requirements, typography, controls and footer whenever adopting a technique.
+
+1. Give each site at least one distinctive response that helps someone understand
+   or do something. Let a reader reverse a drawing by scrolling through a story.
+   In a utility, changing a setting could update a real preview immediately.
+   Explain the cause, the visible result and what happens if the input changes
+   halfway through. A shared cursor or an entrance fade alone misses this goal.
+2. Design the desktop and phone compositions together. Keep the result available
+   by touch and keyboard. Preserve focus and reading order, skip nonessential
+   movement with reduced motion and provide useful initial HTML if scripts or
+   artwork fail. Pause offscreen work and release resources on teardown.
+3. Watch real clips in both directions, including a mid-gesture reversal.
+   Inspect frames on either side of scene changes and at maximum reach. Check
+   legibility, physical contact, responsiveness and frame pacing on mobile.
+   Report what you tested and where gaps remain.
+
+For original artwork, [Nano Banana](https://cdn.shaughv.com/recommended-skills/nano-banana/SKILL.md)
+can prepare transparent elements, masks and depth maps.
+[Nano Banana Parallax](https://cdn.shaughv.com/recommended-skills/nano-banana-parallax/SKILL.md)
+helps plan layered scenes, reversible scroll and contrast checks. Both are
+optional production tools. Use the [skills catalog](https://cdn.shaughv.com/recommended-skills/catalog.json)
+for the matching ID, current download, digest, dependencies and setup notes.
+Follow the approval process below. Keep credentials and generation calls out
+of the delivered site. Keep official marks, live type and real UI intact.
+
 ## Apply the current guidelines
 
-- **Typography.** Read `fonts.all.defaults` for preferred roles and `usage.site_defaults.typography` for approved combinations. Resolve each selected family through its own catalog entry and use the documented CSS family name. For a direct download or preload, use the exact file from `details.faces`, including its digest suffix, and preserve `crossorigin` on font preloads. Read the family’s license for the intended use, including SHAUGHV app bundling.
+- **Typography.** Read `fonts.all.defaults` for preferred roles and `usage.site_defaults.typography_options` for approved combinations. Resolve each selected family through its own catalog entry and use the documented CSS family name. For a direct download or preload, use the exact file from `details.faces`, including its digest suffix, and preserve `crossorigin` on font preloads. Read the family’s license for the intended use, including SHAUGHV app bundling.
 - **Specimens and features.** The [Fonts guide](https://cdn.shaughv.com/fonts) links to interactive previews. Look up `usage.documentation.font_specimens` for each family’s language list and `glyph_inventory`. Language counts use Google Fonts base character sets covered by every current web face. For a particular character, check the requested glyph set and Unicode code point. Use the face metadata for static weights, variable axes, styles, presets and supported feature combinations. Check the actual loaded face when verifying a design.
 - **Artwork and components.** Walk the catalog’s `tree` for exact file variants. Read `usage.site_defaults`, `usage.components` and the linked guides for the current site baseline, footer artwork and copyright, optional components, color presets, customization and lifecycle. Keep paired marks proportional and required footer text visible. Preserve native form behavior, keyboard access, reduced motion, touch fallback and framework teardown. Verify the result in the project’s themes and at narrow widths.
 - **Delivery.** Use the published URL and cache policy for the resource. Shared styles and scripts follow the hosted version as caches refresh. Use the current catalog URL for versioned scripts and a new filename when publishing changed immutable binaries. Check the response headers and project configuration when a browser shows older content.

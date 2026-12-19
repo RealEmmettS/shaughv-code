@@ -1,5 +1,14 @@
 # Changelog
 
+## [1.14.0] - 2026-12-19
+
+### Added
+- `shaughv-cdn` and `shaughv-design` now use the live motion and interaction standard for CDN sites. The standalone skill covers purposeful responses, interruption, accessible alternatives, mobile performance and visual review.
+- Both guides link to optional Nano Banana and Nano Banana Parallax workflows for layered artwork, reversible scroll scenes and contrast checks.
+
+### Improved
+- Scoped historical timing, label casing and icon conventions to their design contexts. The CDN skill now looks up approved font pairings under `usage.site_defaults.typography_options`.
+
 ## [1.13.1] - 2026-12-01
 
 ### Improved
