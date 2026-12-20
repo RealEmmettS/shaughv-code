@@ -17,3 +17,7 @@ plugins/shaughv-code/skills/shaughv-cdn/assets/crests/*.svg -text
 
 # Preserve the original bytes of the bundled CDN footer wordmark.
 **/shaughv-cdn/assets/SHAUGHV-Footer-Wordmark.svg -text
+
+# The Tasks board verifies its offline assets by SHA-256 during setup.
+skills/tasks-start/assets/vendor/** binary
+plugins/shaughv-code/skills/tasks-start/assets/vendor/** binary

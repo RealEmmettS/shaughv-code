@@ -12,11 +12,10 @@ that should be available across all of Emmett's Codex instances.
 Don't introduce top-level plugin agents, hooks, MCP servers, or additional
 commands unless Emmett explicitly asks to expand scope.
 
-> Note: that rule is about **bundling those things in the plugin itself**. It is NOT
-> violated by a skill that writes hooks into a *target* repo when run — those hooks
-> live in whatever repo the skill is run in, never in this plugin. (The task +
-> workplace-memory system that used to demonstrate this — the `tasks-*` skills — now
-> lives in the standalone `shaughv-tasks` plugin; see CHANGELOG 0.24.0.)
+The seven `tasks-*` skills come from the [latest stable SHAUGHV Tasks release](https://github.com/RealEmmettS/shaughv-tasks/releases/latest).
+Refresh them together from the verified archive. Keep the upstream board version
+and assets intact. Use this plugin's name in the host and update guides.
+Only set up optional hooks in the target project when requested.
 
 The bundle is consumable three ways: (1) the Claude Code marketplace install
 documented in the README (skills + slash command), (2) the Codex marketplace
