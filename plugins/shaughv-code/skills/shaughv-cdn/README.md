@@ -2,7 +2,7 @@
 
 > A typographic-brutalist personal brand system recoloured in vintage tones — for **SHAUGHV** / Emmett Shaughnessy. Built to let design agents produce on-brand interfaces, slides, prototypes, and marketing assets without re-discovering the rules every time.
 
-The reference styles originated in [emmetts_personal_website](https://github.com/RealEmmettS/emmetts_personal_website) and [shaughv_vintage](https://github.com/RealEmmettS/shaughv_vintage). Treat the bundled UI kits as style references, not snapshots of the current live sites. For current asset identities, font defaults, and integration guidance, fetch the [operating guide](https://cdn.shaughv.com/agents) and [live catalog](https://cdn.shaughv.com/tree.json). Browse the [showcase](https://cdn.shaughv.com/showcase) and follow the project workflow in [the design skill](SKILL.md). When adding branding to an existing site, adapt to its current theme.
+The reference styles originated in [emmetts_personal_website](https://github.com/RealEmmettS/emmetts_personal_website) and [shaughv_vintage](https://github.com/RealEmmettS/shaughv_vintage). Treat the bundled UI kits as style references, not snapshots of the current live sites. For current asset identities, font defaults, and integration guidance, fetch the [operating guide](https://cdn.shaughv.com/agents) and [live catalog](https://cdn.shaughv.com/tree.json). Browse the [showcase](https://cdn.shaughv.com/showcase) and follow the project workflow in [the unified skill](SKILL.md). When adding branding to an existing site, adapt to its current theme.
 
 ---
 
@@ -17,30 +17,17 @@ The reference styles originated in [emmetts_personal_website](https://github.com
 | `references/fonts.md` | Family roles, local and CDN loading, variable faces, optional fonts, and notices |
 | `examples/footer.html` / `examples/footer.css` | Runnable footer examples with both required logos and shared scaling |
 | `colors_and_type.css` | Vintage kit tokens, font loading, semantic variables and type classes. |
-| `fonts/` | Static Makira and Paper Mono WOFF2, Paper Mono Variable, notices, and Gail Rock compatibility faces |
+| `fonts/` | Paper Mono static and variable WOFF2 and notices. The CDN supplies the standard families. |
 | `assets/` | Wordmarks, favicons, animation and loader scripts, optional figurines, and `crests/` containing the original color, original mono, and small footer derivative |
 | `preview/` | Small HTML cards rendered in the Design System tab (one specimen per token cluster) |
-| `ui_kits/personal_site/` | Hi-fi recreation of `emmettshaughnessy.com` — the canonical brutalist surface |
-| `ui_kits/vintage_site/` | Hi-fi recreation of `shaughv_vintage` — the same brand, vintage edition |
-| `uploads/` | **The original design files — an intentional archive. Do not prune.** See below. |
+| `ui_kits/personal_site/` | Personal portfolio layout examples |
+| `ui_kits/vintage_site/` | Vintage layout examples |
+| [Motion and puppeteering](references/motion.md) | Contact, moving joints, title gestures, illustrated controls and the three sites’ study briefs |
 
-### About `uploads/`
-
-`uploads/` is the source-material archive: every font cut the brand has ever used (including
-weights, italics, and `.woff` fallbacks that never shipped in `fonts/`), the original brandmark
-and figurine exports, and `SHAUGHV AWS Logo List.md` recording the pre-CDN S3 asset URLs.
-
-**Nothing in this skill references it, and that is correct.** It is not a build input — it's the
-provenance layer, kept so the original files survive independently of whatever the design system
-currently ships. Fonts get swapped, marks get re-exported, hosts get migrated; `uploads/` is what
-makes those decisions reversible.
-
-Keep it **git-tracked**. Do not gitignore it, do not delete it to reduce the skill's size, and do
-not "tidy" the duplicate or hash-suffixed filenames — the duplication is the point. Every heuristic
-that normally flags dead weight (unreferenced, redundant, large) gives the wrong answer here, which
-is exactly why this note exists.
-
----
+Use [the live CDN](https://cdn.shaughv.com/) for current decisions. Layouts,
+palette treatments, production examples and historical copy here describe
+particular designs. Adapt them to the audience, format and material.
+The source archive stays in the repository outside this installable skill.
 
 ## Brand at a glance
 
@@ -112,7 +99,7 @@ Opening-title-sequence energy, not startup dashboard. Slightly theatrical. Confi
 
 ## VISUAL FOUNDATIONS
 
-The following values describe the bundled vintage reference. Use these choices where they fit the project. For current alternatives, follow the palette and font links in [the design skill](SKILL.md).
+The following values describe the bundled vintage reference. Use these choices where they fit the project. For current alternatives, follow the palette and font links in [the unified skill](SKILL.md).
 
 ### Palette
 
@@ -394,11 +381,11 @@ derivative; the original color and mono crests remain separate. The footer uses 
 
 ---
 
-## LOADER (required, all surfaces)
+## Portrait loader
 
-Any SHAUGHV surface that shows a loading state — full-page boot, route transition, async work, image lazy-load, suspense fallback — uses **the canonical SHAUGHV loader** (a packaged version of loader #47 from the SHAUGHV loaders library: "Portrait ↔ blob morph"). The mustache + glasses brandmark fills its lenses, drains, then dissolves through a soft goo filter into a wandering organic blob that drifts for ~4 s before morphing back into an empty portrait. ~12 s loop.
-
-**This is non-negotiable.** Do not substitute a framework default (`<CircularProgress />`, Tailwind's `animate-spin`, a custom dots indicator, etc) or pick a different loader from the SHAUGHV loaders library. There is one loader.
+When the experience calls for a loading state, use the [CDN portrait loader](https://cdn.shaughv.com/motion#portrait-loader).
+The lenses fill, drain and morph into a soft moving shape, then return.
+Show actual content as soon as it is ready. A fixed export uses a still.
 
 ### How to use it
 
@@ -416,7 +403,7 @@ That's it. The component:
 
 ### What you can change
 
-**Only the color.** Set the host element's CSS `color` to any palette token (`var(--accent)`, `var(--fg)`, `var(--sv-brand-orange)`, etc) and the loader inherits it through `currentColor`. Default is sage.
+**Host color and size.** Set the host element's CSS `color` to any palette token (`var(--accent)`, `var(--fg)`, `var(--sv-brand-orange)`, etc) and the loader inherits it through `currentColor`. Choose a color with sufficient contrast.
 
 Geometry, timing, the goo filter, the morph choreography, and the wave animation are locked — they are part of the brand expression. If something feels wrong at your size, change the host element's `height`/`width`, not the loader's internals.
 
@@ -424,7 +411,7 @@ Geometry, timing, the goo filter, the morph choreography, and the wave animation
 
 - **Full-page / boot:** 120–180 px tall, centered in viewport.
 - **Inline / section:** 80–120 px tall, aligned to the surrounding rhythm.
-- **Surfaces narrower than 120 px or loads expected to resolve in under ~2 s:** prefer the brand-mark icon variant (`<shaughv-mark icon-only>`) — the full morph reads as theatrical at small sizes.
+- **Surfaces narrower than 120 px or loads expected to resolve in under ~2 s:** prefer the brand-mark icon variant (`<shaughv-mark data-icon-only>`) — the full morph reads as theatrical at small sizes.
 
 Pair the loader with the same content discipline as the rest of the brand: a single line of label text below (mono, uppercase, sage), no spinner-plus-percentage compound widgets, no "Loading…" with trailing dots animation.
 
@@ -497,18 +484,16 @@ If you're working on something that needs more pixel-perfect fidelity than this 
 
 ## Font substitution notes
 
-The two locally bundled core families — **Makira** (400–900) and **Paper Mono** (100–800) — ship in `fonts/` as `.woff2`. Geist Mono and Geist Serif are the hosted mono and serif defaults; Paper Mono is an alternate; see the font reference for supplied weight ranges and offline export requirements. The shared stylesheet loads current Makira, Geist Mono, and Geist Serif through the CDN; the bundled files are retained for authorized local use. Resolve current downloads from the family metadata when preparing an offline export. In production link the CDN bundle:
+The standard stylesheet loads Makira, Geist Mono and Geist Serif from the CDN.
+Paper Mono is an alternate bundled with its notices. For disconnected work,
+use authorized local copies verified against the current family metadata.
 
 ```html
 <link rel="stylesheet" href="https://cdn.shaughv.com/fonts/fonts.css">
 ```
 
-Keep the local copies for anything sandboxed — Claude Artifacts' CSP blocks every external host, so a CDN-only page renders in fallback faces.
-
-If a downstream consumer (e.g. PowerPoint export) can't load them:
-
-- **Makira** → **Inter** (similar x-height, similar terminal shapes).
-- **Paper Mono** → any true monospace; **IBM Plex Mono** is the closest match and remains available opt-in at `https://cdn.shaughv.com/fonts/ibm-plex-mono/ibm-plex-mono.css`.
+Check the rendered result in the target application. If it cannot load a face,
+review the fallback’s line breaks, width and glyph coverage with real copy.
 
 ### Geist Mono — the default monospace
 

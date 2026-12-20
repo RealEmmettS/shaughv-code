@@ -1,5 +1,14 @@
 # Changelog
 
+## [1.17.0] - 2026-12-20
+
+### Improved
+- Consolidate `shaughv-design` and `shaughv-animated-brandmark` into `shaughv-cdn`. Route layout, copy, assets, motion, logos and footer decisions through the current main CDN. Update plugin prompts and naming guidance.
+- Move the working kit into the skill with both UI kits, previews, footer examples, the currentColor mark, typed source, font guidance and all 33 motion briefs. Preserve the original archive and older licensed faces outside the installable skill in `assets/design-originals/`.
+
+### Removed
+- Retire the two duplicate entrypoints and their superseded fixed-color renderer. Existing prompts should use `shaughv-cdn`.
+
 ## [1.16.1] - 2026-12-20
 
 ### Improved

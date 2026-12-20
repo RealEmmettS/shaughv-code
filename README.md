@@ -38,19 +38,26 @@ npx skills add RealEmmettS/shaughv-code
 
 Defaults to a project install at `.claude/skills/` (or your agent's equivalent — the CLI auto-detects). Add `-g` for a global install at `~/.claude/skills/`. Update later with `npx skills update`. The skills-only install still includes the optional MCP catalog; use the Claude Code marketplace flow above when you also want the slash command.
 
-### CDN skill on its own
+### One skill for SHAUGHV design and CDN usage
 
-Install just the CDN skill for your agents with:
+[Download shaughv-cdn](https://cdn.shaughv.com/skills/shaughv-cdn/shaughv-cdn.skill)
+and extract the complete folder into your agent’s skill directory, or install it with the CLI.
 
 ```bash
 npx skills add RealEmmettS/shaughv-code --skill shaughv-cdn -g
 ```
 
-The same `SKILL.md` is hosted at [the standalone CDN download](https://cdn.shaughv.com/skills/shaughv-cdn/SKILL.md).
-Save it as `shaughv-cdn/SKILL.md` inside your agent's skill directory; no other
-plugin files are needed. The [Quickstart install card](https://cdn.shaughv.com/quickstart#install-the-cdn-skill) has commands for Codex, Claude Code, Cursor, and Grok Build, a downloadable `.skill` package, and update instructions.
-The maintained source is `skills/shaughv-cdn/SKILL.md` in this repository.
-To refresh the standalone skill, rerun your selected agent’s install command at the same scope. This also updates harness-specific copies on Windows. For a manual installation, replace the file with the latest download.
+[Quickstart](https://cdn.shaughv.com/quickstart#install-the-cdn-skill) covers project
+installs and updates. The same [skill folder](skills/shaughv-cdn/) supplies the
+plugin, installer and download. It replaces `shaughv-design` and
+`shaughv-animated-brandmark`. Change explicit prompts to `shaughv-cdn`.
+After verifying the new skill, check for separately installed old copies before
+removing a duplicate. Preserve any local edits.
+
+The main CDN governs current defaults. Update the skill here, regenerate the
+plugin and sync the committed skill directory into the CDN. The original
+design exports and earlier font files remain tracked under `assets/design-originals/`.
+Keep them intact and outside the skill download.
 
 ## Update
 
@@ -152,9 +159,7 @@ Agents may select the skill automatically from those signals, but automatic sele
 | `pretext` | DOM-free text measurement and line layout using `@chenglou/pretext`. |
 | `quiver-ai` | SVG generation and raster→vector via Quiver AI's Arrow model. Reads `$env:QUIVERAI_API_KEY`. |
 | `security-check` | Repo/branch security work — full-repo audit, branch/diff review, merge-impact (blast-radius) read, and on-request red-team (STRIDE + WSTG). Stack-aware per-stack security guidance (React SPA, serverless functions, FastAPI, Rust, SQL, auth/identity, LLM/MCP, supply chain). |
-| `shaughv-animated-brandmark` | Build the SHAUGHV animated brand mark — draws itself path-by-path, then loops between wordmark and icon. |
-| `shaughv-cdn` | Find live CDN guidance on fonts, artwork, palettes, components, recipes, hosting and the [motion and interaction standard](https://cdn.shaughv.com/motion-and-interaction). Discover optional Nano Banana and Nano Banana Parallax production tools in the [skills catalog](https://cdn.shaughv.com/recommended-skills). |
-| `shaughv-design` | Apply the live CDN to a project’s layout, typography, color, footer and interaction states. Explore [Motion studies](https://cdn.shaughv.com/motion-studies), adapt a response for the visitor’s task and check the result on desktop, touch, keyboard and reduced motion. |
+| `shaughv-cdn` | Design SHAUGHV sites, apps and visual assets. Use the current CDN for typography, palettes, logos, the animated mark, loader, paired footer, controls and hosting. The kit includes [motion studies](https://cdn.shaughv.com/motion-studies), rigging, puppeteering, design examples and optional [production tools](https://cdn.shaughv.com/recommended-skills). |
 | `shaughv-gcs-storage` | Pre-wired skill for Emmett's personal public bucket at `gs://shaughv`. Bucket facts (uniform IAM, public reads, 7-day soft delete, versioning on, CORS off, US multi-region) baked in so the agent never has to ask. Returns `https://storage.googleapis.com/shaughv/<path>` URLs. Embeds the full cross-platform reference from `gcs-storage` so it stands alone. |
 | `subagent-model-preference` | The operator's standing model/effort convention for **every subagent** (Agent tool incl. Explore/Plan, Workflow `agent()` calls, custom agent types): Opus 5 [1m] at `xhigh` (`max` when needed) for deep work, Sonnet 5 at `max` (`xhigh` when lighter) for fan-out — never Haiku/budget classes, never auto-substitute Fable or Mythos, never below `xhigh`. Includes the forward-mapping procedure for new model lineups plus paste-able install snippets for `~/.claude/CLAUDE.md` and repo-level `CLAUDE.md`/`AGENTS.md`. |
 | `ttdr` | Write a **TT;DR** ("Too Tired; Didn't Read") — a short (1–3 sentence), plain-English, high-level lead that sits *on top of* a detailed answer for a busy or tired reader (the opposite spirit of a TL;DR; it accompanies the detail, never replaces it). Covers what it is, how to write one for the context at hand, format/placement, and how it differs from a TL;DR, technical overview, or tech spec. Bundles a before/after example bank. |
@@ -209,9 +214,7 @@ shaughv-code/
     ├── openai-audio/
     ├── pretext/
     ├── quiver-ai/
-    ├── shaughv-animated-brandmark/
     ├── shaughv-cdn/
-    ├── shaughv-design/
     ├── shaughv-gcs-storage/
     └── ttdr/
 ```
