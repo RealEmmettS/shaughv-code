@@ -99,7 +99,7 @@ Classify the pair:
 - **Loop class:** token | epistemic | action-policy | false-premise trajectory | not a loop
 - **Primary lens:** strategy | scope | evidence | defect
 - **Action applied here:**
-- **Optional deeper skill:** critical-thinking | iterative-plan | logical-reasoning | debugging-framework | none
+- **Optional deeper skill:** critical-thinking | logical-reasoning | debugging-framework | none
 - **Why deeper guidance is or is not needed:**
 
 ## Smallest working rung

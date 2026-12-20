@@ -1,5 +1,23 @@
 # Human Changelog
 
+## Shorter instructions and more useful lessons
+
+### Added
+- Create, edit or enlarge images with Nano Banana and build layered scenes that move as you scroll.
+
+### Improved
+- Quiver now uses Base for everyday vector artwork and HD or Premium when you request extra detail.
+- Ask for a worked example, a quiz that waits for your answer, or feedback on your attempt. You can keep a learning journal if you want one.
+- Agents can get to work with less reading. Longer replies can lead with the main takeaway when it helps. The site design guide keeps detailed examples handy for the work that needs them.
+
+### Removed
+- Retired the Mistral, OpenAI audio, milestone planning and assistant model selection guides.
+- Removed the separate Crystal image enlarger.
+- Retired the old cloud storage, image generation, usage display, optional connection and changelog helpers. One guide now handles bug reports and fixes together.
+
+### Behind the scenes
+- Both editions have updated descriptions so agents can find the right guide more easily.
+
 ## Keep the contact examples accurate
 
 ### Fixed

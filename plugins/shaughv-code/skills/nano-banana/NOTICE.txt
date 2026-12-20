@@ -1,0 +1,4 @@
+Nano Banana
+Owner-supplied distribution for the SHAUGHV CDN. The supplied archive did not specify a license. No new license is granted by this catalog.
+
+shaughv-code shortened the entrypoint and moved API examples into references.

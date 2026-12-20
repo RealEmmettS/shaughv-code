@@ -19,7 +19,7 @@ skills/**/.tmp/
 # never committed. See zipped-skills/pack.ps1.
 zipped-skills/
 
-# Local API-key files a skill may write (e.g. the mistral skill's key flow)
+# Keep local credentials out of source control, including legacy files.
 .env
 .mistral.env
 .env.local
