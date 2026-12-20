@@ -1,5 +1,10 @@
 # Human Changelog
 
+## Refresh the design guide
+
+### Behind the scenes
+- We checked every file in the design guide against the live download and published a fresh update. Both editions already included the same artwork, character movement walkthrough and examples of subtle interactions.
+
 ## Find the rigging guide from the first page
 
 ### Improved
