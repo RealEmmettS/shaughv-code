@@ -1,5 +1,10 @@
 # Human Changelog
 
+## SHAUGHV Tasks is separate again
+
+### Removed
+- Shaughv Code no longer includes the task board. You can still use the standalone SHAUGHV Tasks plugin. Existing boards and notes stay in your projects.
+
 ## Open a task board in your project
 
 ### Added

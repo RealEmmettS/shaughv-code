@@ -1,7 +1,7 @@
 {
   "name": "shaughv-code",
-  "version": "2.1.0",
-  "description": "Emmett Shaughnessy’s skills for software development, SHAUGHV Tasks, prompt design, learning, SHAUGHV CDN sites, QuiverAI SVGs, Nano Banana artwork and scroll-driven scenes.",
+  "version": "2.1.1",
+  "description": "Emmett Shaughnessy’s skills for software development, prompt design, learning, SHAUGHV CDN sites, QuiverAI SVGs, Nano Banana artwork and scroll-driven scenes.",
   "author": {
     "name": "Emmett Shaughnessy",
     "email": "hey@emmetts.dev",
@@ -13,7 +13,6 @@
   "keywords": [
     "shaughv",
     "skills",
-    "shaughv-tasks",
     "prompt-engineering",
     "gpt-6.3-astra",
     "claude-fable-5.2",
@@ -37,7 +36,7 @@
   "interface": {
     "displayName": "shaughv-code",
     "shortDescription": "Emmett's personal Codex skill bundle.",
-    "longDescription": "Emmett Shaughnessy’s skills for software development, SHAUGHV Tasks, prompt design, learning, SHAUGHV CDN sites, QuiverAI SVGs, Nano Banana artwork and scroll-driven scenes. Includes guidance for GPT-6.3 Astra and Claude Fable 5.2. Individual skills load detailed references as needed.",
+    "longDescription": "Emmett Shaughnessy’s skills for software development, prompt design, learning, SHAUGHV CDN sites, QuiverAI SVGs, Nano Banana artwork and scroll-driven scenes. Includes guidance for GPT-6.3 Astra and Claude Fable 5.2. Individual skills load detailed references as needed.",
     "developerName": "Emmett Shaughnessy",
     "category": "Coding",
     "capabilities": [
@@ -49,7 +48,7 @@
     "defaultPrompt": [
       "Use learn to teach me SQL joins with a small example.",
       "Use shaughv-cdn to design a responsive SHAUGHV site.",
-      "Use tasks-start to open my project board."
+      "Use agentic-prompt-engineering to simplify this agent prompt."
     ],
     "brandColor": "#788C5D",
     "composerIcon": "./assets/shaughv-icon-dark.png",

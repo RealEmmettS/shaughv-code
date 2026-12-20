@@ -1,6 +1,6 @@
 {
   "name": "shaughv-code",
-  "description": "Emmett Shaughnessy’s skills for software development, SHAUGHV Tasks, prompt design, learning, SHAUGHV CDN sites, QuiverAI SVGs, Nano Banana artwork and scroll-driven scenes.",
+  "description": "Emmett Shaughnessy’s skills for software development, prompt design, learning, SHAUGHV CDN sites, QuiverAI SVGs, Nano Banana artwork and scroll-driven scenes.",
   "owner": {
     "name": "Emmett Shaughnessy",
     "email": "hey@emmetts.dev",
@@ -10,12 +10,11 @@
     {
       "name": "shaughv-code",
       "source": "./",
-      "description": "Emmett Shaughnessy’s skills for software development, SHAUGHV Tasks, prompt design, learning, SHAUGHV CDN sites, QuiverAI SVGs, Nano Banana artwork and scroll-driven scenes. Includes the Claude Code /create-video command.",
+      "description": "Emmett Shaughnessy’s skills for software development, prompt design, learning, SHAUGHV CDN sites, QuiverAI SVGs, Nano Banana artwork and scroll-driven scenes. Includes the Claude Code /create-video command.",
       "homepage": "https://github.com/RealEmmettS/shaughv-code",
       "keywords": [
         "shaughv",
         "skills",
-        "shaughv-tasks",
         "prompt-engineering",
         "gpt-6.3-astra",
         "claude-fable-5.2",
@@ -39,6 +38,6 @@
     }
   ],
   "metadata": {
-    "version": "2.1.0"
+    "version": "2.1.1"
   }
 }

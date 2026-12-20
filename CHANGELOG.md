@@ -1,5 +1,10 @@
 # Changelog
 
+## [2.1.1] - 2026-12-20
+
+### Removed
+- Revert [#33](https://github.com/RealEmmettS/shaughv-code/pull/33). Remove the seven `tasks-*` skills, board assets and setup instructions from both plugin packages. Restore the 20 skills from 2.0.3. SHAUGHV Tasks remains available as a separate plugin.
+
 ## [2.1.0] - 2026-12-20
 
 ### Added
