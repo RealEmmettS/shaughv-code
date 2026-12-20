@@ -1,6 +1,6 @@
 ---
 name: shaughv-design
-description: Design and implement SHAUGHV-branded websites, app screens, footers and visual assets for a specific project. Explore the live CDN’s typography, palettes, artwork, component previews and recommendations, then apply them to the project’s framework, layout, navigation and accessible interaction states. Use the interactive motion studies to recreate a behavior or invent a new one. Use for responsive animation, interactive illustrations, scroll storytelling, parallax, paired logos, live or fixed footer styles, the animated mark, loader, cursor, frosted dropdowns, optional ambient motion and project-specific visual or UX refinements.
+description: Design and implement SHAUGHV-branded websites, app screens, footers and visual assets for a specific project. Explore the live CDN’s typography, palettes, artwork, component previews and recommendations, then apply them to the project’s framework, layout, navigation and accessible interaction states. Use the interactive motion studies from Shaughv.com, EmmettShaughnessy.com and Qork.me to recreate a behavior or invent a new one. Use for responsive animation, interactive illustrations, scroll storytelling, parallax, paired logos, live or fixed footer styles, the animated mark, loader, cursor, frosted dropdowns, optional ambient motion and project-specific visual or UX refinements.
 ---
 
 # SHAUGHV Design Skill
@@ -86,6 +86,41 @@ to explain the project.
   still, trace moving parts, repair exposed surfaces in place and bind each
   contact to its visible result. Find the optional Nano Banana and Nano Banana
   Parallax [downloads](https://cdn.shaughv.com/recommended-skills) by name.
+
+### Choose a working example
+
+Open the [Motion player](https://cdn.shaughv.com/motion#try-the-three-sites).
+Read `usage.motion_examples` in [tree.json](https://cdn.shaughv.com/tree.json).
+Each key gives a direct `study` link, the source site in `url`, a visitor
+`action` and the `recreate`, `adapt` and `verify` instructions. If the
+catalog predates this index, use [the full studies](https://cdn.shaughv.com/motion-studies)
+and [rigs](https://cdn.shaughv.com/motion-and-interaction#extraction-rigging-and-puppeteering).
+For a text-only client, read [the exported steps](https://cdn.shaughv.com/motion-studies.md).
+Describe the source accurately and identify any untested behavior.
+
+| Reference | Study keys | Relationship to preserve |
+| --- | --- | --- |
+| [Shaughv.com](https://shaughv.com/) | `opening`, `studio`, `printmaker`, `contact-desk` | Key travel, screen edit and finger meet on contact. Solve from the grip back to the elbow. Release the sheet only after both edges clear. |
+| Print shop interactions | `principles`, `work-prints`, `drafting`, `shop-navigation`, `tasks`, `vintage-tasks` | Bind a drawing to reversible path distance or a single active item. Keep the finished marks and written status usable. |
+| [Emmett’s portfolio](https://emmettshaughnessy.com/) | `hand`, `name`, `selected-work`, `toolkit`, `envelope`, `portfolio-navigation` | Nest moving joints inside fixed controls. Measure the type after loading fonts, propagate a press by distance and let input take over the visible pose. |
+| Portfolio films and archive | `about-film`, `showreel`, `archive`, `archive-prints`, `projector` | Match poster and crop. Preserve selection across reflow. Pivot each moving SVG group on its actual axle or base. |
+| Magic Pantry | `pantry-opening`, `pantry-tour`, `pantry-bag` | Keep real screens intact. Commit the latest decoded image with its caption. Let one selection set drive the illustration and count. |
+| [Qork.me](https://qork.me/) | `paper-opening`, `paper-hinges`, `plane-and-wake`, `return-flight` | Hold type still, offset six overlapping sheets by depth and hinge local folds. Drive tail, wake, scale and unwrapped heading from the same path distance. |
+| Qork state changes | `sealed-envelope`, `paper-passage`, `link-feedback`, `ink-and-light`, `lost-link` | Match the covered frame across views. Wait for real success. Roll only changed labels. Keep the HTML under masked light and stop the finite pointer trail. |
+
+Use [Qork’s frame studies](https://cdn.shaughv.com/motion-and-interaction#qorkme)
+to inspect one depth at a time, scrub either side of the 960 ms seal and check
+that only one glider appears during the flyby. These are local simulations.
+Use sample data for demonstrations. Do not sign in, create links, or change
+accounts to inspect a transition.
+
+Follow [Make the technique repeatable](https://cdn.shaughv.com/motion#make-the-technique-repeatable).
+Record the destination, visitor goal, permitted art, coordinate system, fixed
+anchor, moving point, state owner, event that changes the result, limits and
+interruption rule. Recompute anchors and travel on the new art. Keep the
+example timings as references. Show editable source, desktop and phone clips
+and frames just before, at and after contact. Include an interrupted pass,
+keyboard, touch, reduced motion, missing artwork and what remains untested.
 
 ### Adapt a motion study
 

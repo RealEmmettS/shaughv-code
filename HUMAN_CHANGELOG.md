@@ -1,5 +1,10 @@
 # Human Changelog
 
+## Build motion from three working sites
+
+### Improved
+- Ask your agent to study the printmaker’s grip, the ripple across Emmett’s name or the paper plane on Qork. It can now show what keeps the pieces together, adapt the movement to your artwork and check what happens if you interrupt it.
+
 ## Build a new interaction from a working example
 
 ### Added
