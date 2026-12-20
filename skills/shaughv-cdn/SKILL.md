@@ -11,6 +11,39 @@ take precedence over older instructions, kit examples and local copies. Keep the
 project’s own choices wherever the live requirements leave room. For an existing
 site, adding a footer alone should leave its typography, content and navigation intact.
 
+## When the user brings just a website brief
+
+Treat “make a website for …” with this skill as a request to **design,
+implement and verify the site**. Assume no earlier conversation or brand
+files. Use the user’s purpose, audience, content and specifications. Apply
+the live CDN baseline without waiting for a separate request for the
+identity, footer, interaction design, accessibility or mobile layout. If a
+material decision cannot be inferred, ask about it. Make reversible design
+choices yourself and state consequential assumptions when delivering the work.
+
+Read the live sources below. Inspect the project and use its stack. In an
+empty project choose a suitable lightweight setup and build a runnable site.
+Decide what a visitor should understand or accomplish first. Choose type,
+color, imagery, composition and behavior together. Deliver the actual pages,
+working actions and meaningful content. Use clearly identified sample data
+when necessary. Never invent claims, contacts, release status or testimonials.
+
+**Actively look for bespoke interactions.** Consider how this particular
+subject could respond to exploration, selection, progress, mistakes and
+success, from the first view through the last action. Give small states as
+much care as the main scene. A clockwork model might let a visitor turn a
+wheel and see its gears mesh. A quiet timetable could just shift an underline
+and preview the relevant stop on focus. Pick the scale and rhythm that suit
+the task, including stillness. No mandatory hero, mascot, sequence or count.
+A shared animated mark alone says little about the subject.
+
+Build through the final state. Check the primary task end to end on phone and
+desktop, including keyboard and touch, loading, empty and error states when
+relevant, and reduced motion. Inspect rendered frames for clipped text,
+obscured controls and broken contact. Test actual links and scripts, correct
+issues, then return the working result with a concise account of what ran
+and anything unverified. Never claim a visual check based on code alone.
+
 ## Start with the live site
 
 1. Fetch the [operating guide](https://cdn.shaughv.com/agents) and [asset catalog](https://cdn.shaughv.com/tree.json) at the start of each SHAUGHV design or CDN task. The guide gives the current rules. The catalog supplies the canonical URLs, font roles, metadata and integration snippets.
