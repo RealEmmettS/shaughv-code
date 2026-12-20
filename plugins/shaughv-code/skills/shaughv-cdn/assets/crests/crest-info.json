@@ -34,11 +34,11 @@
     "source_url": "https://shaughv.com",
     "main_logo_url": "https://cdn.shaughv.com/brand/shaughv/logos/SHAUGHV-Official.svg",
     "crest_variant": "footer",
-    "layout_policy": "Use either example as is, or customize the layout, alignment, spacing, padding, typography, colors, navigation, copyright placement, and responsive behavior to fit the consuming site's current theme. Exact reproduction is optional. Keep both the main SHAUGHV wordmark and Shaughnessy crest in the footer as a recognizable pair, preserving their relative sizing and each logo's aspect ratio. Individual marks elsewhere are optional. All footer layouts, including marks-only and custom layouts, display © [viewer’s current year] SHAUGHV and ES Development LLC. Calculate the year from the viewer’s local clock on each page load. Full-viewport sites keep main at one full viewport and place the footer below it in normal flow.",
-    "color_policy": "Black and white are neutral demonstration colors, not a required palette. Choose footer colors from the consuming project's design; do not infer them from these previews or the source portfolio.",
+    "layout_policy": "Use either example as is, or customize the layout, alignment, spacing, padding, typography, colors, navigation, copyright placement, and responsive behavior to fit the consuming site's current theme. Exact reproduction is optional. Keep both the main SHAUGHV wordmark and Shaughnessy crest in the footer as a recognizable pair, preserving their relative sizing and each logo's aspect ratio. The footer must show the current year at page load and name SHAUGHV and ES Development LLC. Additional placements of either individual mark are welcome. Full-viewport sites keep main at one full viewport and place the footer below it in normal flow.",
+    "color_policy": "Black and ivory are demonstration colors. Choose footer colors from the consuming project's design; do not infer them from these previews or the source portfolio.",
     "preview_contrast": {
-      "default": "Black foreground on white background.",
-      "inverse": "White foreground on black background, selectable independently for each example.",
+      "default": "Black foreground on ivory background.",
+      "inverse": "Ivory foreground on black background, selectable independently for each example.",
       "scope": "Preview control only; changing contrast preserves logo dimensions, spacing, alignment, and padding. A consuming site does not need this toggle."
     },
     "sizing_policy": "The documented dimensions are a proportional reference, not fixed installation sizes. Scale both logos up or down by the same factor to suit the site. Preserve the reference relationship of a 64px-high wordmark to an 80px-wide by 100px-high crest, and each logo's natural aspect ratio. Scale the 7px wordmark optical offset with the pair when using the same renderer. Gap, surrounding padding, and breakpoints are customizable.",
@@ -69,19 +69,31 @@
       },
       {
         "key": "marks-only",
-        "identity": "Place the proportioned pair anywhere inside a custom footer. Keep the current-year copyright as text in the same footer."
+        "identity": "One proportioned pair placed anywhere within a custom footer. Copyright stays editable and uses the current year on load for SHAUGHV and ES Development LLC."
       }
     ],
     "required_for_cdn_sites": true,
     "minimum": [
       "SHAUGHV main logo",
       "Shaughnessy crest",
-      "© [viewer’s current year] SHAUGHV and ES Development LLC"
+      "Copyright text"
     ],
     "full_viewport_layout": {
       "main": "Keep the main experience one full viewport when the design calls for it; use min-height: 100svh with a 100vh fallback and width: 100%.",
       "footer": "Place the footer after main in normal document flow, below the first viewport. Do not subtract its height from main or overlay controls.",
       "units": "A full viewport is 100vh/100svh, not 1vh. Prefer width:100% to avoid 100vw scrollbar overflow. Allow content to grow when needed."
+    },
+    "web_installation": {
+      "stylesheet": "https://cdn.shaughv.com/brand/shaughv/components.css",
+      "modes": [
+        "Link CSS",
+        "Copy CSS",
+        "Marks only"
+      ],
+      "marks_only": "https://cdn.shaughv.com/footer-lockup#standalone-artwork",
+      "pair_url": "https://cdn.shaughv.com/brand/shaughv/logos/footer-lockup-90b26f70aea7.svg",
+      "static_wordmark_url": "https://cdn.shaughv.com/brand/shaughv/logos/footer-wordmark-3a434d1a6202.svg",
+      "wordmark_framing": "Official SVG paths with the static animation viewBox. Both installation modes use the original strengthened footer SVG as a currentColor mask."
     }
   },
   "site_defaults": "https://cdn.shaughv.com/brand/shaughv/site-defaults.json"

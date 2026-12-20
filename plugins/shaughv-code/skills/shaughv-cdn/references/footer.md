@@ -120,16 +120,9 @@ use a transform to resize the pair while leaving an oversized empty box.
 
 ## Fonts
 
-The examples load the skill's local `colors_and_type.css`, including its
-hosted default fonts and local Paper Mono faces. Makira and Geist Mono are the standard pair. Either can carry
-headings, body text, UI, and buttons; they are not limited to a headline/body
-split. The footer example uses Geist Mono for small supporting text. Use the
-consuming site's type styles when adapting the footer.
-
-For an existing public website, prefer the CDN stylesheet returned for
-`fonts.all` by the catalog, and reuse the site's tokens. Do not import the
-kit's global page styles just to obtain its fonts. See [fonts.md](fonts.md)
-for hosted loading, local loading, variable faces, optional families, and notices.
+The demonstration uses the CDN font stylesheet. Use the consuming site's
+type styles when adapting the footer. See [fonts.md](fonts.md) for hosted
+loading, local loading, variable faces, optional families and notices.
 
 ## Ready-to-use examples
 
@@ -144,7 +137,7 @@ Copy the relevant markup and `examples/footer.css` into the project, update
 the relative asset paths for its public directory, and set real navigation
 destinations. Keep the current-year notice and its client-side year implementation. The defaults use 32px vertical padding and
 40px horizontal padding, reduced to 28px on narrow screens. These are adjustable
-starting values. The example links go to the portfolio; replace them with the
+starting values. The example links go to the CDN guides; replace them with the
 consuming site's routes.
 
 ```html
@@ -157,12 +150,7 @@ consuming site's routes.
     </div>
     <small>© <shaughv-year></shaughv-year> SHAUGHV and ES Development LLC</small>
   </div>
-  <nav class="footer-navigation" aria-label="Footer">
-    <span>Navigate</span>
-    <a href="/#about">About</a>
-    <a href="/#projects">Projects</a>
-    <a href="/tasks">Tasks</a>
-  </nav>
+  <!-- Include the project’s own links here if useful. -->
 </footer>
 ```
 

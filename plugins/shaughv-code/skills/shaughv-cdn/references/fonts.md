@@ -23,10 +23,10 @@ through the asset tree and preserve the exact filename, including any digest
 suffix. Inspect versions, weights, and axes per face and format. Do not derive
 filenames from style names or treat bundled font copies as the current release.
 
-| Family | Status | CSS family and range | Bundled in this skill |
+| Family | Status | CSS family and range | Delivery |
 | --- | --- | --- | --- |
 | Makira | Standard sans | `Makira`, static 300–900 on CDN; `Makira VF`, variable 400–900 on CDN | Hosted in the standard CDN bundle |
-| Paper Mono | Alternate mono / compatibility import | `Paper Mono`, static 100–800; `Paper Mono Variable`, continuous 100–800 | Eight static WOFF2 faces, variable WOFF2, OFL and copyright notices |
+| Paper Mono | Alternate mono / compatibility import | `Paper Mono`, static 100–800; `Paper Mono Variable`, continuous 100–800 | Hosted in the standard CDN bundle |
 | Gail Rock | Compatibility | `Gail Rock`, static 100–700; `Gail Rock VF` on CDN | Hosted in the standard CDN bundle |
 | Geist Serif | Default serif | `Geist Serif`, Square, Triangle, Heart, and `Geist Serif Variable`; 400 normal, ELSH shape axis 0–100 | Hosted through the CDN; no binaries bundled |
 | Geist | Alternate sans | `Geist`, `Geist Variable`; 100–900 normal and italic | Hosted through the CDN; no binaries bundled |
@@ -70,25 +70,10 @@ Light; the separate variable family covers 400–900. No Makira italics are supp
 
 ## Local loading
 
-`colors_and_type.css` imports the hosted standard bundle for the current Makira,
-Geist Mono, and Geist Serif defaults. It declares the alternate Paper Mono faces using relative `fonts/` URLs.
-For a standalone SHAUGHV prototype, keep that stylesheet beside the `fonts/`
-directory and link it from the document. Offline use of the hosted defaults
-requires authorized local copies with their license notices.
-
-The stylesheet also supplies the vintage palette, page-wide styles, and type
-presets. For an existing site, link the selected hosted stylesheet and map its
-own tokens. For an authorized offline export, declare verified local faces
-explicitly. Avoid overriding its theme just
-to load fonts. Copy files only where their license and the project allow it;
-keep the notice files with Paper Mono.
-
-The default token values are Makira for sans/headings, Geist Mono for mono,
-and Geist Serif for serif. All three defaults use the canonical CDN stylesheet;
-standalone offline exports must embed a licensed original explicitly.
-These are presets, not a restriction on either family. The variable face is
-opted into with its distinct family name; it does not silently replace the
-static Paper Mono faces.
+The skill uses hosted fonts. For offline work obtain authorized copies from
+the current catalog and keep each license and copyright notice with its files.
+Map the chosen families into the host project’s type system. Check actual weights,
+shapes and glyph coverage. Select variable families by their distinct names.
 
 ## Italics, features, and readable text
 
@@ -123,13 +108,12 @@ static Paper Mono faces.
 ## Rights and source integrity
 
 Paper Mono and the Geist families use SIL OFL 1.1 with their copyright notices. Preserve
-them when copying its static or variable files. SHAUGHV’s Makira license covers web hosting and bundling the font in its apps,
+them when copying static or variable files. SHAUGHV’s Makira license covers web hosting and bundling the font in its apps,
 including mobile apps for offline use. Preserve its embedded notices. Third parties
 need their own permission to redistribute the font files.
 Gail Rock and the optional families retain their own ownership and license
 metadata. Do not invent an open license or add new font binaries to public
 repositories just because the CDN serves them. Prefer hosted stylesheets.
 
-The bundled static font bytes were checked against the canonical CDN source
-on 10 October 2026. Read the live catalog for later changes. Do not rewrite,
-subset, or convert original font files as part of a routine branding install.
+Check the current catalog before packaging fonts for offline use. Preserve
+the original files and any required notices.

@@ -1,5 +1,13 @@
 # Changelog
 
+## [2.0.1] - 2026-12-20
+
+### Removed
+- Remove both portfolio UI kits, component and section previews, bundled font copies and the global vintage stylesheet from `shaughv-cdn`. Keep archival uploads outside the plugin in `maintenance/design-originals`.
+
+### Improved
+- Start each design with the project's content and audience. Keep the CDN-authoritative identity, isolated footer examples and all 33 interaction studies. Sync the favicon and crest metadata to the CDN. Restore setup and lookup guidance for standalone use.
+
 ## [2.0.0] - 2026-12-20
 
 ### Added

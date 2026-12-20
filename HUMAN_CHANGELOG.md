@@ -1,5 +1,13 @@
 # Human Changelog
 
+## Start each site with its own material
+
+### Removed
+- The two old portfolio layouts, sample sections and preset page styling are gone.
+
+### Improved
+- The designer can work from a new brief with the current logo, footer guidance and all the motion examples. The subject and audience guide the layout and interactions.
+
 ## Shorter instructions and more useful lessons
 
 ### Added
