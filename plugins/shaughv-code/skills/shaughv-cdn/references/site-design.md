@@ -4,7 +4,11 @@ Inspect the real content, entry points, adjacent screens, framework, theme,
 navigation and smallest supported viewport. For a new project, browse the
 [showcase](https://cdn.shaughv.com/showcase) and [recipes](https://cdn.shaughv.com/recipes).
 For a focused change, inspect the affected surface and the guides it depends on.
-Choose a medium that fits the brief. Ask only if the intended output is unclear.
+Choose a medium that fits the brief. Decide what each page needs from the
+visitor’s goal and the material available. For example, a fair visitor comparing
+overlapping workshops needs dates and locations in view. A printer explaining
+a process might lead with a close view of the first impression instead.
+Keep those choices independent of the shared identity. Ask only if the intended output is unclear.
 
 - **Hierarchy.** Identify what someone came to see, the next action and the
   evidence it succeeded. A portfolio can lead with a single work at a generous
@@ -22,7 +26,7 @@ Choose a medium that fits the brief. Ask only if the intended output is unclear.
   to the platform. Preserve edits and focus through errors, retries and rerenders.
 - **Voice.** Write Emmett’s work in the first person singular. Use concrete,
   short sentences and restrained humor. Address the reader directly for actions.
-  Avoid emoji and unconfirmed availability claims. Match existing labels, use
+  Do not advertise Emmett for freelance or full-time work. Avoid unconfirmed response times. Match existing labels, use
   sentence case for prose and apply visual uppercase in CSS. Preserve the
   current icon family. Lucide is a useful starting point for new line icons.
 - **Imagery.** Show the actual project, preserve screen proportions and choose

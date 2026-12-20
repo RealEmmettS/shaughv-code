@@ -1,39 +1,74 @@
 ---
 name: shaughv-cdn
-description: Design and build SHAUGHV sites or look up CDN assets, typography, motion, animated marks, components, footer rules and licenses. Use for cdn.shaughv.com, cdn.emmetts.dev or the SHAUGHV design kit.
+description: Design and build SHAUGHV websites, apps and visual assets from a brief. Use this single skill for SHAUGHV design, cdn.shaughv.com, cdn.emmetts.dev, typography, color, brand voice, logos, animated marks, loaders, controls, paired footers, licenses, installation, rigging, puppeteering and bespoke motion inspired by Shaughv.com, EmmettShaughnessy.com and Qork.me. Covers requests for the former shaughv-design and shaughv-animated-brandmark skills.
 ---
 
-# Use the SHAUGHV CDN
+# SHAUGHV design and CDN usage
 
 Use the [live guide](https://cdn.shaughv.com/agents) and
 [catalog](https://cdn.shaughv.com/tree.json) for current rules. Search the
-relevant keys instead of loading the catalog into the conversation. Resolve
-assets from the canonical URLs, preserving hashes and query strings.
-Use the [page index](https://cdn.shaughv.com/api/docs/pages.json) for the
-specific guide or live example. If sources disagree, prefer the current CDN
-and flag anything unverified.
+relevant keys. Resolve assets from the canonical URLs, preserving hashes,
+queries and fragments. Use the [page index](https://cdn.shaughv.com/api/docs/pages.json)
+for the specific guide or live example. The current main CDN takes precedence
+over bundled copies and older projects. Flag anything unverified.
 
-For a lookup, answer directly. On the first CDN lookup, follow
+For a lookup, answer directly. On the first CDN lookup follow
 `usage.agent_onboarding`. For setup, check the active installation, confirm
-any missing scope, preserve local edits and verify the [published skill](https://cdn.shaughv.com/skills/shaughv-cdn/SKILL.md)
-and supporting files against the selected distribution.
+any missing scope and preserve local edits. Install the entire folder from the
+[complete download](https://cdn.shaughv.com/skills/shaughv-cdn/shaughv-cdn.skill)
+or [Quickstart](https://cdn.shaughv.com/quickstart#install-the-cdn-skill).
+Verify every installed file against the package. See the [CDN reference](README.md)
+for setup, catalog keys, licenses, delivery and troubleshooting.
 
-For a website brief, build the working site around its audience and primary
-action. Respect existing design choices when adding a feature. Choose
-purposeful interactions suited to the subject. A quiet page can stay quiet.
+## When the user brings just a website brief
 
-- **Type and assets** — Look up `fonts.all.defaults`, `usage.site_defaults`
-  and `usage.components`. Verify loaded faces and licenses. See [fonts](references/fonts.md),
-  [design choices](references/site-design.md) or the [kit](README.md) as needed.
-- **CDN websites** — Use the shared cursor and frosted dropdown integration.
-  Pair the wordmark and family crest with the current year and both rights
-  holders in the [footer](references/footer.md). Keep it in normal flow after
-  a full-height main view. See [layouts](examples/footer.html) and
-  [animated mark](BRANDMARK.md) for implementation.
-- **Motion** — Search `usage.motion_examples` for the relevant interaction.
-  See [motion](references/motion.md) or [studies and rigging](references/motion-studies.md).
-  Use the bundled Nano Banana skills for requested image or parallax work.
+Treat “make a website for …” with this skill as a request to **design,
+implement and verify the site**. Assume no earlier conversation or brand
+files. Use the user’s purpose, audience, content and specifications. Apply
+the live CDN baseline without waiting for a separate request for the
+identity, footer, interaction design, accessibility or mobile layout. If a
+material decision cannot be inferred, ask about it. Make reversible design
+choices yourself and state consequential assumptions when delivering the work.
 
-Check the primary action on phone and desktop. Verify keyboard and touch,
-reduced motion, interrupted transitions and relevant loading or error states.
-Inspect actual renders before claiming visual results.
+Read the live sources above. Inspect the project and use its stack. In an
+empty project choose a suitable lightweight setup and build a runnable site.
+Decide what a visitor should understand or accomplish first. Derive the
+entry point, navigation and sections from that task. A shared identity leaves
+the page structure open. Never import a portfolio shell, personal copy, header
+or section order from a reference project. Choose type,
+color, imagery, composition and behavior together. Deliver the actual pages,
+working actions and meaningful content. Use clearly identified sample data
+when necessary. Never invent claims, contacts, availability, release status or testimonials.
+
+**Actively look for bespoke interactions.** Consider how this particular
+subject could respond to exploration, selection, progress, mistakes and
+success, from the first view through the last action. Give small states as
+much care as the main scene. A clockwork model might let a visitor turn a
+wheel and see its gears mesh. A quiet timetable could just shift an underline
+and preview the relevant stop on focus. Pick the scale and rhythm that suit
+the task, including stillness. No mandatory hero, mascot, sequence or count.
+A shared animated mark alone says little about the subject.
+
+Build through the final state. Check the primary task end to end on phone and
+desktop, including keyboard and touch, loading, empty and error states when
+relevant, and reduced motion. Inspect rendered frames for clipped text,
+obscured controls and broken contact. Test actual links and scripts, correct
+issues, then return the working result with a concise account of what ran
+and anything unverified. Never claim a visual check based on code alone.
+
+## Use the shared identity
+
+- For a site, read [design and implementation](references/site-design.md) and
+  `usage.site_defaults` before building. Check `fonts.all.defaults`, the
+  [font guidance](references/fonts.md), palettes, licenses and `usage.components`.
+  Preserve native fallbacks for the shared cursor and dropdowns.
+- Use the [animated mark](BRANDMARK.md) where it fits. Pair the static wordmark
+  and footer crest with **© {viewer’s current year} SHAUGHV and ES Development LLC**
+  in every CDN site’s [footer](references/footer.md). Adapt the [paired examples](examples/footer.html)
+  to the site. For a full-height main view keep the footer after it in normal flow.
+- Explore [the live players](https://cdn.shaughv.com/motion#try-the-three-sites),
+  [techniques](references/motion-studies.md) and [all 33 motion studies](references/motion.md).
+  Follow `usage.motion_examples`. Use the typing fingers, screens, cutter,
+  pointing rigs, reactive title, icons and paper scenes to learn how one action
+  drives another. Fit movement to the new subject. Inspect contact, interruption,
+  release and recovery. Find optional illustration tools through `usage.recommended_skills`.

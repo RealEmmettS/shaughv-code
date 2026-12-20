@@ -11,7 +11,7 @@ integrations for local projects and exports.
 
 The SHAUGHV brand mark is **always one of three things**:
 
-1. **Animated brand mark** — the canonical surface treatment. Wordmark fades out, the hidden mustache-and-glasses icon draws itself in, holds, then the wordmark redraws. Loops forever. Used on every primary SHAUGHV surface (personal site navbar, control rooms, splash screens).
+1. **Animated brand mark** — the canonical surface treatment. Wordmark fades out, the hidden mustache-and-glasses icon draws itself in, holds, then the wordmark redraws. Loops forever. Choose a placement where this rhythm suits the content and the available space.
 2. **Static wordmark** — use the CSS mask for the paired footer. Use `<shaughv-mark data-static>` for small or quiet web placements, or static artwork in a fixed export.
 3. **Static icon mark** — the mustache-and-glasses-only variant. Used at favicon scale or when the wordmark would be illegibly small.
 
@@ -35,7 +35,7 @@ Otherwise, JavaScript available and both axes at least 64px?
 
 ---
 
-## Files in this kit
+## Files in the skill
 
 | Path | What it is | When to use |
 |---|---|---|
@@ -246,7 +246,7 @@ This is non-negotiable. The animation is decorative; it must never block reading
 
 | Context | Width / height | Variant | Notes |
 |---|---|---|---|
-| Hero / splash / feature surface | 120–320 px | Animated | The canonical use. Centered or anchored, no chrome around it. |
+| Hero / splash / feature surface | 120–320 px | Animated | Optional placement when the project calls for it. |
 | Primary navbar — desktop | **≥ 64 px** square | Animated (or static) | Production size on emmettshaughnessy.com and SHAUGHV control rooms. |
 | Primary navbar — mobile | **≥ 64 px** square | Animated (or static) | Maintains 44 px minimum tap target with room to spare. |
 | Inline lockup (eyebrow-scale) | < 64 px | **Static wordmark** | Below the animated floor — use `data-static` or `assets/SHAUGHV-Official.svg`. |

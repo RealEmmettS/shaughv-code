@@ -50,7 +50,9 @@ npx skills add RealEmmettS/shaughv-code --skill shaughv-cdn -g
 
 [Quickstart](https://cdn.shaughv.com/quickstart#install-the-cdn-skill) covers
 manual installation and updates. Use `shaughv-cdn` for both site design and
-animated marks. Current CDN guidance takes precedence over bundled examples.
+animated marks. Current CDN guidance takes precedence. Design the structure and
+interactions for the brief. The skill includes the CDN artwork, paired footer,
+mark renderers and motion studies. It supplies no preset site layout.
 
 ## Update
 
