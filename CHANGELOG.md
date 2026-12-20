@@ -1,5 +1,11 @@
 # Changelog
 
+## [1.16.1] - 2026-12-20
+
+### Improved
+- Make bespoke motion a strong recommendation guided by content and audience. Remove the minimum interaction count from both skills and the design guide.
+- Connect the puppet examples to key travel, display projection, pointing limits, grip changes, interrupted idle gestures and the illustrated hover states.
+
 ## [1.16.0] - 2026-12-20
 
 ### Added

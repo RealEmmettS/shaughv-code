@@ -190,10 +190,10 @@ Never as button fills, never as text fills, never as full-bleed backgrounds.
 ### Animation and motion
 
 Read the [live standard](https://cdn.shaughv.com/motion-and-interaction) for
-every CDN site. Give the visitor at least one interaction that explains the
-content or improves their task. Scale the work to the project. A utility might
-recalculate a small graph as a slider moves. A portfolio could unfold a scene
-across several sections. Keep the existing CDN defaults and the destination’s
+every CDN site. Bespoke motion is strongly encouraged when the subject and
+audience invite it. A portfolio might reward a closer look at its drawings.
+A long reading page may work best completely still. There is no motion quota.
+Keep the existing CDN defaults and the destination’s
 navigation, accessible controls and identity intact.
 
 **Plan the movement.** For the [print shop](https://shaughv.com/), paper
