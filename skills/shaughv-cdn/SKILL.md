@@ -74,6 +74,9 @@ of the delivered site. Keep official marks, live type and real UI intact.
 ### Study the puppets and the smaller responses
 
 Look for a detail in the destination material that rewards close attention.
+A quiet page can have an underline that follows focus, a small turn of an
+illustrated dial or subtle feedback on a saved edit. The restraint can be
+as specific to the subject as a fully animated scene.
 Use the [rigging notes](https://cdn.shaughv.com/motion#inside-the-two-portfolios)
 as examples. Their measurements belong to those drawings.
 

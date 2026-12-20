@@ -192,7 +192,7 @@ Never as button fills, never as text fills, never as full-bleed backgrounds.
 Read the [live standard](https://cdn.shaughv.com/motion-and-interaction) for
 every CDN site. Bespoke motion is strongly encouraged when the subject and
 audience invite it. A portfolio might reward a closer look at its drawings.
-A long reading page may work best completely still. There is no motion quota.
+A reading page might move only a small index marker. There is no motion quota.
 Keep the existing CDN defaults and the destination’s
 navigation, accessible controls and identity intact.
 

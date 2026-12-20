@@ -3,7 +3,7 @@
 ## Choose how much movement belongs on the page
 
 ### Improved
-- Your agent can follow a fingertip all the way to the letter appearing on a tiny screen, or study how a single mark turns inside an icon. The subject and the people using the site guide how much of that detail to bring into a new design. A quiet page is a valid choice.
+- Your agent can follow a fingertip all the way to the letter appearing on a tiny screen, or study how a single mark turns inside an icon. The subject and the people using the site guide how much of that detail to bring into a new design. A quiet page might move only an underline or a tiny dial.
 
 ## Build motion from three working sites
 
