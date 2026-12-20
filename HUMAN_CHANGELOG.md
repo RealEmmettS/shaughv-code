@@ -1,5 +1,10 @@
 # Human Changelog
 
+## Keep the contact examples accurate
+
+### Fixed
+- Both sample sites invite questions about the work without advertising availability or promising a reply time. The demo forms make clear that they only preview a confirmation.
+
 ## Design and build with one SHAUGHV skill
 
 ### Improved

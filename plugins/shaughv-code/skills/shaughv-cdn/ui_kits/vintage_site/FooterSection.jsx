@@ -166,7 +166,7 @@ function FooterSection() {
               fontFamily: '"Makira", sans-serif', fontSize: 16, lineHeight: 1.6,
               color: "rgba(250, 250, 248, 0.7)", maxWidth: 360, margin: "0 0 28px", fontWeight: 400,
             }}>
-              Always down to hear about new projects. Shoot me a message.
+              Curious about something I made? Send me a note.
             </p>
             <a href="mailto:hey@emmetts.dev"
               style={{

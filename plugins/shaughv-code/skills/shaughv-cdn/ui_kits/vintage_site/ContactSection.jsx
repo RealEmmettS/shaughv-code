@@ -57,7 +57,7 @@ function ContactSection() {
             fontFamily: '"Makira", sans-serif', fontSize: 17, lineHeight: 1.6,
             color: "var(--fg-muted)", maxWidth: 480, margin: "0 0 36px", fontWeight: 400,
           }}>
-            Open to freelance gigs and full-time roles. Hit me up and let&rsquo;s talk about what you&rsquo;re working on.
+            If you have a question about a project, tell me which one caught your eye.
           </p>
 
           {/* Direct contact card */}
@@ -83,8 +83,8 @@ function ContactSection() {
               display: "flex", justifyContent: "space-between",
               ...MONO, fontSize: "0.6rem", color: "rgba(92, 84, 70, 0.58)",
             }}>
-              <span>Reply time</span>
-              <span style={{ color: "var(--fg)" }}>&lt; 24h</span>
+              <span>Contact</span>
+              <span style={{ color: "var(--fg)" }}>Email</span>
             </div>
           </div>
         </div>
@@ -111,12 +111,12 @@ function ContactSection() {
               <div style={{
                 textAlign: "center", padding: "60px 0",
                 ...MAKIRA_HEAD, fontSize: 22, color: "var(--accent)",
-              }}>Sent. Talk soon.</div>
+              }}>Preview complete. No message was sent.</div>
             ) : (
               <div style={{ display: "grid", gap: 16 }}>
                 <Field label="Name" value={form.name} onChange={(v) => setForm({ ...form, name: v })} placeholder="Your name" />
                 <Field label="Email" value={form.email} onChange={(v) => setForm({ ...form, email: v })} placeholder="hey@you.com" />
-                <Field label="Message" value={form.message} onChange={(v) => setForm({ ...form, message: v })} placeholder="What are you building?" textarea />
+                <Field label="Message" value={form.message} onChange={(v) => setForm({ ...form, message: v })} placeholder="What would you like to know?" textarea />
                 <button onClick={() => setSent(true)}
                   style={{
                     ...MONO, fontSize: "0.72rem",
@@ -130,7 +130,7 @@ function ContactSection() {
                   onMouseEnter={(e) => (e.currentTarget.style.background = "var(--sv-sage-dark)")}
                   onMouseLeave={(e) => (e.currentTarget.style.background = "var(--accent)")}
                 >
-                  Send Message
+                  Preview confirmation
                   <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth={2}><path d="M5 12h14" /><path d="M13 5l7 7-7 7" /></svg>
                 </button>
               </div>
