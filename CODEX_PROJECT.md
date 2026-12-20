@@ -5,8 +5,8 @@
 `shaughv-code` is Emmett Shaughnessy's personal cross-agent skill bundle. The
 repository root is the authoring source for Claude Code and skills.sh-compatible
 agents; `plugins/shaughv-code/` is a generated, self-contained Codex package.
-The CDN and design skills cover live resource discovery and project-specific
-implementation. Every CDN site pairs the wordmark and family crest in the
+The `shaughv-cdn` skill owns SHAUGHV design, asset discovery, motion, the
+animated mark and project implementation. Live CDN defaults take priority. Every CDN site pairs the wordmark and family crest in the
 footer with the viewer’s current year and both rightsholder names. The design
 kit demonstrates left-aligned, centered and custom footer layouts.
 
@@ -17,13 +17,13 @@ kit demonstrates left-aligned, centered and custom footer layouts.
 > with the manifests and the generated package. Update them in the same commit as
 > any version bump; see the release workflow below.
 
-- **Current release:** 1.16.1 (20 December 2026).
+- **Current release:** 1.17.0 (20 December 2026).
 - **Default branch:** `main`.
 - **Repository:** `RealEmmettS/shaughv-code`.
 - **Primary purpose:** Maintain one editable source of truth for Emmett's
   reusable skills and the explicitly approved Claude-only slash command.
 - **Current state:** Claude and Codex plugin manifests are version-aligned; the
-  generated Codex package contains 31 skill directories and 488 files.
+  generated Codex package contains 29 skill directories and 486 files.
 - **Validation:** `pwsh ./build-codex-plugin.ps1 -Check` rebuilds into a
   temporary directory, compares file hashes, checks manifest version lockstep,
   and enforces the Windows clone-path ceiling.
@@ -127,6 +127,103 @@ in the indent runs, which broke copy-paste).
 │   └── workflows
 │       └── validate.yml
 ├── assets
+│   ├── design-originals
+│   │   ├── fonts
+│   │   │   ├── Gail-Rock-Bold.woff2
+│   │   │   ├── Gail-Rock-Extralight.woff2
+│   │   │   ├── Gail-Rock-Light.woff2
+│   │   │   ├── Gail-Rock-Medium.woff2
+│   │   │   ├── Gail-Rock-Regular.woff2
+│   │   │   ├── Gail-Rock-Semibold.woff2
+│   │   │   ├── Gail-Rock-Thin.woff2
+│   │   │   ├── Makira-Black.woff2
+│   │   │   ├── Makira-Bold.woff2
+│   │   │   ├── Makira-ExtraBold.woff2
+│   │   │   ├── Makira-Medium.woff2
+│   │   │   ├── Makira-Regular.woff2
+│   │   │   └── Makira-SemiBold.woff2
+│   │   └── uploads
+│   │       ├── figurine_404.svg
+│   │       ├── figurine_header-857c9e16.svg
+│   │       ├── figurine_header.svg
+│   │       ├── IBMPlexMono-Bold-00f39625.woff2
+│   │       ├── IBMPlexMono-Bold-7631bb97.woff
+│   │       ├── IBMPlexMono-Bold.woff
+│   │       ├── IBMPlexMono-Bold.woff2
+│   │       ├── IBMPlexMono-BoldItalic-9d07b353.woff2
+│   │       ├── IBMPlexMono-BoldItalic-f2f7af62.woff
+│   │       ├── IBMPlexMono-BoldItalic.woff
+│   │       ├── IBMPlexMono-BoldItalic.woff2
+│   │       ├── IBMPlexMono-ExtraLight-1f8e21d5.woff
+│   │       ├── IBMPlexMono-ExtraLight-e5efad45.woff2
+│   │       ├── IBMPlexMono-ExtraLight.woff
+│   │       ├── IBMPlexMono-ExtraLight.woff2
+│   │       ├── IBMPlexMono-ExtraLightItalic-72240cf7.woff2
+│   │       ├── IBMPlexMono-ExtraLightItalic-d70c25fe.woff
+│   │       ├── IBMPlexMono-ExtraLightItalic.woff
+│   │       ├── IBMPlexMono-ExtraLightItalic.woff2
+│   │       ├── IBMPlexMono-Italic-1843c0dc.woff
+│   │       ├── IBMPlexMono-Italic-aafe9077.woff2
+│   │       ├── IBMPlexMono-Italic.woff
+│   │       ├── IBMPlexMono-Italic.woff2
+│   │       ├── IBMPlexMono-Light-1b891bd6.woff2
+│   │       ├── IBMPlexMono-Light-eb1fccac.woff
+│   │       ├── IBMPlexMono-Light.woff
+│   │       ├── IBMPlexMono-Light.woff2
+│   │       ├── IBMPlexMono-LightItalic-b0dfe403.woff2
+│   │       ├── IBMPlexMono-LightItalic-bd04b7c0.woff
+│   │       ├── IBMPlexMono-LightItalic.woff
+│   │       ├── IBMPlexMono-LightItalic.woff2
+│   │       ├── IBMPlexMono-Medium-ad59ae21.woff2
+│   │       ├── IBMPlexMono-Medium-f1b29d16.woff
+│   │       ├── IBMPlexMono-Medium.woff
+│   │       ├── IBMPlexMono-Medium.woff2
+│   │       ├── IBMPlexMono-MediumItalic-723b6432.woff
+│   │       ├── IBMPlexMono-MediumItalic-e53906ea.woff2
+│   │       ├── IBMPlexMono-MediumItalic.woff
+│   │       ├── IBMPlexMono-MediumItalic.woff2
+│   │       ├── IBMPlexMono-Regular-0af5656d.woff2
+│   │       ├── IBMPlexMono-Regular-134dcad4.woff
+│   │       ├── IBMPlexMono-Regular.woff
+│   │       ├── IBMPlexMono-Regular.woff2
+│   │       ├── IBMPlexMono-SemiBold-3b6fcb91.woff
+│   │       ├── IBMPlexMono-SemiBold-a7cc7bc1.woff2
+│   │       ├── IBMPlexMono-SemiBold.woff
+│   │       ├── IBMPlexMono-SemiBold.woff2
+│   │       ├── IBMPlexMono-SemiBoldItalic-86ffa47b.woff
+│   │       ├── IBMPlexMono-SemiBoldItalic-c3622eb4.woff2
+│   │       ├── IBMPlexMono-SemiBoldItalic.woff
+│   │       ├── IBMPlexMono-SemiBoldItalic.woff2
+│   │       ├── IBMPlexMono-Thin-183c7b9c.woff
+│   │       ├── IBMPlexMono-Thin-72ad3a05.woff2
+│   │       ├── IBMPlexMono-Thin.woff
+│   │       ├── IBMPlexMono-Thin.woff2
+│   │       ├── IBMPlexMono-ThinItalic-3f0645c4.woff2
+│   │       ├── IBMPlexMono-ThinItalic-f62a3613.woff
+│   │       ├── IBMPlexMono-ThinItalic.woff
+│   │       ├── IBMPlexMono-ThinItalic.woff2
+│   │       ├── Makira-Black.woff
+│   │       ├── Makira-Black.woff2
+│   │       ├── Makira-Bold.woff
+│   │       ├── Makira-Bold.woff2
+│   │       ├── Makira-ExtraBold.woff
+│   │       ├── Makira-ExtraBold.woff2
+│   │       ├── Makira-Medium.woff
+│   │       ├── Makira-Medium.woff2
+│   │       ├── Makira-Regular.woff
+│   │       ├── Makira-Regular.woff2
+│   │       ├── Makira-SemiBold.woff
+│   │       ├── Makira-SemiBold.woff2
+│   │       ├── SHAUGHV AWS Logo List.md
+│   │       ├── SHAUGHV-Favicon-Dark-Alt.svg
+│   │       ├── SHAUGHV-Favicon-Dark.svg
+│   │       ├── SHAUGHV-Favicon-Light-Alt.svg
+│   │       ├── SHAUGHV-Favicon-Light.svg
+│   │       ├── SHAUGHV-Green.png
+│   │       ├── SHAUGHV-Official-63b30679.svg
+│   │       ├── SHAUGHV-Official.svg
+│   │       ├── SHAUGHV-Orange.png
+│   │       └── Unbounded-Blond.woff2
 │   ├── shaughv-icon-dark.png
 │   └── shaughv-icon-light.png
 ├── commands
@@ -136,6 +233,103 @@ in the indent runs, which broke copy-paste).
 │       ├── .codex-plugin
 │       │   └── plugin.json
 │       ├── assets
+│       │   ├── design-originals
+│       │   │   ├── fonts
+│       │   │   │   ├── Gail-Rock-Bold.woff2
+│       │   │   │   ├── Gail-Rock-Extralight.woff2
+│       │   │   │   ├── Gail-Rock-Light.woff2
+│       │   │   │   ├── Gail-Rock-Medium.woff2
+│       │   │   │   ├── Gail-Rock-Regular.woff2
+│       │   │   │   ├── Gail-Rock-Semibold.woff2
+│       │   │   │   ├── Gail-Rock-Thin.woff2
+│       │   │   │   ├── Makira-Black.woff2
+│       │   │   │   ├── Makira-Bold.woff2
+│       │   │   │   ├── Makira-ExtraBold.woff2
+│       │   │   │   ├── Makira-Medium.woff2
+│       │   │   │   ├── Makira-Regular.woff2
+│       │   │   │   └── Makira-SemiBold.woff2
+│       │   │   └── uploads
+│       │   │       ├── figurine_404.svg
+│       │   │       ├── figurine_header-857c9e16.svg
+│       │   │       ├── figurine_header.svg
+│       │   │       ├── IBMPlexMono-Bold-00f39625.woff2
+│       │   │       ├── IBMPlexMono-Bold-7631bb97.woff
+│       │   │       ├── IBMPlexMono-Bold.woff
+│       │   │       ├── IBMPlexMono-Bold.woff2
+│       │   │       ├── IBMPlexMono-BoldItalic-9d07b353.woff2
+│       │   │       ├── IBMPlexMono-BoldItalic-f2f7af62.woff
+│       │   │       ├── IBMPlexMono-BoldItalic.woff
+│       │   │       ├── IBMPlexMono-BoldItalic.woff2
+│       │   │       ├── IBMPlexMono-ExtraLight-1f8e21d5.woff
+│       │   │       ├── IBMPlexMono-ExtraLight-e5efad45.woff2
+│       │   │       ├── IBMPlexMono-ExtraLight.woff
+│       │   │       ├── IBMPlexMono-ExtraLight.woff2
+│       │   │       ├── IBMPlexMono-ExtraLightItalic-72240cf7.woff2
+│       │   │       ├── IBMPlexMono-ExtraLightItalic-d70c25fe.woff
+│       │   │       ├── IBMPlexMono-ExtraLightItalic.woff
+│       │   │       ├── IBMPlexMono-ExtraLightItalic.woff2
+│       │   │       ├── IBMPlexMono-Italic-1843c0dc.woff
+│       │   │       ├── IBMPlexMono-Italic-aafe9077.woff2
+│       │   │       ├── IBMPlexMono-Italic.woff
+│       │   │       ├── IBMPlexMono-Italic.woff2
+│       │   │       ├── IBMPlexMono-Light-1b891bd6.woff2
+│       │   │       ├── IBMPlexMono-Light-eb1fccac.woff
+│       │   │       ├── IBMPlexMono-Light.woff
+│       │   │       ├── IBMPlexMono-Light.woff2
+│       │   │       ├── IBMPlexMono-LightItalic-b0dfe403.woff2
+│       │   │       ├── IBMPlexMono-LightItalic-bd04b7c0.woff
+│       │   │       ├── IBMPlexMono-LightItalic.woff
+│       │   │       ├── IBMPlexMono-LightItalic.woff2
+│       │   │       ├── IBMPlexMono-Medium-ad59ae21.woff2
+│       │   │       ├── IBMPlexMono-Medium-f1b29d16.woff
+│       │   │       ├── IBMPlexMono-Medium.woff
+│       │   │       ├── IBMPlexMono-Medium.woff2
+│       │   │       ├── IBMPlexMono-MediumItalic-723b6432.woff
+│       │   │       ├── IBMPlexMono-MediumItalic-e53906ea.woff2
+│       │   │       ├── IBMPlexMono-MediumItalic.woff
+│       │   │       ├── IBMPlexMono-MediumItalic.woff2
+│       │   │       ├── IBMPlexMono-Regular-0af5656d.woff2
+│       │   │       ├── IBMPlexMono-Regular-134dcad4.woff
+│       │   │       ├── IBMPlexMono-Regular.woff
+│       │   │       ├── IBMPlexMono-Regular.woff2
+│       │   │       ├── IBMPlexMono-SemiBold-3b6fcb91.woff
+│       │   │       ├── IBMPlexMono-SemiBold-a7cc7bc1.woff2
+│       │   │       ├── IBMPlexMono-SemiBold.woff
+│       │   │       ├── IBMPlexMono-SemiBold.woff2
+│       │   │       ├── IBMPlexMono-SemiBoldItalic-86ffa47b.woff
+│       │   │       ├── IBMPlexMono-SemiBoldItalic-c3622eb4.woff2
+│       │   │       ├── IBMPlexMono-SemiBoldItalic.woff
+│       │   │       ├── IBMPlexMono-SemiBoldItalic.woff2
+│       │   │       ├── IBMPlexMono-Thin-183c7b9c.woff
+│       │   │       ├── IBMPlexMono-Thin-72ad3a05.woff2
+│       │   │       ├── IBMPlexMono-Thin.woff
+│       │   │       ├── IBMPlexMono-Thin.woff2
+│       │   │       ├── IBMPlexMono-ThinItalic-3f0645c4.woff2
+│       │   │       ├── IBMPlexMono-ThinItalic-f62a3613.woff
+│       │   │       ├── IBMPlexMono-ThinItalic.woff
+│       │   │       ├── IBMPlexMono-ThinItalic.woff2
+│       │   │       ├── Makira-Black.woff
+│       │   │       ├── Makira-Black.woff2
+│       │   │       ├── Makira-Bold.woff
+│       │   │       ├── Makira-Bold.woff2
+│       │   │       ├── Makira-ExtraBold.woff
+│       │   │       ├── Makira-ExtraBold.woff2
+│       │   │       ├── Makira-Medium.woff
+│       │   │       ├── Makira-Medium.woff2
+│       │   │       ├── Makira-Regular.woff
+│       │   │       ├── Makira-Regular.woff2
+│       │   │       ├── Makira-SemiBold.woff
+│       │   │       ├── Makira-SemiBold.woff2
+│       │   │       ├── SHAUGHV AWS Logo List.md
+│       │   │       ├── SHAUGHV-Favicon-Dark-Alt.svg
+│       │   │       ├── SHAUGHV-Favicon-Dark.svg
+│       │   │       ├── SHAUGHV-Favicon-Light-Alt.svg
+│       │   │       ├── SHAUGHV-Favicon-Light.svg
+│       │   │       ├── SHAUGHV-Green.png
+│       │   │       ├── SHAUGHV-Official-63b30679.svg
+│       │   │       ├── SHAUGHV-Official.svg
+│       │   │       ├── SHAUGHV-Orange.png
+│       │   │       └── Unbounded-Blond.woff2
 │       │   ├── shaughv-icon-dark.png
 │       │   └── shaughv-icon-light.png
 │       └── skills
@@ -475,13 +669,7 @@ in the indent runs, which broke copy-paste).
 │           │   │   ├── impact_stats.py
 │           │   │   └── secret_scan.py
 │           │   └── SKILL.md
-│           ├── shaughv-animated-brandmark
-│           │   ├── references
-│           │   │   └── implementation.md
-│           │   └── SKILL.md
 │           ├── shaughv-cdn
-│           │   └── SKILL.md
-│           ├── shaughv-design
 │           │   ├── assets
 │           │   │   ├── crests
 │           │   │   │   ├── crest-info.json
@@ -508,6 +696,7 @@ in the indent runs, which broke copy-paste).
 │           │   │   ├── SHAUGHV-Favicon-Dark.svg
 │           │   │   ├── SHAUGHV-Favicon-Light-Alt.svg
 │           │   │   ├── SHAUGHV-Favicon-Light.svg
+│           │   │   ├── SHAUGHV-Footer-Wordmark.svg
 │           │   │   ├── SHAUGHV-Green.png
 │           │   │   ├── shaughv-loader.js
 │           │   │   ├── SHAUGHV-Official.svg
@@ -516,19 +705,6 @@ in the indent runs, which broke copy-paste).
 │           │   │   ├── footer.css
 │           │   │   └── footer.html
 │           │   ├── fonts
-│           │   │   ├── Gail-Rock-Bold.woff2
-│           │   │   ├── Gail-Rock-Extralight.woff2
-│           │   │   ├── Gail-Rock-Light.woff2
-│           │   │   ├── Gail-Rock-Medium.woff2
-│           │   │   ├── Gail-Rock-Regular.woff2
-│           │   │   ├── Gail-Rock-Semibold.woff2
-│           │   │   ├── Gail-Rock-Thin.woff2
-│           │   │   ├── Makira-Black.woff2
-│           │   │   ├── Makira-Bold.woff2
-│           │   │   ├── Makira-ExtraBold.woff2
-│           │   │   ├── Makira-Medium.woff2
-│           │   │   ├── Makira-Regular.woff2
-│           │   │   ├── Makira-SemiBold.woff2
 │           │   │   ├── PaperMono-Bold.woff2
 │           │   │   ├── PaperMono-ExtraBold.woff2
 │           │   │   ├── PaperMono-ExtraLight.woff2
@@ -572,7 +748,8 @@ in the indent runs, which broke copy-paste).
 │           │   │   └── type-mono.html
 │           │   ├── references
 │           │   │   ├── fonts.md
-│           │   │   └── footer.md
+│           │   │   ├── footer.md
+│           │   │   └── motion.md
 │           │   ├── ui_kits
 │           │   │   ├── personal_site
 │           │   │   │   ├── About.jsx
@@ -599,88 +776,6 @@ in the indent runs, which broke copy-paste).
 │           │   │       ├── ProjectsSection.jsx
 │           │   │       ├── README.md
 │           │   │       └── SkillsSection.jsx
-│           │   ├── uploads
-│           │   │   ├── figurine_404.svg
-│           │   │   ├── figurine_header-857c9e16.svg
-│           │   │   ├── figurine_header.svg
-│           │   │   ├── IBMPlexMono-Bold-00f39625.woff2
-│           │   │   ├── IBMPlexMono-Bold-7631bb97.woff
-│           │   │   ├── IBMPlexMono-Bold.woff
-│           │   │   ├── IBMPlexMono-Bold.woff2
-│           │   │   ├── IBMPlexMono-BoldItalic-9d07b353.woff2
-│           │   │   ├── IBMPlexMono-BoldItalic-f2f7af62.woff
-│           │   │   ├── IBMPlexMono-BoldItalic.woff
-│           │   │   ├── IBMPlexMono-BoldItalic.woff2
-│           │   │   ├── IBMPlexMono-ExtraLight-1f8e21d5.woff
-│           │   │   ├── IBMPlexMono-ExtraLight-e5efad45.woff2
-│           │   │   ├── IBMPlexMono-ExtraLight.woff
-│           │   │   ├── IBMPlexMono-ExtraLight.woff2
-│           │   │   ├── IBMPlexMono-ExtraLightItalic-72240cf7.woff2
-│           │   │   ├── IBMPlexMono-ExtraLightItalic-d70c25fe.woff
-│           │   │   ├── IBMPlexMono-ExtraLightItalic.woff
-│           │   │   ├── IBMPlexMono-ExtraLightItalic.woff2
-│           │   │   ├── IBMPlexMono-Italic-1843c0dc.woff
-│           │   │   ├── IBMPlexMono-Italic-aafe9077.woff2
-│           │   │   ├── IBMPlexMono-Italic.woff
-│           │   │   ├── IBMPlexMono-Italic.woff2
-│           │   │   ├── IBMPlexMono-Light-1b891bd6.woff2
-│           │   │   ├── IBMPlexMono-Light-eb1fccac.woff
-│           │   │   ├── IBMPlexMono-Light.woff
-│           │   │   ├── IBMPlexMono-Light.woff2
-│           │   │   ├── IBMPlexMono-LightItalic-b0dfe403.woff2
-│           │   │   ├── IBMPlexMono-LightItalic-bd04b7c0.woff
-│           │   │   ├── IBMPlexMono-LightItalic.woff
-│           │   │   ├── IBMPlexMono-LightItalic.woff2
-│           │   │   ├── IBMPlexMono-Medium-ad59ae21.woff2
-│           │   │   ├── IBMPlexMono-Medium-f1b29d16.woff
-│           │   │   ├── IBMPlexMono-Medium.woff
-│           │   │   ├── IBMPlexMono-Medium.woff2
-│           │   │   ├── IBMPlexMono-MediumItalic-723b6432.woff
-│           │   │   ├── IBMPlexMono-MediumItalic-e53906ea.woff2
-│           │   │   ├── IBMPlexMono-MediumItalic.woff
-│           │   │   ├── IBMPlexMono-MediumItalic.woff2
-│           │   │   ├── IBMPlexMono-Regular-0af5656d.woff2
-│           │   │   ├── IBMPlexMono-Regular-134dcad4.woff
-│           │   │   ├── IBMPlexMono-Regular.woff
-│           │   │   ├── IBMPlexMono-Regular.woff2
-│           │   │   ├── IBMPlexMono-SemiBold-3b6fcb91.woff
-│           │   │   ├── IBMPlexMono-SemiBold-a7cc7bc1.woff2
-│           │   │   ├── IBMPlexMono-SemiBold.woff
-│           │   │   ├── IBMPlexMono-SemiBold.woff2
-│           │   │   ├── IBMPlexMono-SemiBoldItalic-86ffa47b.woff
-│           │   │   ├── IBMPlexMono-SemiBoldItalic-c3622eb4.woff2
-│           │   │   ├── IBMPlexMono-SemiBoldItalic.woff
-│           │   │   ├── IBMPlexMono-SemiBoldItalic.woff2
-│           │   │   ├── IBMPlexMono-Thin-183c7b9c.woff
-│           │   │   ├── IBMPlexMono-Thin-72ad3a05.woff2
-│           │   │   ├── IBMPlexMono-Thin.woff
-│           │   │   ├── IBMPlexMono-Thin.woff2
-│           │   │   ├── IBMPlexMono-ThinItalic-3f0645c4.woff2
-│           │   │   ├── IBMPlexMono-ThinItalic-f62a3613.woff
-│           │   │   ├── IBMPlexMono-ThinItalic.woff
-│           │   │   ├── IBMPlexMono-ThinItalic.woff2
-│           │   │   ├── Makira-Black.woff
-│           │   │   ├── Makira-Black.woff2
-│           │   │   ├── Makira-Bold.woff
-│           │   │   ├── Makira-Bold.woff2
-│           │   │   ├── Makira-ExtraBold.woff
-│           │   │   ├── Makira-ExtraBold.woff2
-│           │   │   ├── Makira-Medium.woff
-│           │   │   ├── Makira-Medium.woff2
-│           │   │   ├── Makira-Regular.woff
-│           │   │   ├── Makira-Regular.woff2
-│           │   │   ├── Makira-SemiBold.woff
-│           │   │   ├── Makira-SemiBold.woff2
-│           │   │   ├── SHAUGHV AWS Logo List.md
-│           │   │   ├── SHAUGHV-Favicon-Dark-Alt.svg
-│           │   │   ├── SHAUGHV-Favicon-Dark.svg
-│           │   │   ├── SHAUGHV-Favicon-Light-Alt.svg
-│           │   │   ├── SHAUGHV-Favicon-Light.svg
-│           │   │   ├── SHAUGHV-Green.png
-│           │   │   ├── SHAUGHV-Official-63b30679.svg
-│           │   │   ├── SHAUGHV-Official.svg
-│           │   │   ├── SHAUGHV-Orange.png
-│           │   │   └── Unbounded-Blond.woff2
 │           │   ├── BRANDMARK.md
 │           │   ├── colors_and_type.css
 │           │   ├── README.md
@@ -1049,13 +1144,7 @@ in the indent runs, which broke copy-paste).
 │   │   │   ├── impact_stats.py
 │   │   │   └── secret_scan.py
 │   │   └── SKILL.md
-│   ├── shaughv-animated-brandmark
-│   │   ├── references
-│   │   │   └── implementation.md
-│   │   └── SKILL.md
 │   ├── shaughv-cdn
-│   │   └── SKILL.md
-│   ├── shaughv-design
 │   │   ├── assets
 │   │   │   ├── crests
 │   │   │   │   ├── crest-info.json
@@ -1082,6 +1171,7 @@ in the indent runs, which broke copy-paste).
 │   │   │   ├── SHAUGHV-Favicon-Dark.svg
 │   │   │   ├── SHAUGHV-Favicon-Light-Alt.svg
 │   │   │   ├── SHAUGHV-Favicon-Light.svg
+│   │   │   ├── SHAUGHV-Footer-Wordmark.svg
 │   │   │   ├── SHAUGHV-Green.png
 │   │   │   ├── shaughv-loader.js
 │   │   │   ├── SHAUGHV-Official.svg
@@ -1090,19 +1180,6 @@ in the indent runs, which broke copy-paste).
 │   │   │   ├── footer.css
 │   │   │   └── footer.html
 │   │   ├── fonts
-│   │   │   ├── Gail-Rock-Bold.woff2
-│   │   │   ├── Gail-Rock-Extralight.woff2
-│   │   │   ├── Gail-Rock-Light.woff2
-│   │   │   ├── Gail-Rock-Medium.woff2
-│   │   │   ├── Gail-Rock-Regular.woff2
-│   │   │   ├── Gail-Rock-Semibold.woff2
-│   │   │   ├── Gail-Rock-Thin.woff2
-│   │   │   ├── Makira-Black.woff2
-│   │   │   ├── Makira-Bold.woff2
-│   │   │   ├── Makira-ExtraBold.woff2
-│   │   │   ├── Makira-Medium.woff2
-│   │   │   ├── Makira-Regular.woff2
-│   │   │   ├── Makira-SemiBold.woff2
 │   │   │   ├── PaperMono-Bold.woff2
 │   │   │   ├── PaperMono-ExtraBold.woff2
 │   │   │   ├── PaperMono-ExtraLight.woff2
@@ -1146,7 +1223,8 @@ in the indent runs, which broke copy-paste).
 │   │   │   └── type-mono.html
 │   │   ├── references
 │   │   │   ├── fonts.md
-│   │   │   └── footer.md
+│   │   │   ├── footer.md
+│   │   │   └── motion.md
 │   │   ├── ui_kits
 │   │   │   ├── personal_site
 │   │   │   │   ├── About.jsx
@@ -1173,88 +1251,6 @@ in the indent runs, which broke copy-paste).
 │   │   │       ├── ProjectsSection.jsx
 │   │   │       ├── README.md
 │   │   │       └── SkillsSection.jsx
-│   │   ├── uploads
-│   │   │   ├── figurine_404.svg
-│   │   │   ├── figurine_header-857c9e16.svg
-│   │   │   ├── figurine_header.svg
-│   │   │   ├── IBMPlexMono-Bold-00f39625.woff2
-│   │   │   ├── IBMPlexMono-Bold-7631bb97.woff
-│   │   │   ├── IBMPlexMono-Bold.woff
-│   │   │   ├── IBMPlexMono-Bold.woff2
-│   │   │   ├── IBMPlexMono-BoldItalic-9d07b353.woff2
-│   │   │   ├── IBMPlexMono-BoldItalic-f2f7af62.woff
-│   │   │   ├── IBMPlexMono-BoldItalic.woff
-│   │   │   ├── IBMPlexMono-BoldItalic.woff2
-│   │   │   ├── IBMPlexMono-ExtraLight-1f8e21d5.woff
-│   │   │   ├── IBMPlexMono-ExtraLight-e5efad45.woff2
-│   │   │   ├── IBMPlexMono-ExtraLight.woff
-│   │   │   ├── IBMPlexMono-ExtraLight.woff2
-│   │   │   ├── IBMPlexMono-ExtraLightItalic-72240cf7.woff2
-│   │   │   ├── IBMPlexMono-ExtraLightItalic-d70c25fe.woff
-│   │   │   ├── IBMPlexMono-ExtraLightItalic.woff
-│   │   │   ├── IBMPlexMono-ExtraLightItalic.woff2
-│   │   │   ├── IBMPlexMono-Italic-1843c0dc.woff
-│   │   │   ├── IBMPlexMono-Italic-aafe9077.woff2
-│   │   │   ├── IBMPlexMono-Italic.woff
-│   │   │   ├── IBMPlexMono-Italic.woff2
-│   │   │   ├── IBMPlexMono-Light-1b891bd6.woff2
-│   │   │   ├── IBMPlexMono-Light-eb1fccac.woff
-│   │   │   ├── IBMPlexMono-Light.woff
-│   │   │   ├── IBMPlexMono-Light.woff2
-│   │   │   ├── IBMPlexMono-LightItalic-b0dfe403.woff2
-│   │   │   ├── IBMPlexMono-LightItalic-bd04b7c0.woff
-│   │   │   ├── IBMPlexMono-LightItalic.woff
-│   │   │   ├── IBMPlexMono-LightItalic.woff2
-│   │   │   ├── IBMPlexMono-Medium-ad59ae21.woff2
-│   │   │   ├── IBMPlexMono-Medium-f1b29d16.woff
-│   │   │   ├── IBMPlexMono-Medium.woff
-│   │   │   ├── IBMPlexMono-Medium.woff2
-│   │   │   ├── IBMPlexMono-MediumItalic-723b6432.woff
-│   │   │   ├── IBMPlexMono-MediumItalic-e53906ea.woff2
-│   │   │   ├── IBMPlexMono-MediumItalic.woff
-│   │   │   ├── IBMPlexMono-MediumItalic.woff2
-│   │   │   ├── IBMPlexMono-Regular-0af5656d.woff2
-│   │   │   ├── IBMPlexMono-Regular-134dcad4.woff
-│   │   │   ├── IBMPlexMono-Regular.woff
-│   │   │   ├── IBMPlexMono-Regular.woff2
-│   │   │   ├── IBMPlexMono-SemiBold-3b6fcb91.woff
-│   │   │   ├── IBMPlexMono-SemiBold-a7cc7bc1.woff2
-│   │   │   ├── IBMPlexMono-SemiBold.woff
-│   │   │   ├── IBMPlexMono-SemiBold.woff2
-│   │   │   ├── IBMPlexMono-SemiBoldItalic-86ffa47b.woff
-│   │   │   ├── IBMPlexMono-SemiBoldItalic-c3622eb4.woff2
-│   │   │   ├── IBMPlexMono-SemiBoldItalic.woff
-│   │   │   ├── IBMPlexMono-SemiBoldItalic.woff2
-│   │   │   ├── IBMPlexMono-Thin-183c7b9c.woff
-│   │   │   ├── IBMPlexMono-Thin-72ad3a05.woff2
-│   │   │   ├── IBMPlexMono-Thin.woff
-│   │   │   ├── IBMPlexMono-Thin.woff2
-│   │   │   ├── IBMPlexMono-ThinItalic-3f0645c4.woff2
-│   │   │   ├── IBMPlexMono-ThinItalic-f62a3613.woff
-│   │   │   ├── IBMPlexMono-ThinItalic.woff
-│   │   │   ├── IBMPlexMono-ThinItalic.woff2
-│   │   │   ├── Makira-Black.woff
-│   │   │   ├── Makira-Black.woff2
-│   │   │   ├── Makira-Bold.woff
-│   │   │   ├── Makira-Bold.woff2
-│   │   │   ├── Makira-ExtraBold.woff
-│   │   │   ├── Makira-ExtraBold.woff2
-│   │   │   ├── Makira-Medium.woff
-│   │   │   ├── Makira-Medium.woff2
-│   │   │   ├── Makira-Regular.woff
-│   │   │   ├── Makira-Regular.woff2
-│   │   │   ├── Makira-SemiBold.woff
-│   │   │   ├── Makira-SemiBold.woff2
-│   │   │   ├── SHAUGHV AWS Logo List.md
-│   │   │   ├── SHAUGHV-Favicon-Dark-Alt.svg
-│   │   │   ├── SHAUGHV-Favicon-Dark.svg
-│   │   │   ├── SHAUGHV-Favicon-Light-Alt.svg
-│   │   │   ├── SHAUGHV-Favicon-Light.svg
-│   │   │   ├── SHAUGHV-Green.png
-│   │   │   ├── SHAUGHV-Official-63b30679.svg
-│   │   │   ├── SHAUGHV-Official.svg
-│   │   │   ├── SHAUGHV-Orange.png
-│   │   │   └── Unbounded-Blond.woff2
 │   │   ├── BRANDMARK.md
 │   │   ├── colors_and_type.css
 │   │   ├── README.md

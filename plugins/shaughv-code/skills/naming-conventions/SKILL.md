@@ -113,7 +113,7 @@ The six steps are non-negotiable. The third one is the single most common skippe
 
 ## What this skill is NOT
 
-- **SHAUGHV brand visual design** (color tokens, type scale, mark variants, motion vocabulary) — defer to the `shaughv-design` skill. Token *naming* belongs there because it sits with the design system.
+- **SHAUGHV brand visual design** (color tokens, type scale, mark variants, motion vocabulary) — defer to the `shaughv-cdn` skill. Token *naming* belongs there because it sits with the design system.
 - **HTTP API endpoint design** — separate concern; not covered here.
 - **Product / marketing / external naming** — out of scope.
 - **Renaming sweeps of existing artifacts** — this skill governs the names of *new* things and the response to tool-junked names. It does NOT mandate a sweep through existing repos to rename things; opportunistic cleanup as artifacts are touched is preferred over a migration project.
@@ -130,7 +130,7 @@ The six steps are non-negotiable. The third one is the single most common skippe
 
 ## Related skills
 
-- **`shaughv-design`** — SHAUGHV brand visual design system. Token names (color, type, spacing, motion) live there because they sit alongside the design tokens themselves; this skill defers to it for any visual-design naming decision.
+- **`shaughv-cdn`** — SHAUGHV brand visual design system. Token names (color, type, spacing, motion) live there because they sit alongside the design tokens themselves; this skill defers to it for any visual-design naming decision.
 - **`human-changelog`** — keeps a plain-English `HUMAN_CHANGELOG.md` in lockstep with `CHANGELOG.md`. The "sentinel docs UPPERCASE" rule here applies to both filenames.
 
 ## Version & ownership

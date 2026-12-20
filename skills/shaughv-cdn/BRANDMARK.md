@@ -103,7 +103,7 @@ handle.destroy();
 
 ### B) React + Framer Motion codebase
 
-If the consumer already uses `framer-motion`, copy `assets/AnimatedBrandMark.jsx` into the project, rename the import to `.tsx` if needed, and use it directly:
+If the consumer already uses `framer-motion`, copy `assets/AnimatedBrandMark.jsx` into the project, save the typed source as `AnimatedBrandMark.tsx`, and use it directly:
 
 ```tsx
 import AnimatedBrandMark from "./components/AnimatedBrandMark";
@@ -132,6 +132,24 @@ Use the static wordmark — `assets/SHAUGHV-Official.svg`. Embed it once per sur
 ## The animation, fully specified
 
 This is what the vanilla JS file and the React component both implement. Reproduce it exactly if you ever need to port to another framework (CSS animations, Lottie, GSAP, etc.).
+
+### Layers, accessibility and cleanup
+
+Take the paths, transforms, stroke widths and fill rules from the live animated
+renderer. Its portrait uses only the two facial shapes. Never include the
+favicon background rectangle. In a manual port use independent groups for
+letters, decorations and icon. Keep the same `viewBox` and reserve the host
+box through the gap between states. Expose a single accessible image name.
+Hide a duplicate image when adjacent text already names the link.
+
+For React with Framer Motion, use the included [typed component](assets/AnimatedBrandMark.jsx).
+The file contains TypeScript. Keep one `useAnimation()` controller per group.
+Set `custom={index}` within each group. Draw path `i` after `i * stagger` and
+erase after `(count - 1 - i) * stagger`. Convert milliseconds to seconds at
+the Framer Motion boundary. Cancel between phases on unmount, stop all three
+controllers, clear timers and resolve pending waits. Under reduced motion
+leave the filled wordmark in place. Test a route change during the pause.
+Use the static form below the size threshold in custom ports.
 
 ### Two visual states
 
@@ -293,7 +311,7 @@ The label is **optional context** (which surface? which app?). Without it, the m
 
 If you must port this animation (e.g. to Lottie, GSAP, CSS-only, Svelte motion, native iOS Core Animation), use this checklist:
 
-- [ ] Use the exact `d` attributes from `assets/SHAUGHV-Official.svg`. The vanilla JS file lists them as `WORDMARK[*].d` and `ICON[*].d`.
+- [ ] Use the exact `d` attributes from the current renderer. The vanilla JS file lists them as `WORDMARK[*].d` and `ICON[*].d`.
 - [ ] Match the transforms (`matrix(...)` strings) verbatim — they position the mustache + glasses overlay correctly relative to the letters and scale up correctly in the icon variant.
 - [ ] Apply `pathLength="1"` on every path so dash math is normalized (no `getTotalLength()` calls; no per-path tuning).
 - [ ] Match HOLD / PAUSE / STAGGER / STROKE / FILL constants exactly.
