@@ -27,7 +27,7 @@ codex plugin add shaughv-code@shaughv-code
 ```
 
 Codex installs the generated package under `plugins/shaughv-code/`. Both
-plugins include the same 27 skills. The video command is exclusive to Claude Code.
+plugins include the same 20 skills. The video command is exclusive to Claude Code.
 
 ### Alternative: install skills-only with `npx skills`
 
@@ -96,8 +96,6 @@ Skills load when relevant. To choose one explicitly, try
 | Learn or communicate | `learn`, `ttdr`, `handoff` |
 | Design a prompt, evaluate a claim or get unstuck | `agentic-prompt-engineering`, `critical-thinking`, `logical-reasoning`, `loop-escape` |
 | Plan work | `personal-productivity`, `workflow-optimization` |
-| Open and manage a [SHAUGHV Tasks board](#shaughv-tasks) | `tasks-start`, `tasks-create`, `tasks-update`, `tasks-remove` |
-| Find the right board, track work and share project notes | `tasks-boards`, `tasks-management`, `tasks-memory` |
 | Build and review software | `debugging-framework`, `defensive-programming`, `code-design-patterns`, `naming-conventions`, `security-check`, `git-workflow` |
 | Build a site or lay out text | `shaughv-cdn`, `pretext` |
 | Make, edit and upscale artwork | `nano-banana`, `nano-banana-parallax`, `quiver-ai` |
@@ -110,18 +108,6 @@ for both bug reports and fixes.
 The [prompt migration notes](skills/agentic-prompt-engineering/references/model-overlays.md)
 link to OpenAI's GPT-6.3 Astra and Anthropic's Claude Fable 5.2 guidance.
 The short skill instructions point to detailed references for specific tasks.
-
-### SHAUGHV Tasks
-
-With Node.js 22.20 or later, open a project and ask **“Open my task board.”**
-You can also use `$shaughv-code:tasks-start` in Codex or
-`/shaughv-code:tasks-start` in Claude Code. [SHAUGHV Tasks](https://shaughv.com/tasks)
-is included in both plugins. You can skip the standalone install.
-
-Setup keeps the board and shared notes in `.tasks/`. New Git boards are
-shareable by default. Ask for a personal board on first setup to keep it local.
-Project hooks are optional. Each explicit start checks for a stable Tasks
-update. Ask to open offline to use the bundled or installed board without a check.
 
 ### QuiverAI
 
