@@ -25,9 +25,9 @@ filenames from style names or treat bundled font copies as the current release.
 
 | Family | Status | CSS family and range | Bundled in this skill |
 | --- | --- | --- | --- |
-| Makira | Standard sans | `Makira`, static 300–900 on CDN; `Makira VF`, variable 400–900 on CDN | Six retained static WOFF2 faces, 400–900; current website defaults load from the CDN |
+| Makira | Standard sans | `Makira`, static 300–900 on CDN; `Makira VF`, variable 400–900 on CDN | Hosted in the standard CDN bundle |
 | Paper Mono | Alternate mono / compatibility import | `Paper Mono`, static 100–800; `Paper Mono Variable`, continuous 100–800 | Eight static WOFF2 faces, variable WOFF2, OFL and copyright notices |
-| Gail Rock | Compatibility | `Gail Rock`, static 100–700; `Gail Rock VF` on CDN | Seven static WOFF2 faces |
+| Gail Rock | Compatibility | `Gail Rock`, static 100–700; `Gail Rock VF` on CDN | Hosted in the standard CDN bundle |
 | Geist Serif | Default serif | `Geist Serif`, Square, Triangle, Heart, and `Geist Serif Variable`; 400 normal, ELSH shape axis 0–100 | Hosted through the CDN; no binaries bundled |
 | Geist | Alternate sans | `Geist`, `Geist Variable`; 100–900 normal and italic | Hosted through the CDN; no binaries bundled |
 | Geist Mono | Default mono | `Geist Mono`, `Geist Mono Variable`; 100–900 normal and italic | Hosted through the CDN; no binaries bundled |
@@ -71,11 +71,10 @@ Light; the separate variable family covers 400–900. No Makira italics are supp
 ## Local loading
 
 `colors_and_type.css` imports the hosted standard bundle for the current Makira,
-Geist Mono, and Geist Serif defaults. It declares retained alternate/compatibility
-fonts using relative `fonts/` URLs.
+Geist Mono, and Geist Serif defaults. It declares the alternate Paper Mono faces using relative `fonts/` URLs.
 For a standalone SHAUGHV prototype, keep that stylesheet beside the `fonts/`
 directory and link it from the document. Offline use of the hosted defaults
-requires authorized local copies with their license notices. The footer examples do this.
+requires authorized local copies with their license notices.
 
 The stylesheet also supplies the vintage palette, page-wide styles, and type
 presets. For an existing site, link the selected hosted stylesheet and map its
@@ -93,7 +92,7 @@ static Paper Mono faces.
 
 ## Italics, features, and readable text
 
-- Bundled Makira, Paper Mono, and Gail Rock faces are normal style. Do not
+- Makira, Paper Mono, and Gail Rock faces are normal style. Do not
   claim they include real italics. Use `font-synthesis: none` when synthetic
   styles would be misleading, or deliberately choose an italic-capable family.
 - Geist Serif supplies weight 400 normal only. Its four static shapes and

@@ -9,7 +9,7 @@ Thumbs.db
 # Local plugin settings
 .claude/*.local.md
 
-# Scratch dirs inside skills (e.g. shaughv-design/.tmp/)
+# Scratch dirs inside skills (e.g. shaughv-cdn/.tmp/)
 skills/**/.tmp/
 
 # Playwright MCP session snapshots (page/console dumps from browser automation)

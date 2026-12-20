@@ -105,59 +105,7 @@
   src: url("./fonts/PaperMono-Variable.woff2") format("woff2");
 }
 
-/* Compatibility monospace -- Gail Rock (display, body, UI, labels, and code).
-   A true fixed-pitch face: every glyph advances 0.650em, so tabular
-   metadata and code align. Normal style only -- there is no italic cut,
-   so italics in mono contexts are synthesized. */
-@font-face {
-  font-family: "Gail Rock";
-  src: url("./fonts/Gail-Rock-Thin.woff2") format("woff2");
-  font-weight: 100;
-  font-style: normal;
-  font-display: swap;
-}
-@font-face {
-  font-family: "Gail Rock";
-  src: url("./fonts/Gail-Rock-Extralight.woff2") format("woff2");
-  font-weight: 200;
-  font-style: normal;
-  font-display: swap;
-}
-@font-face {
-  font-family: "Gail Rock";
-  src: url("./fonts/Gail-Rock-Light.woff2") format("woff2");
-  font-weight: 300;
-  font-style: normal;
-  font-display: swap;
-}
-@font-face {
-  font-family: "Gail Rock";
-  src: url("./fonts/Gail-Rock-Regular.woff2") format("woff2");
-  font-weight: 400;
-  font-style: normal;
-  font-display: swap;
-}
-@font-face {
-  font-family: "Gail Rock";
-  src: url("./fonts/Gail-Rock-Medium.woff2") format("woff2");
-  font-weight: 500;
-  font-style: normal;
-  font-display: swap;
-}
-@font-face {
-  font-family: "Gail Rock";
-  src: url("./fonts/Gail-Rock-Semibold.woff2") format("woff2");
-  font-weight: 600;
-  font-style: normal;
-  font-display: swap;
-}
-@font-face {
-  font-family: "Gail Rock";
-  src: url("./fonts/Gail-Rock-Bold.woff2") format("woff2");
-  font-weight: 700;
-  font-style: normal;
-  font-display: swap;
-}
+/* The standard CDN stylesheet includes the Gail Rock compatibility faces. */
 
 /* =====================================================================
    --- TOKENS ----------------------------------------------------------

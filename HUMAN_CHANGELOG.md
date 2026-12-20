@@ -1,5 +1,13 @@
 # Human Changelog
 
+## Design and build with one SHAUGHV skill
+
+### Improved
+- One download now covers a first layout, the words on the screen, the animated logo, the footer and the smaller interactions that give a site character. It includes working examples and both design kits. The main CDN settles any differences with older examples.
+
+### Removed
+- The separate design and logo skills have retired. Use the CDN skill for both.
+
 ## Choose how much movement belongs on the page
 
 ### Improved
