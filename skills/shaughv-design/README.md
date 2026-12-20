@@ -203,6 +203,16 @@ hand draws attention to the letters and changes orientation on a narrow screen.
 Write down what prompts each action, which element leads, where the movement
 settles and what to show if a visitor changes direction midway.
 
+**Study the paper first.** In [Qork’s opening](https://cdn.shaughv.com/motion-studies#paper-hinges),
+stop at 500 ms. Compare Near, Middle and Far before showing All. Trace one
+pleat to its spine, measure the pivot relative to its crop and check the
+smaller return swings. For [the plane](https://cdn.shaughv.com/motion-studies#plane-and-wake),
+sample the path at the rear fold and rotate the drawing around that fold.
+For [the envelope](https://cdn.shaughv.com/motion-studies#sealed-envelope),
+match the two closed frames. Keep the cover still during a delay and restore
+the action on failure. Use the [Motion calculations](https://cdn.shaughv.com/motion#make-the-technique-repeatable)
+with the new subject’s measurements.
+
 **Build the response.** Keep the visual state tied to the current input.
 For scroll, derive positions from one reversible progress value. For a figure,
 anchor the shoulders, connect elbows to wrists and keep fingertips aligned with

@@ -1,5 +1,11 @@
 # Changelog
 
+## [1.16.0] - 2026-12-20
+
+### Added
+- Route both design skills through the Motion player and `usage.motion_examples` for 31 interactive studies and two articulated rigs. Preserve the existing design defaults.
+- Document how to reproduce contact, path travel, type response, paper hinges, matched transitions and state feedback using measurements from all three sites. Include Qork’s local simulation boundary and verification steps for interrupted motion.
+
 ## [1.15.0] - 2026-12-19
 
 ### Added
