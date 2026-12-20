@@ -5,6 +5,9 @@
 `shaughv-code` is Emmett Shaughnessy's personal cross-agent skill bundle. The
 repository root is the authoring source for Claude Code and skills.sh-compatible
 agents; `plugins/shaughv-code/` is a generated, self-contained Codex package.
+[SHAUGHV Tasks](https://shaughv.com/tasks) ships as seven skills. Its project
+board has its own version in `skills/tasks-start/assets/board-version.json`.
+
 The `shaughv-cdn` skill owns SHAUGHV design, asset discovery, motion, the
 animated mark and project implementation. Live CDN defaults take priority. Every CDN site pairs the wordmark and family crest in the
 footer with the viewer’s current year and both rightsholder names. The CDN
@@ -17,13 +20,13 @@ reference demonstrates left-aligned, centered and custom footer layouts.
 > with the manifests and the generated package. Update them in the same commit as
 > any version bump; see the release workflow below.
 
-- **Current release:** 2.0.3 (20 December 2026).
+- **Current release:** 2.1.0 (20 December 2026).
 - **Default branch:** `main`.
 - **Repository:** `RealEmmettS/shaughv-code`.
 - **Primary purpose:** Maintain one editable source of truth for Emmett's
   reusable skills and the explicitly approved Claude-only slash command.
 - **Current state:** Claude and Codex plugin manifests are version-aligned; the
-  generated Codex package contains 20 skill directories and 247 files.
+  generated Codex package contains 27 skill directories and 298 files.
 - **Validation:** `pwsh ./build-codex-plugin.ps1 -Check` rebuilds into a
   temporary directory, compares file hashes, checks manifest version lockstep,
   and enforces the Windows clone-path ceiling.
@@ -503,6 +506,79 @@ in the indent runs, which broke copy-paste).
 │           │   ├── BRANDMARK.md
 │           │   ├── README.md
 │           │   └── SKILL.md
+│           ├── tasks-boards
+│           │   └── SKILL.md
+│           ├── tasks-create
+│           │   ├── references
+│           │   │   └── scoping.md
+│           │   └── SKILL.md
+│           ├── tasks-management
+│           │   ├── references
+│           │   │   ├── chatgpt.md
+│           │   │   ├── formats.md
+│           │   │   └── task-records.md
+│           │   └── SKILL.md
+│           ├── tasks-memory
+│           │   └── SKILL.md
+│           ├── tasks-remove
+│           │   └── SKILL.md
+│           ├── tasks-start
+│           │   ├── assets
+│           │   │   ├── vendor
+│           │   │   │   ├── brand
+│           │   │   │   │   ├── crests
+│           │   │   │   │   │   └── Shaughnessy-Crest-Footer.svg
+│           │   │   │   │   └── shaughv
+│           │   │   │   │       ├── favicons
+│           │   │   │   │       │   ├── SHAUGHV-Favicon-Dark.svg
+│           │   │   │   │       │   └── SHAUGHV-Favicon-Light.svg
+│           │   │   │   │       ├── logos
+│           │   │   │   │       │   └── footer-wordmark-3a434d1a6202.svg
+│           │   │   │   │       └── components.css
+│           │   │   │   ├── fonts
+│           │   │   │   │   ├── geist
+│           │   │   │   │   │   ├── Geist-Variable.woff2
+│           │   │   │   │   │   ├── LICENSE.txt
+│           │   │   │   │   │   └── OFL.txt
+│           │   │   │   │   ├── geist-mono
+│           │   │   │   │   │   ├── GeistMono-Variable.woff2
+│           │   │   │   │   │   ├── LICENSE.txt
+│           │   │   │   │   │   └── OFL.txt
+│           │   │   │   │   └── makira
+│           │   │   │   │       ├── Makira-Bold.woff2
+│           │   │   │   │       ├── Makira-Light.woff2
+│           │   │   │   │       ├── Makira-Medium.woff2
+│           │   │   │   │       ├── Makira-Regular.woff2
+│           │   │   │   │       └── Makira-SemiBold.woff2
+│           │   │   │   ├── js
+│           │   │   │   │   ├── shaughv-cursor.js
+│           │   │   │   │   └── shaughv-dropdown.js
+│           │   │   │   ├── animated-brand-mark.js
+│           │   │   │   ├── anime.min.js
+│           │   │   │   └── shaughv-loader.js
+│           │   │   ├── board-agent.mjs
+│           │   │   ├── board-hooks.mjs
+│           │   │   ├── board-project.mjs
+│           │   │   ├── board-records.js
+│           │   │   ├── board-server.mjs
+│           │   │   ├── board-version.json
+│           │   │   ├── dashboard.css
+│           │   │   ├── dashboard.html
+│           │   │   ├── project-hooks.mjs
+│           │   │   ├── setup.mjs
+│           │   │   ├── updates.mjs
+│           │   │   └── workspace.js
+│           │   ├── references
+│           │   │   ├── agents.md
+│           │   │   ├── board-server.md
+│           │   │   ├── hosts.md
+│           │   │   ├── memory-bootstrap.md
+│           │   │   ├── repo-instructions.md
+│           │   │   ├── setup.md
+│           │   │   └── updates.md
+│           │   └── SKILL.md
+│           ├── tasks-update
+│           │   └── SKILL.md
 │           ├── ttdr
 │           │   └── SKILL.md
 │           └── workflow-optimization
@@ -801,6 +877,79 @@ in the indent runs, which broke copy-paste).
 │   │   │   └── site-design.md
 │   │   ├── BRANDMARK.md
 │   │   ├── README.md
+│   │   └── SKILL.md
+│   ├── tasks-boards
+│   │   └── SKILL.md
+│   ├── tasks-create
+│   │   ├── references
+│   │   │   └── scoping.md
+│   │   └── SKILL.md
+│   ├── tasks-management
+│   │   ├── references
+│   │   │   ├── chatgpt.md
+│   │   │   ├── formats.md
+│   │   │   └── task-records.md
+│   │   └── SKILL.md
+│   ├── tasks-memory
+│   │   └── SKILL.md
+│   ├── tasks-remove
+│   │   └── SKILL.md
+│   ├── tasks-start
+│   │   ├── assets
+│   │   │   ├── vendor
+│   │   │   │   ├── brand
+│   │   │   │   │   ├── crests
+│   │   │   │   │   │   └── Shaughnessy-Crest-Footer.svg
+│   │   │   │   │   └── shaughv
+│   │   │   │   │       ├── favicons
+│   │   │   │   │       │   ├── SHAUGHV-Favicon-Dark.svg
+│   │   │   │   │       │   └── SHAUGHV-Favicon-Light.svg
+│   │   │   │   │       ├── logos
+│   │   │   │   │       │   └── footer-wordmark-3a434d1a6202.svg
+│   │   │   │   │       └── components.css
+│   │   │   │   ├── fonts
+│   │   │   │   │   ├── geist
+│   │   │   │   │   │   ├── Geist-Variable.woff2
+│   │   │   │   │   │   ├── LICENSE.txt
+│   │   │   │   │   │   └── OFL.txt
+│   │   │   │   │   ├── geist-mono
+│   │   │   │   │   │   ├── GeistMono-Variable.woff2
+│   │   │   │   │   │   ├── LICENSE.txt
+│   │   │   │   │   │   └── OFL.txt
+│   │   │   │   │   └── makira
+│   │   │   │   │       ├── Makira-Bold.woff2
+│   │   │   │   │       ├── Makira-Light.woff2
+│   │   │   │   │       ├── Makira-Medium.woff2
+│   │   │   │   │       ├── Makira-Regular.woff2
+│   │   │   │   │       └── Makira-SemiBold.woff2
+│   │   │   │   ├── js
+│   │   │   │   │   ├── shaughv-cursor.js
+│   │   │   │   │   └── shaughv-dropdown.js
+│   │   │   │   ├── animated-brand-mark.js
+│   │   │   │   ├── anime.min.js
+│   │   │   │   └── shaughv-loader.js
+│   │   │   ├── board-agent.mjs
+│   │   │   ├── board-hooks.mjs
+│   │   │   ├── board-project.mjs
+│   │   │   ├── board-records.js
+│   │   │   ├── board-server.mjs
+│   │   │   ├── board-version.json
+│   │   │   ├── dashboard.css
+│   │   │   ├── dashboard.html
+│   │   │   ├── project-hooks.mjs
+│   │   │   ├── setup.mjs
+│   │   │   ├── updates.mjs
+│   │   │   └── workspace.js
+│   │   ├── references
+│   │   │   ├── agents.md
+│   │   │   ├── board-server.md
+│   │   │   ├── hosts.md
+│   │   │   ├── memory-bootstrap.md
+│   │   │   ├── repo-instructions.md
+│   │   │   ├── setup.md
+│   │   │   └── updates.md
+│   │   └── SKILL.md
+│   ├── tasks-update
 │   │   └── SKILL.md
 │   ├── ttdr
 │   │   └── SKILL.md

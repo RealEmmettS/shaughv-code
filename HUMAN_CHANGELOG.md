@@ -1,5 +1,10 @@
 # Human Changelog
 
+## Open a task board in your project
+
+### Added
+- Ask “Open my task board” in Codex or Claude Code to start using SHAUGHV Tasks. You can capture work, share notes and pick up where you left off, even offline. There’s no separate plugin to install.
+
 ## Refresh the design guide
 
 ### Behind the scenes

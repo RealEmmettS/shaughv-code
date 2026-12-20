@@ -1,5 +1,11 @@
 # Changelog
 
+## [2.1.0] - 2026-12-20
+
+### Added
+- Bundle all seven skills from [SHAUGHV Tasks v1.8.1](https://github.com/RealEmmettS/shaughv-tasks/releases/tag/v1.8.1) in Claude Code and Codex, including the project updater and offline board. The release archive SHA-256 is `ded676cb2b66581ef112d14b828e4ecd2a66d05be90b5ccf2d2b3670238b1970`.
+- Adapt the invocation and marketplace examples in `tasks-start/references/hosts.md` and `updates.md` for `shaughv-code`. Preserve the upstream board version and protect the verified vendor files from line-ending changes.
+
 ## [2.0.3] - 2026-12-20
 
 ### Changed
