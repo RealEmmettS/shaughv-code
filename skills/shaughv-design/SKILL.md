@@ -64,17 +64,16 @@ over kit examples and optional production workflows. Retain the hosted cursor,
 selects and paired footer. Keep the [mark and loader](https://cdn.shaughv.com/motion)
 faithful to their own specifications.
 
-Give each site at least one response specific to its purpose. Describe the
-visitor’s action, the first visible feedback, the result and how to reverse or
-interrupt it. A story might draw itself as the reader scrolls. An editor might
-show the exact output under the current settings. Keep essential actions
-available throughout. Generic reveals and the shared controls alone do little
-to explain the project.
+Strongly encourage original motion where it belongs. Let the subject, audience
+and frequency of use guide the choice. A collector might enjoy exploring an
+illustration. A returning operator might appreciate a steady reading surface.
+A fully still page is valid. There is no minimum number of animated responses.
+For any movement, keep the essential actions available throughout.
 
 - Study how [Shaughv](https://shaughv.com/) connects fingers, keys and screen
   content, and how [Emmett’s portfolio](https://emmettshaughnessy.com/) uses an
-  engraved hand to invite interaction with the name. Choose an equivalent detail
-  rooted in this project. Let new input take over from idle motion immediately.
+  engraved hand to invite interaction with the name. Borrow a principle only
+  when it fits the new material. Let new input take over from idle motion immediately.
 - Sketch both phone and desktop states. Preserve the useful result for touch
   and keyboard. Keep controls semantic, text selectable and focus visible.
   Remove travel and idle loops under reduced motion. Provide an informative
@@ -86,6 +85,34 @@ to explain the project.
   still, trace moving parts, repair exposed surfaces in place and bind each
   contact to its visible result. Find the optional Nano Banana and Nano Banana
   Parallax [downloads](https://cdn.shaughv.com/recommended-skills) by name.
+
+### Study the puppets and the smaller responses
+
+Look for a detail in the destination material that rewards close attention.
+A quiet page can have an underline that follows focus, a small turn of an
+illustrated dial or subtle feedback on a saved edit. The restraint can be
+as specific to the subject as a fully animated scene.
+Use the [rigging notes](https://cdn.shaughv.com/motion#inside-the-two-portfolios)
+as examples. Their measurements belong to those drawings.
+
+- In [Opening](https://cdn.shaughv.com/motion-studies#opening), inspect the
+  eight strikes. Pin the three-part finger to the cap through 28 ms down,
+  22 ms held and 32 ms up. Enter text once. Compare [Studio](https://cdn.shaughv.com/motion-studies#studio)
+  with its 112 × 80 desktop on curved glass. Feed the display and cursor the same event.
+- In [Contact desk](https://cdn.shaughv.com/motion-studies#contact-desk), aim
+  from the shoulder through the index. Follow the target through a reversal.
+  Let unreachable targets return the hand to work. Check the other arm and the mail window.
+- At the [cutter](https://cdn.shaughv.com/motion-and-interaction#the-printmaker-at-work),
+  use Joints and Close-up. Follow both cuffs, the grip, the cut across both
+  margins and the pinch on one paper corner. Restore hidden layers before review.
+- Isolate each [engraved joint](https://cdn.shaughv.com/motion-and-interaction#the-engraved-hand).
+  In [Name](https://cdn.shaughv.com/motion-studies#name), compare a random
+  adjustment, a poke with 120 ms of travel and a direct press. Take over from
+  the visible pose, keep the letter targets still and let idle motion yield.
+- Compare the [shop icons](https://cdn.shaughv.com/motion-studies#principles)
+  and [archive prints](https://cdn.shaughv.com/motion-studies#archive-prints).
+  Inspect each moving group, its axle, hover exit and keyboard focus. Let
+  touch reveal the useful content without waiting for hover.
 
 ### Choose a working example
 

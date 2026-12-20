@@ -48,11 +48,11 @@ The [hosted mark and loader](https://cdn.shaughv.com/motion) keep their own
 geometry, timing and reduced-motion behavior. Preserve the current site
 requirements, typography, controls and footer whenever adopting a technique.
 
-1. Give each site at least one distinctive response that helps someone understand
-   or do something. Let a reader reverse a drawing by scrolling through a story.
-   In a utility, changing a setting could update a real preview immediately.
-   Explain the cause, the visible result and what happens if the input changes
-   halfway through. A shared cursor or an entrance fade alone misses this goal.
+1. Strongly encourage bespoke interaction where it suits the audience, content
+   and purpose. A reader might enjoy retracing a pencil line. Someone comparing
+   figures may want the page to stay still. There is no minimum amount of motion
+   or required pattern. For an interaction, explain what changes and what happens
+   if someone interrupts it.
 2. Design the desktop and phone compositions together. Keep the result available
    by touch and keyboard. Preserve focus and reading order, skip nonessential
    movement with reduced motion and provide useful initial HTML if scripts or
@@ -70,6 +70,34 @@ optional production tools. Use the [skills catalog](https://cdn.shaughv.com/reco
 for the matching ID, current download, digest, dependencies and setup notes.
 Follow the approval process below. Keep credentials and generation calls out
 of the delivered site. Keep official marks, live type and real UI intact.
+
+### Study the puppets and the smaller responses
+
+Look for a detail in the destination material that rewards close attention.
+A quiet page can have an underline that follows focus, a small turn of an
+illustrated dial or subtle feedback on a saved edit. The restraint can be
+as specific to the subject as a fully animated scene.
+Use the [rigging notes](https://cdn.shaughv.com/motion#inside-the-two-portfolios)
+as examples. Their measurements belong to those drawings.
+
+- In [Opening](https://cdn.shaughv.com/motion-studies#opening), inspect the
+  eight strikes. Pin the three-part finger to the cap through 28 ms down,
+  22 ms held and 32 ms up. Enter text once. Compare [Studio](https://cdn.shaughv.com/motion-studies#studio)
+  with its 112 × 80 desktop on curved glass. Feed the display and cursor the same event.
+- In [Contact desk](https://cdn.shaughv.com/motion-studies#contact-desk), aim
+  from the shoulder through the index. Follow the target through a reversal.
+  Let unreachable targets return the hand to work. Check the other arm and the mail window.
+- At the [cutter](https://cdn.shaughv.com/motion-and-interaction#the-printmaker-at-work),
+  use Joints and Close-up. Follow both cuffs, the grip, the cut across both
+  margins and the pinch on one paper corner. Restore hidden layers before review.
+- Isolate each [engraved joint](https://cdn.shaughv.com/motion-and-interaction#the-engraved-hand).
+  In [Name](https://cdn.shaughv.com/motion-studies#name), compare a random
+  adjustment, a poke with 120 ms of travel and a direct press. Take over from
+  the visible pose, keep the letter targets still and let idle motion yield.
+- Compare the [shop icons](https://cdn.shaughv.com/motion-studies#principles)
+  and [archive prints](https://cdn.shaughv.com/motion-studies#archive-prints).
+  Inspect each moving group, its axle, hover exit and keyboard focus. Let
+  touch reveal the useful content without waiting for hover.
 
 ### Choose a working example
 
