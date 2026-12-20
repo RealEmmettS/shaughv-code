@@ -21,13 +21,13 @@ function Footer() {
             fontFamily: "Makira", fontWeight: 700,
             fontSize: "clamp(40px, 6vw, 88px)", textTransform: "uppercase",
             margin: "0 0 24px", lineHeight: 1,
-          }}>Let&rsquo;s Work<br />Together</h2>
+          }}>Get in<br />touch</h2>
           <p style={{
             fontFamily: "Makira", fontSize: 16,
             color: "rgba(245,224,197,0.6)",
             maxWidth: 420, margin: "0 0 32px", lineHeight: 1.6,
           }}>
-            Open for freelance opportunities and full-time roles. Creating digital experiences with purpose and precision.
+            Questions about how I built something? Send me the project name and the part you&rsquo;re curious about.
           </p>
           <a href="mailto:hey@emmetts.dev" data-magnetic
             style={{

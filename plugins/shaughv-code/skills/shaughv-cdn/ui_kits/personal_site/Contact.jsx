@@ -28,7 +28,7 @@ function Contact() {
             color: "rgba(230,230,230,0.75)", lineHeight: 1.5,
             maxWidth: 520, margin: "0 0 28px",
           }}>
-            Have a project in mind or want to talk shop? Drop a note &mdash; I&rsquo;m quick to respond.
+            If you tried one of my tools, I&rsquo;d like to hear how it went.
           </p>
           <div style={{
             display: "flex", flexWrap: "wrap", gap: 12,
@@ -59,13 +59,13 @@ function Contact() {
                 fontFamily: "Makira", fontWeight: 600, fontSize: 22,
                 color: "#FF5E1A", textTransform: "uppercase", textAlign: "center", padding: "60px 0",
               }}>
-                Sent. I&rsquo;ll be in touch.
+                Preview complete. No message was sent.
               </div>
             ) : (
               <>
                 <Field label="Name" value={form.name} onChange={(v) => setForm({ ...form, name: v })} placeholder="Your name" />
                 <Field label="Email" value={form.email} onChange={(v) => setForm({ ...form, email: v })} placeholder="hey@emmetts.dev" />
-                <Field label="Project" value={form.project} onChange={(v) => setForm({ ...form, project: v })} placeholder="Tell me about it" textarea />
+                <Field label="Message" value={form.project} onChange={(v) => setForm({ ...form, project: v })} placeholder="Tell me about it" textarea />
                 <button
                   onClick={() => setSent(true)}
                   data-magnetic
@@ -79,7 +79,7 @@ function Contact() {
                   onMouseEnter={(e) => (e.currentTarget.style.background = "#E6E6E6")}
                   onMouseLeave={(e) => (e.currentTarget.style.background = "#FF5E1A")}
                 >
-                  Send
+                  Preview confirmation
                 </button>
               </>
             )}

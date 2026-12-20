@@ -1,5 +1,10 @@
 # Changelog
 
+## [1.17.1] - 2026-12-20
+
+### Fixed
+- Align both `shaughv-cdn` UI kits with the voice guide. Remove stale availability, recruiting and response-time claims. Distinguish the local contact confirmation preview from an actual message delivery.
+
 ## [1.17.0] - 2026-12-20
 
 ### Improved

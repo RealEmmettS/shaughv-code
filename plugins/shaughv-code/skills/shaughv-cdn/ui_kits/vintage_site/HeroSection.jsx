@@ -37,7 +37,7 @@ function HeroSection() {
 
         {/* LEFT: type column */}
         <div style={{ display: "flex", flexDirection: "column", gap: 28, justifyContent: "center" }}>
-          {/* Mono eyebrow with sage status dot */}
+          {/* Mono eyebrow with sage accent */}
           <p style={{
             ...MONO, fontSize: "0.74rem",
             color: "var(--accent)", margin: 0,
@@ -48,7 +48,7 @@ function HeroSection() {
               background: "var(--accent)",
               boxShadow: "0 0 0 3px rgba(91, 138, 91, 0.18)",
             }} />
-            Digital Craftsman / Available May 2026
+            Digital Craftsman
           </p>
 
           {/* Display name -- Makira, not Unbounded. Uppercase, tight leading,
@@ -66,7 +66,7 @@ function HeroSection() {
             fontFamily: '"Makira", sans-serif', fontSize: 18, lineHeight: 1.6,
             color: "var(--fg-muted)", maxWidth: 520, margin: 0, fontWeight: 400,
           }}>
-            I make websites that look good and actually work. Currently hunting for my next project.
+            I make websites that look good and actually work.
           </p>
 
           <div style={{ display: "flex", flexWrap: "wrap", gap: 12, marginTop: 12, alignItems: "center" }}>
