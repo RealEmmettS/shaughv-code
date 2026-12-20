@@ -1,5 +1,10 @@
 # Changelog
 
+## [2.0.3] - 2026-12-20
+
+### Changed
+- Republish the plugin after verifying all 37 files in the [live CDN package](https://cdn.shaughv.com/skills/shaughv-cdn/shaughv-cdn.skill) against both copies of `shaughv-cdn`. The archive SHA-256 is `d6b43f242e1910e0b910fb7af930a1932c0ba734432ccf4faf120557f23e0337`. Every path and file matched 2.0.2, so only the release metadata and changelogs changed.
+
 ## [2.0.2] - 2026-12-20
 
 ### Improved
