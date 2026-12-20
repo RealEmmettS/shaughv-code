@@ -1,5 +1,23 @@
 # Changelog
 
+## [2.0.0] - 2026-12-20
+
+### Added
+- Bundle `nano-banana` and `nano-banana-parallax` from the SHAUGHV CDN catalog. Verify the archive and per-file SHA-256 values before adapting the entry points. Keep scripts, lockfile, notices and the Parallax license. See the [catalog](https://cdn.shaughv.com/recommended-skills/catalog.json) for the source packages.
+
+### Improved
+- Update `quiver-ai` for [Arrow 2.5](https://docs.quiver.ai/developers/models/arrow-2-5) only. Map Base to `arrow-2.5` and HD/Premium to `arrow-2.5-telos`. Document token billing, native SVG and icon endpoints, Responses and partial results.
+- Replace the older model guidance with [GPT-6.3 Astra and Claude Fable 5.2 notes](skills/agentic-prompt-engineering/references/model-overlays.md). Scope triggers, move detailed material out of the default instructions and remove automatic delegation and report formats.
+- Rebuild `learn` around direct teaching, interactive practice, targeted feedback, source checks and transfer. Make journals optional. Limit `ttdr` to optional guidance for longer replies.
+- Refresh `shaughv-cdn` from the live guide and catalog. Preserve the unified design kit and move site and motion examples into references.
+- Consolidate Git helpers under `scripts/` and `references/`. Align Codex and Claude metadata, the generated package and the skill inventory.
+
+### Removed
+- Drop `mistral`, `openai-audio`, `iterative-plan` and `subagent-model-preference`. Clear the Codex exclusion list so both platforms receive the same skills.
+- Retire `crystal-upscaler` and use Nano Banana 3’s native `upscale` command.
+- Retire `gcs-storage`, `shaughv-gcs-storage`, `human-changelog`, `usage-statusline`, `choose-optional-mcps` and `image-gen`. Keep the repository’s paired changelogs.
+- Fold `bug-triage` into `debugging-framework` with its intake playbook and report template. Use the latter for explicit invocations.
+
 ## [1.17.1] - 2026-12-20
 
 ### Fixed

@@ -72,6 +72,6 @@ with `recommendations.md` or `recognition.md`.
 ## Sibling skills (handoffs)
 
 - `git-workflow` — when the refactor needs to land via PR
-- `bug-triage` — when analysis surfaces a defect
+- `debugging-framework` — when analysis surfaces a defect
 - `learn` — teaching a teammate one of these patterns
 - **`refactoring`** (forthcoming) — actually carrying out the multi-file refactor this skill recommends

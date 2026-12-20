@@ -56,16 +56,9 @@ $srcSkills = Join-Path $repoRoot 'skills'
 $srcAssets = Join-Path $repoRoot 'assets'
 $srcManif  = Join-Path (Join-Path $repoRoot '.codex-plugin') 'plugin.json'
 
-# --- Claude-only skills excluded from the Codex package ------------------------
-# Root skills whose entire purpose is Claude Code / Anthropic-harness specific and
-# therefore must NOT ship in the Codex surface. `subagent-model-preference` selects
-# between Anthropic model classes (Opus/Sonnet) and Claude's xhigh/max effort levels,
-# none of which exist on Codex/GPT, so carrying it there would be meaningless. (The
-# skill still self-documents "ignore me on non-Anthropic agents" for the skills.sh
-# install path — see its SKILL.md scope note.) Both the real build and the -Check
-# validation call Build-Package, so this exclusion stays consistent across regenerate
-# and validate. Match is by top-level skill directory name (case-insensitive).
-$ExcludeSkills = @('subagent-model-preference')
+# All current skills ship in both packages. Reserve the exclusion list for
+# future skills that depend on a Claude-only runtime.
+$ExcludeSkills = @()
 
 # --- Windows MAX_PATH safety ---------------------------------------------------
 # On install, Codex clones the whole marketplace repo; on Windows git's working-

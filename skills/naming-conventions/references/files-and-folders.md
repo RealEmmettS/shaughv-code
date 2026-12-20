@@ -90,7 +90,7 @@ Some files are *sentinels* — they live at the root of a repo or context folder
 | `README.md` | Every repo root, every distributable project folder | GitHub / GitLab / Bitbucket / npm / PyPI all auto-render this exact filename on the project page. Lowercase `readme.md` or mixed `Readme.md` is rendered on Linux (case-sensitive) and silently confuses tooling. |
 | `CLAUDE.md` | Every repo root and the Context library root | Claude Code looks for this exact filename to load project-level instructions. Mis-cased variants (`claude.md`, `Claude.md`) are not picked up on Linux runners (case-sensitive filesystem) even though Windows treats them as the same file. |
 | `CHANGELOG.md` | Every actively-versioned repo root | Keep-a-Changelog convention; release tooling (`release-please`, `semantic-release`, `commitizen`) expects this exact filename. |
-| `HUMAN_CHANGELOG.md` | SHAUGHV repos that maintain a plain-English changelog (per the `human-changelog` skill) | Companion to `CHANGELOG.md`; same UPPERCASE convention, same Linux-CI concerns. |
+| `HUMAN_CHANGELOG.md` | SHAUGHV repos that maintain a plain-English changelog | Companion to `CHANGELOG.md`; same UPPERCASE convention, same Linux-CI concerns. |
 | `LICENSE` (no extension) | Every open-source-style repo root | GitHub's license detection scans for this exact filename. `LICENSE.md` is also accepted, but `LICENSE` (no extension) is the canonical form. |
 | `CONTRIBUTING.md` | Any repo that accepts contributions | GitHub auto-links this from the PR creation page. |
 | `CODEOWNERS` (no extension) | `.github/CODEOWNERS` or repo root | GitHub's code-review routing reads this exact filename. |

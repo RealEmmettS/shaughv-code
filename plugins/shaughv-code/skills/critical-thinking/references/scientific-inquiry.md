@@ -9,7 +9,7 @@ evidence gathered and hypotheses tested, not from opinions weighed. The cycle:
 (it owns hypothesis-driven debugging end to end; this framework is for everything that
 isn't a code bug). A purely external, multi-source web research report → the
 `deep-research` skill can serve as this framework's Step 2 or replace it entirely.
-End-user tool reports → `bug-triage` intake first.
+End-user tool reports → `debugging-framework` intake first.
 
 Run it like every other framework here: ask the sub-questions, batch 2–4 per message,
 update the canvas after material evidence, decisions, routes, or obligations change and at
@@ -41,7 +41,7 @@ Decision-Making (it's probably a values/priorities question wearing a lab coat).
 ## Step 2 — Research
 
 The foraging loop, explicitly dual-source. Timebox it — a timeboxed spike beats a plan to
-investigate (see `iterative-plan`).
+investigate.
 
 - **Internal:** the repo and its history; internal databases / the data warehouse; team
   docs and wikis; your issue/task tracker history; the actual config/code in question.
@@ -76,8 +76,7 @@ Design the cheapest decisive test, and write down the predictions **before** run
   the read-only version?"*
 - *"What will we see if H1 is true? If H2 is true? If neither?"* — committed in advance,
   on the canvas, so the result can't be rationalized after the fact.
-- *"What's the timebox?"* An experiment that needs a project plan is a milestone, not a
-  test — route it to `iterative-plan`.
+- *"What's the timebox?"* If a check is too large, isolate the first uncertain step.
 - *"What changed from the last experiment?"* Record the relevant starting state,
   intervention, observation, and information gained. If none changed materially, stop
   and use `loop-escape` rather than relabeling a retry as a new experiment.

@@ -1,10 +1,36 @@
 # Branch Naming Convention
 
-## Format
+There are two kinds of branches in this workflow: **task branches** (the
+main case — feature work) and **workbranches** (daily per-developer
+integration layers).
+
+## Workbranches
+
+```
+<developer>/wb-<YYYY-MM-DD>[-<suffix>]
+```
+
+Examples:
+- `taylor/wb-2026-05-19`
+- `emmett/wb-2026-05-19`
+- `taylor/wb-2026-05-19-pm` (a second workbranch the same day)
+- `taylor/wb-2026-05-19-2` (alternative second-workbranch naming)
+
+The `wb-` prefix marks the branch as a workbranch. The date is for human
+readability. Workbranches live ≤24h and merge to `main` via the full
+pre-PR gate flow.
+
+See `references/workbranches.md` for the full workbranch model.
+
+## Task branches
 
 ```
 <type>/<short-kebab-description>[-<ticket-id>]
 ```
+
+Task branches live in worktrees (per `references/worktrees.md`) and merge
+into the developer's workbranch via the lightweight gate flow. They live
+≤2 days.
 
 ## Type prefixes
 
@@ -16,7 +42,7 @@
 | `chore` | Tooling, deps, build, config | `chore/upgrade-node-to-22` |
 | `docs` | Documentation only | `docs/clarify-deploy-runbook` |
 | `test` | Test-only additions or fixes | `test/add-auth-edge-cases` |
-| `hotfix` | Emergency production fix from last released SHA | `hotfix/login-crash-prod` |
+| `hotfix` | Emergency production fix from last released SHA — branches off `main`, NOT off a workbranch | `hotfix/login-crash-prod` |
 
 ## The description part
 

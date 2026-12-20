@@ -85,9 +85,8 @@ publication. Ask, in order:
    already trust (operator, env var, CI)?
 4. **Precedent check** — does a hard exclusion or precedent above kill it?
 
-In orchestrated audits, run this as a separate verification subagent per
-finding, prompted to REFUTE (not confirm). A finding that survives a genuine
-refutation attempt is worth the operator's time.
+Check for counterevidence before reporting. Independent review is optional
+when authorized and useful.
 
 ## Finding format — both report tiers use this
 

@@ -130,56 +130,12 @@ Specifically, the PR body must contain:
 - A "Risk" line with Low / Medium / High and one-sentence justification
 - The test/typecheck/lint/format results pasted in
 
-### T1.9 — Security agent review
+### T1.9 — Security review
 
-A security review subagent MUST run on the diff before the PR is opened.
-
-**How the skill invokes it:**
-
-The skill spawns a security-review subagent with this prompt template:
-
-```
-You are a security review agent. Review the following git diff for security
-issues. Specifically check for:
-
-1. Hard-coded secrets, credentials, API keys, tokens
-2. SQL injection vectors (string-concatenated queries, unparameterized SQL)
-3. Command injection vectors (shell calls with user-controlled input)
-4. Path traversal vulnerabilities (file ops on user-controlled paths)
-5. Insecure deserialization
-6. Authentication / authorization bypass
-7. Cryptographic mistakes (weak algorithms, hardcoded IVs, predictable RNG)
-8. Sensitive data in logs (PII, secrets, tokens)
-9. CORS misconfigurations
-10. Dependency additions with known CVEs
-11. Eval / dynamic code execution on untrusted input
-12. Missing input validation on user-facing endpoints
-
-For each finding, return:
-  - Severity: Critical | High | Medium | Low | Info
-  - Category: (from the list above or "Other")
-  - File and line range
-  - Description: what's wrong
-  - Suggested fix
-
-End with a verdict: PASS, PASS WITH NOTES, or FAIL.
-
-Diff to review:
-<paste git diff main...HEAD here>
-```
-
-**Verdict handling:**
-
-- **PASS** → gate clears
-- **PASS WITH NOTES** → gate clears, but the findings are appended to the
-  PR body in a "Security review notes" section so the human reviewer sees them
-- **FAIL** (any Critical or High finding) → gate pauses. The skill summarizes
-  the findings and waits for remediation or a specific operator acceptance
-  after disclosure. A brief explicit acceptance is sufficient and is recorded
-  in the PR body when one exists.
-
-The full security-review output gets attached to the PR body in a collapsed
-section so reviewers have it on the record.
+Review the diff for exposed credentials, unsafe changes to permissions and
+sensitive data handling. Report significant unresolved concerns before
+shipping. Follow project requirements for independent review. Perform this
+check directly unless delegation is authorized and adds value.
 
 ### T1.10 — Chrome DevTools console inspection (when applicable)
 
@@ -391,7 +347,7 @@ When the operator says "open a PR," the skill performs this sequence:
    - T1.7 Branch state
    - T1.8 PR body drafted (skill can draft this from commits + diff, but
           operator should confirm or revise before sign-off)
-   - T1.9 Security agent (runs on the diff; the skill summarizes findings)
+   - T1.9 Security review of the diff
    - T1.10 Console inspection (if UI files touched)
    - T1.11 Operator sign-off (LAST — comes after everything else is in place)
 

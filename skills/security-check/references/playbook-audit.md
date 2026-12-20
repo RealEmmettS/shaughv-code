@@ -47,12 +47,8 @@ fingerprint — every repo touches data. It produces the sensitive-data map and
 the four posture answers that anchor the report's posture overview. This is
 what makes the output an overall security report rather than a vuln list.
 
-**Fan out when the repo is big.** One subagent per detected surface, each
-prompted with: the fingerprint facts from Phase 0, its single `stack-*.md`
-reference, the Phase 1 hits tagged to its surface, and instructions to return
-findings in the standard format with confidence scores. Cap context per agent
-to its own domain — cross-domain findings (e.g. an auth gap that matters
-because of a SQL surface) get flagged for the synthesis pass.
+Work directly unless independent review is authorized and useful.
+Combine overlapping evidence before reporting.
 
 Single-pass (small repo) order: auth surface first (it gates everything),
 then data layer, then entry points, then frontend, then supply chain.
@@ -75,8 +71,7 @@ before it becomes a finding. Unreachable CVEs go in the dependency appendix.
 ## Phase 4 — Adversarial triage
 
 Run the verification pass from `severity-and-triage.md` §Adversarial
-verification over every candidate. In orchestrated audits, spawn refuter
-subagents (one per finding, prompted to refute). Then:
+verification over every candidate. Then follow up on the results.
 
 1. Dedup (same root cause across files = one finding with a location list).
 2. Score severity from the written exploit scenario, not the category.

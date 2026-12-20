@@ -1,0 +1,4 @@
+Nano Banana Parallax by Google Gemini. Apache-2.0.
+https://github.com/google-gemini/demolab/tree/482f4ef68d6faf4daca4443aca7a63d073f8f21d/skills/nano-banana-parallax
+
+shaughv-code adapted the entrypoint and split the workflow into optional references.

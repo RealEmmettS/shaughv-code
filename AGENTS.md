@@ -25,7 +25,7 @@ install documented in the README (skills), and (3)
 [skills.sh](https://skills.sh)-supported agent. Root `skills/`, `assets/`, and
 `.codex-plugin/plugin.json` are the Codex authoring sources; the Codex surface is
 a generated copy of them (see "Codex plugin surface"). No surface bundles MCP
-servers. Optional connection knowledge lives in the `choose-optional-mcps` skill.
+servers.
 
 ## Bundled non-skill components
 
@@ -49,12 +49,9 @@ tracked, generated package, mirroring how the work `theia-tools` plugin does it:
   (the branding images the manifest's
   `interface.composerIcon` / `logo` / `logoDark` point at — Codex resolves those
   paths against the *package* root, so they have to ship inside it), and a
-  copy of `skills/` **minus the Claude-only skills excluded by
-  `build-codex-plugin.ps1` (`$ExcludeSkills`)** — currently
-  `subagent-model-preference`, whose Opus/Sonnet model-class and `xhigh`/`max`
-  effort convention has no valid mapping on Codex/GPT. **Never hand-edit it.**
-  Regenerate from root with `pwsh ./build-codex-plugin.ps1` (validate with
-  `-Check`). To keep a future Claude-only skill out of the Codex surface, add its
+  copy of `skills/`. All current skills ship in both packages.
+  **Never hand-edit it.** Regenerate from root with `pwsh ./build-codex-plugin.ps1`
+  (validate with `-Check`). To keep a future Claude-only skill out of the Codex surface, add its
   directory name to `$ExcludeSkills` and regenerate.
 - **`.agents/plugins/marketplace.json`** is the Codex marketplace entry. Its
   source is `{ "source": "local", "path": "./plugins/shaughv-code" }` — a
@@ -104,9 +101,9 @@ tracked, generated package, mirroring how the work `theia-tools` plugin does it:
    the limit again whenever a description changes.
 2. Put supporting docs in `skills/<name>/references/`, code in `examples/`,
    assets in `assets/`.
-3. Bump `version` in `.codex-plugin/plugin.json` if it's a substantive change.
-   Bump the same version in `.claude-plugin/plugin.json` and
-   `.claude-plugin/marketplace.json` so the plugin surfaces stay aligned.
+3. For a substantive change, align `version` in both plugin manifests and
+   `metadata.version` in `.claude-plugin/marketplace.json`. Leave
+   `plugins[0].version` unset so the Claude plugin has a single version source.
 4. Regenerate the Codex package: `pwsh ./build-codex-plugin.ps1`.
 5. Add a release entry to both changelogs, and refresh `CODEX_PROJECT.md`'s
    **Project status** block (see the Changelog rule below).
@@ -142,9 +139,7 @@ still record it in `HUMAN_CHANGELOG.md` under **Behind the scenes** — a
 sentence is fine. Skipping entries is not allowed; the two files must
 stay in lockstep.
 
-The bundled `human-changelog` skill encodes the full translation rules
-and example before/after pairs. Invoke it if you need a refresher on
-tone or structure.
+Use recent paired entries as examples of tone and structure.
 
 ## Quirks to leave alone
 

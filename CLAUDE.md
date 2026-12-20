@@ -24,8 +24,7 @@ documented in the README (skills + slash command), and (2)
 `npx skills add RealEmmettS/shaughv-code` for a skills-only install in any
 [skills.sh](https://skills.sh)-supported agent. Both paths read the same source —
 the `skills/` directory — so editing a skill propagates to both. Neither path
-bundles MCP servers; optional connection knowledge lives in
-`choose-optional-mcps`.
+bundles MCP servers.
 
 ## Bundled non-skill components
 
@@ -38,8 +37,7 @@ Each of these was added by explicit ask — don't remove them without one:
   is fixed because `remotion add` has to run from inside an existing project.
 - **`build-codex-plugin.ps1` + `plugins/shaughv-code/`** —
   the Codex surface. `plugins/shaughv-code/` is a generated, self-contained Codex
-  package (a copy of root `skills/` — minus the Claude-only skills in the build
-  script's `$ExcludeSkills`, currently `subagent-model-preference` — a verbatim copy
+  package (a copy of root `skills/`, a verbatim copy
   of root `assets/`, and the Codex manifest); `build-codex-plugin.ps1` regenerates
   it from root. It declares no MCP servers. **Never hand-edit
   `plugins/shaughv-code/`.** See `AGENTS.md` for the full Codex story.
@@ -76,11 +74,9 @@ Each of these was added by explicit ask — don't remove them without one:
    longest is `learn` at 1017, so there is very little headroom.
 2. Put supporting docs in `skills/<name>/references/`, code in `examples/`,
    assets in `assets/`.
-3. Bump `version` in `.claude-plugin/plugin.json` if it's a substantive change,
-   and the same version in `.codex-plugin/plugin.json` so the two plugin
-   manifests stay aligned. **Do not add a `version` to
-   `.claude-plugin/marketplace.json`** — Claude Code always prefers the one in
-   `plugin.json`, so a second copy can only ever drift. CI fails if one appears.
+3. For a substantive change, align `version` in both plugin manifests and
+   `metadata.version` in `.claude-plugin/marketplace.json`. Leave
+   `plugins[0].version` unset so the Claude plugin has a single version source.
 4. Regenerate the Codex package: `pwsh ./build-codex-plugin.ps1`.
 5. Add a release entry to both changelogs, and refresh `CODEX_PROJECT.md`'s
    **Project status** block (see the Changelog rule below).
@@ -116,9 +112,7 @@ still record it in `HUMAN_CHANGELOG.md` under **Behind the scenes** — a
 sentence is fine. Skipping entries is not allowed; the two files must
 stay in lockstep.
 
-The bundled `human-changelog` skill encodes the full translation rules
-and example before/after pairs. Invoke it if you need a refresher on
-tone or structure.
+Use recent paired entries as examples of tone and structure.
 
 ## Quirks to leave alone
 

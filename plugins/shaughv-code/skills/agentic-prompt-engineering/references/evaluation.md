@@ -7,7 +7,7 @@ is not a universal law.
 ## Contents
 
 - [Establish the harness first](#establish-the-harness-first)
-- [Required baselines](#required-baselines)
+- [Choosing baselines](#choosing-baselines)
 - [Representative case matrix](#representative-case-matrix)
 - [Grade outcomes and trajectories separately](#grade-outcomes-and-trajectories-separately)
 - [Reliability](#reliability)
@@ -34,15 +34,12 @@ Freeze:
 
 The prompt author may not inspect or silently edit held-out acceptance data.
 
-## Required baselines
+## Choosing baselines
 
-Compare:
-
-1. current prompt or Skill;
-2. capable model with only a compact task contract;
-3. candidate prompt or Skill;
-4. candidate minus each load-bearing rule;
-5. relevant model overlays at more than one effort level.
+Start with the current and proposed prompts on the same representative
+tasks. Compare a compact task description alone when the skill's value
+is uncertain. Vary a single instruction or effort setting if it could change
+the decision. Match the scope of evaluation to the claims being made.
 
 If the compact contract performs as well, the larger Skill has not earned its complexity.
 
