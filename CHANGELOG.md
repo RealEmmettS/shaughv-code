@@ -1,5 +1,10 @@
 # Changelog
 
+## [2.0.2] - 2026-12-20
+
+### Improved
+- Restore the direct puppeteering guide and optional illustration tools to the skill entrypoint. Scope the live CDN to brand specifications and asset data. Installation requires a user request and the selected scope.
+
 ## [2.0.1] - 2026-12-20
 
 ### Removed

@@ -1,5 +1,10 @@
 # Human Changelog
 
+## Find the rigging guide from the first page
+
+### Improved
+- The design skill links straight to the character walkthrough. The CDN supplies design and artwork details. You decide what the agent can install or change.
+
 ## Start each site with its own material
 
 ### Removed
