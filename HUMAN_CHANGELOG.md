@@ -1,5 +1,10 @@
 # Human Changelog
 
+## Learn from the movement
+
+### Improved
+- The design guide explains why a fingertip stays on a rising key and how the printmaker changes grip. It encourages original interactions that fit each project.
+
 ## SHAUGHV Tasks is separate again
 
 ### Removed

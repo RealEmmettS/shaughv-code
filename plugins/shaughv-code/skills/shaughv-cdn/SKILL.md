@@ -75,7 +75,10 @@ and anything unverified. Never claim a visual check based on code alone.
   [techniques](references/motion-studies.md) and [all 33 motion studies](references/motion.md).
   Follow `usage.motion_examples`. Use the typing fingers, screens, cutter,
   pointing rigs, reactive title, icons and paper scenes to learn how one action
-  drives another. Fit movement to the new subject. Inspect contact, interruption,
+  drives another. Study the level of detail, including what stays still and
+  how the response survives interruption. Create original interactions around
+  the new content and audience. Leave the example scenes, compositions and
+  choreography with their sites. Inspect contact, interruption,
   release and recovery. For character work read the [extraction, rigging and
   puppeteering walkthrough](https://cdn.shaughv.com/motion-and-interaction#extraction-rigging-and-puppeteering).
   Nano Banana and Nano Banana Parallax are optional illustration tools.

@@ -58,7 +58,7 @@ as examples. Their measurements belong to those drawings.
   touch reveal the useful content without waiting for hover.
 
 For detailed timing, grip and interruption examples, see the
-[puppeteering notes and 33 study briefs](../references/motion.md).
+[puppeteering notes and 33 examples](../references/motion.md).
 A different subject needs its own response. In a music library, for example,
 the selected track can drive a waveform, title and duration. Ignore late
 callbacks for a track the listener has already left.
@@ -68,7 +68,10 @@ callbacks for a track the listener has already left.
 Open the [Motion player](https://cdn.shaughv.com/motion#try-the-three-sites).
 Read `usage.motion_examples` in [tree.json](https://cdn.shaughv.com/tree.json).
 Each key gives a direct `study` link, the source site in `url`, a visitor
-`action` and the `recreate`, `adapt` and `verify` instructions. If the
+`action` and three notes. The historical key `recreate` explains how the
+original works. Use `adapt` to explore a different application and `verify`
+to identify details worth checking. The scenes are examples of craft.
+Derive the subject, composition and response from the new brief. If the
 catalog predates this index, use [the full studies](https://cdn.shaughv.com/motion-studies)
 and [rigs](https://cdn.shaughv.com/motion-and-interaction#extraction-rigging-and-puppeteering).
 For a text-only client, read [the exported steps](https://cdn.shaughv.com/motion-studies.md).
@@ -98,7 +101,7 @@ example timings as references. Show editable source, desktop and phone clips
 and frames just before, at and after contact. Include an interrupted pass,
 keyboard, touch, reduced motion, missing artwork and what remains untested.
 
-### Recreate a behavior from a motion study
+### Carry a technique into original work
 
 Follow `usage.documentation.motion_studies` to [Motion studies](https://cdn.shaughv.com/motion-studies).
 Read [How to use a study](https://cdn.shaughv.com/motion-studies#how-to-use-a-study)
@@ -110,7 +113,7 @@ which behavior still needs a live check.
 1. For a walkthrough, name the study and link to it. Explain the trigger,
    the changing value, the visible response and the rule that keeps the
    pieces together. Distinguish what you observed from how you would build it.
-2. To implement it, reproduce the smallest working action with real content.
+2. Prototype a response to a real action in the destination project.
    Use one state value to drive related outputs. Define its limits and what
    happens on release, reversal, resize and a second input during playback.
 3. To invent a variation, keep the relationship and choose a new subject.
