@@ -1,5 +1,10 @@
 # Changelog
 
+## [2.1.2] - 2026-12-20
+
+### Improved
+- Treat the 33 SHAUGHV motion studies as examples of implementation and visual judgment. Describe the mechanics in `shaughv-cdn` and use the destination project to decide the subject, composition and timing.
+
 ## [2.1.1] - 2026-12-20
 
 ### Removed
