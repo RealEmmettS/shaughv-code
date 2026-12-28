@@ -94,7 +94,7 @@ const r = await request.query(
   comments or aliases.
 - `TrustServerCertificate=yes` in `local.settings.json`/dev compose files —
   dev convenience, not a finding (flag only prod-bound config).
-- DATETIMEOFFSET struct-unpacking and driver version pins are reliability
-  topics (debugging-framework), not security findings.
+- Route DATETIMEOFFSET unpacking issues and driver version pins to a
+  reliability review unless there is evidence of a security impact.
 - Read-only view/parity layers expose only what the underlying source
   exposes — schema breadth questions go to the posture overview, not findings.

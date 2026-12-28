@@ -1,7 +1,7 @@
 {
   "name": "shaughv-code",
-  "version": "2.1.2",
-  "description": "Emmett Shaughnessy’s skills for software development, prompt design, learning, SHAUGHV CDN sites, QuiverAI SVGs, Nano Banana artwork and scroll-driven scenes.",
+  "version": "3.0.0",
+  "description": "Emmett Shaughnessy’s skills for SHAUGHV design, text layout, illustration, prompt writing, learning, Git, naming conventions and security reviews.",
   "author": {
     "name": "Emmett Shaughnessy",
     "email": "hey@emmetts.dev",
@@ -17,12 +17,9 @@
     "gpt-6.3-astra",
     "claude-fable-5.2",
     "learn",
-    "ttdr",
-    "debugging",
     "git",
     "security",
-    "workflow",
-    "handoff",
+    "naming-conventions",
     "cdn",
     "nano-banana",
     "nano-banana-parallax",
@@ -36,7 +33,7 @@
   "interface": {
     "displayName": "shaughv-code",
     "shortDescription": "Emmett's personal Codex skill bundle.",
-    "longDescription": "Emmett Shaughnessy’s skills for software development, prompt design, learning, SHAUGHV CDN sites, QuiverAI SVGs, Nano Banana artwork and scroll-driven scenes. Includes guidance for GPT-6.3 Astra and Claude Fable 5.2. Individual skills load detailed references as needed.",
+    "longDescription": "Build SHAUGHV sites, measure text with Pretext, create SVGs with QuiverAI and prepare layered artwork with Nano Banana. The bundle also covers prompt design, interactive lessons, Git workflows, naming conventions and security reviews.",
     "developerName": "Emmett Shaughnessy",
     "category": "Coding",
     "capabilities": [

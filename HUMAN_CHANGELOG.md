@@ -1,5 +1,13 @@
 # Human Changelog
 
+## A smaller collection of tools
+
+### Removed
+- Retired the general guides for reasoning, planning, coding patterns, debugging, handoffs and reply summaries. If you saved a prompt that calls one by name, you can ask for the same help in your own words.
+
+### Improved
+- The guide makes it easier to find the tools for SHAUGHV design, artwork, text layout, lessons, prompt writing and code reviews. SHAUGHV Tasks still updates separately.
+
 ## Learn from the movement
 
 ### Improved

@@ -1,5 +1,15 @@
 # Changelog
 
+## [3.0.0] - 2026-12-28
+
+### Removed
+- Retire the general reasoning and planning skills `critical-thinking`, `logical-reasoning`, `loop-escape`, `personal-productivity` and `workflow-optimization`.
+- Remove `code-design-patterns`, `defensive-programming`, `debugging-framework`, `handoff` and `ttdr`. Existing prompts that name these skills should request the work directly.
+
+### Changed
+- Reduce the Claude Code and Codex bundles from 20 skills to 10. Keep `shaughv-cdn`, `nano-banana`, `nano-banana-parallax`, `quiver-ai`, `pretext`, `learn`, `git-workflow`, `naming-conventions`, `agentic-prompt-engineering` and `security-check`.
+- Update the marketplace descriptions, keywords, README and SQL review guidance. Keep the Claude-only video command and the independent SHAUGHV Tasks release channel unchanged.
+
 ## [2.1.2] - 2026-12-20
 
 ### Improved

@@ -1,6 +1,12 @@
 # shaughv-code
 
-Emmett Shaughnessy's personal Claude Code and Codex plugin. Bundles every custom SHAUGHV skill into a single source of truth so Claude Code, Codex, and any agent that respects the same skills layout can pick up updates from one repo.
+Emmett Shaughnessy’s personal tools for SHAUGHV design, illustration, coding
+and learning. Claude Code and Codex share the same 10 skills. You can also
+install individual skills in other compatible agents.
+
+[SHAUGHV Tasks](https://github.com/RealEmmettS/shaughv-tasks) has its own
+plugin and release schedule. Updating Shaughv Code leaves existing task
+boards and separately installed skills alone.
 
 ## Install
 
@@ -26,8 +32,8 @@ codex plugin marketplace add RealEmmettS/shaughv-code
 codex plugin add shaughv-code@shaughv-code
 ```
 
-Codex installs the generated package under `plugins/shaughv-code/`. Both
-plugins include the same 20 skills. The video command is exclusive to Claude Code.
+Codex installs the generated package under `plugins/shaughv-code/`.
+The video command is exclusive to Claude Code.
 
 ### Alternative: install skills-only with `npx skills`
 
@@ -58,14 +64,13 @@ mark renderers and motion studies. It supplies no preset site layout.
 
 ### Claude Code update
 
-If you already have it installed and just want to pick up the latest version — paste these two lines into any Claude Code session:
+To refresh the marketplace and update the installed plugin, run these commands
+in a terminal, then restart Claude Code.
 
-```text
-/plugin marketplace update shaughv-code
-/reload-plugins
+```bash
+claude plugin marketplace update shaughv-code
+claude plugin update shaughv-code@shaughv-code
 ```
-
-If a new skill or command doesn't show up after `/reload-plugins`, restart Claude Code — commands may require a fresh session.
 
 ### Codex update
 
@@ -93,17 +98,20 @@ Skills load when relevant. To choose one explicitly, try
 
 | Task | Skills |
 | --- | --- |
-| Learn or communicate | `learn`, `ttdr`, `handoff` |
-| Design a prompt, evaluate a claim or get unstuck | `agentic-prompt-engineering`, `critical-thinking`, `logical-reasoning`, `loop-escape` |
-| Plan work | `personal-productivity`, `workflow-optimization` |
-| Build and review software | `debugging-framework`, `defensive-programming`, `code-design-patterns`, `naming-conventions`, `security-check`, `git-workflow` |
 | Build a site or lay out text | `shaughv-cdn`, `pretext` |
 | Make, edit and upscale artwork | `nano-banana`, `nano-banana-parallax`, `quiver-ai` |
+| Manage branches, worktrees and pull requests | `git-workflow` |
+| Apply SHAUGHV and Qube naming conventions | `naming-conventions` |
+| Review a change for security risks or exposed secrets | `security-check` |
+| Write or evaluate an agent prompt | `agentic-prompt-engineering` |
+| Learn a topic and practice it | `learn` |
 
 Ask `learn` for an explanation, a quiz that waits for your answer, or feedback
-on your own example. Journals are optional. For long answers, `ttdr` can help
-put the takeaway first without imposing a template. Use `debugging-framework`
-for both bug reports and fixes.
+on your own example. Journals are optional.
+
+If an existing prompt names a [retired skill](CHANGELOG.md#300---2026-12-28),
+remove the skill name and ask for the task directly. For example, describe
+the bug, what you expected and what happened.
 
 The [prompt migration notes](skills/agentic-prompt-engineering/references/model-overlays.md)
 link to OpenAI's GPT-6.3 Astra and Anthropic's Claude Fable 5.2 guidance.

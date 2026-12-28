@@ -17,13 +17,13 @@ reference demonstrates left-aligned, centered and custom footer layouts.
 > with the manifests and the generated package. Update them in the same commit as
 > any version bump; see the release workflow below.
 
-- **Current release:** 2.1.2 (20 December 2026).
+- **Current release:** 3.0.0 (28 December 2026).
 - **Default branch:** `main`.
 - **Repository:** `RealEmmettS/shaughv-code`.
 - **Primary purpose:** Maintain one editable source of truth for Emmett's
   reusable skills and the explicitly approved Claude-only slash command.
 - **Current state:** Claude and Codex plugin manifests are version-aligned; the
-  generated Codex package contains 20 skill directories and 247 files.
+  generated Codex package contains 10 skill directories and 132 files.
 - **Validation:** `pwsh ./build-codex-plugin.ps1 -Check` rebuilds into a
   temporary directory, compares file hashes, checks manifest version lockstep,
   and enforces the Windows clone-path ceiling.
@@ -231,104 +231,6 @@ in the indent runs, which broke copy-paste).
 │           │   │   ├── software-data-adapter.md
 │           │   │   └── task-contract.md
 │           │   └── SKILL.md
-│           ├── code-design-patterns
-│           │   ├── references
-│           │   │   ├── behavioral
-│           │   │   │   ├── chain-of-responsibility.md
-│           │   │   │   ├── command.md
-│           │   │   │   ├── iterator.md
-│           │   │   │   ├── mediator.md
-│           │   │   │   ├── memento.md
-│           │   │   │   ├── observer.md
-│           │   │   │   ├── state.md
-│           │   │   │   ├── strategy.md
-│           │   │   │   ├── template-method.md
-│           │   │   │   └── visitor.md
-│           │   │   ├── creational
-│           │   │   │   ├── abstract-factory.md
-│           │   │   │   ├── builder.md
-│           │   │   │   ├── factory-method.md
-│           │   │   │   ├── prototype.md
-│           │   │   │   └── singleton.md
-│           │   │   ├── structural
-│           │   │   │   ├── adapter.md
-│           │   │   │   ├── bridge.md
-│           │   │   │   ├── composite.md
-│           │   │   │   ├── decorator.md
-│           │   │   │   ├── facade.md
-│           │   │   │   ├── flyweight.md
-│           │   │   │   └── proxy.md
-│           │   │   ├── _template.md
-│           │   │   ├── anti-patterns.md
-│           │   │   ├── INDEX.md
-│           │   │   ├── pattern-relationships.md
-│           │   │   ├── recognition.md
-│           │   │   ├── recommendations.md
-│           │   │   └── solid-principles.md
-│           │   └── SKILL.md
-│           ├── critical-thinking
-│           │   ├── references
-│           │   │   ├── strategic
-│           │   │   │   ├── annexes
-│           │   │   │   │   ├── 36-stratagems-full.md
-│           │   │   │   │   ├── 5-rings-full.md
-│           │   │   │   │   └── art-of-war-full.md
-│           │   │   │   ├── art-of-war.md
-│           │   │   │   ├── book-of-five-rings.md
-│           │   │   │   ├── game-theory-and-mental-levels.md
-│           │   │   │   └── thirty-six-stratagems.md
-│           │   │   ├── visual-models
-│           │   │   │   ├── html
-│           │   │   │   │   ├── 01-pros-cons-fixes.html
-│           │   │   │   │   ├── 02-sorting-timeline.html
-│           │   │   │   │   ├── 03-causal-flow.html
-│           │   │   │   │   ├── 04-matrix-2x2.html
-│           │   │   │   │   ├── 05-decision-tree.html
-│           │   │   │   │   ├── 06-weighted-ranking.html
-│           │   │   │   │   ├── 07-hypothesis-testing.html
-│           │   │   │   │   ├── 08-devils-advocacy.html
-│           │   │   │   │   ├── 09-probability-tree.html
-│           │   │   │   │   ├── 10-utility-tree.html
-│           │   │   │   │   ├── 11-utility-matrix.html
-│           │   │   │   │   ├── 12-advanced-utility.html
-│           │   │   │   │   ├── 13-triage-card.html
-│           │   │   │   │   └── README.md
-│           │   │   │   ├── causality.md
-│           │   │   │   ├── comparison.md
-│           │   │   │   ├── interactive.md
-│           │   │   │   ├── probability.md
-│           │   │   │   └── structure.md
-│           │   │   ├── cognitive-scaffolds.md
-│           │   │   ├── contemplating.md
-│           │   │   ├── cross-cutting-disciplines.md
-│           │   │   ├── decision-making.md
-│           │   │   ├── design.md
-│           │   │   ├── devils-advocacy.md
-│           │   │   ├── problem-solving.md
-│           │   │   ├── scientific-inquiry.md
-│           │   │   ├── sensemaking.md
-│           │   │   ├── strategic.md
-│           │   │   └── working-canvas.md
-│           │   └── SKILL.md
-│           ├── debugging-framework
-│           │   ├── references
-│           │   │   ├── agent-assisted-debugging.md
-│           │   │   ├── anti-patterns.md
-│           │   │   ├── bug-report-template.md
-│           │   │   ├── bug-shapes.md
-│           │   │   ├── investigation-playbook.md
-│           │   │   ├── lightweight-triage.md
-│           │   │   ├── scientific-method.md
-│           │   │   └── worked-examples.md
-│           │   └── SKILL.md
-│           ├── defensive-programming
-│           │   ├── references
-│           │   │   ├── anti-patterns.md
-│           │   │   ├── by-stack-layer.md
-│           │   │   ├── checklist.md
-│           │   │   ├── examples.md
-│           │   │   └── failure-handling.md
-│           │   └── SKILL.md
 │           ├── git-workflow
 │           │   ├── references
 │           │   │   ├── branch-naming.md
@@ -348,8 +250,6 @@ in the indent runs, which broke copy-paste).
 │           │   │   ├── worktree-add.sh
 │           │   │   └── worktree-list.sh
 │           │   └── SKILL.md
-│           ├── handoff
-│           │   └── SKILL.md
 │           ├── learn
 │           │   ├── references
 │           │   │   ├── chunk-types.md
@@ -360,23 +260,6 @@ in the indent runs, which broke copy-paste).
 │           │   │   ├── learning-loop-session.md
 │           │   │   ├── proficiency-levels.md
 │           │   │   └── weekly-review-session.md
-│           │   └── SKILL.md
-│           ├── logical-reasoning
-│           │   ├── references
-│           │   │   ├── argument-analysis.md
-│           │   │   ├── categorical-logic.md
-│           │   │   ├── deductive-predicate.md
-│           │   │   ├── deductive-propositional.md
-│           │   │   ├── definition-and-classification.md
-│           │   │   ├── explanation.md
-│           │   │   ├── fallacies.md
-│           │   │   ├── inductive-and-statistical.md
-│           │   │   ├── modal-and-advanced.md
-│           │   │   └── notation-and-symbolization.md
-│           │   └── SKILL.md
-│           ├── loop-escape
-│           │   ├── references
-│           │   │   └── convergence-checkpoint.md
 │           │   └── SKILL.md
 │           ├── naming-conventions
 │           │   ├── references
@@ -418,13 +301,6 @@ in the indent runs, which broke copy-paste).
 │           │   ├── LICENSE
 │           │   ├── NOTICE.txt
 │           │   └── SKILL.md
-│           ├── personal-productivity
-│           │   ├── references
-│           │   │   ├── deep-work.md
-│           │   │   ├── finitude.md
-│           │   │   ├── focus-funnel.md
-│           │   │   └── slow-productivity.md
-│           │   └── SKILL.md
 │           ├── pretext
 │           │   ├── references
 │           │   │   ├── api-reference.md
@@ -459,65 +335,49 @@ in the indent runs, which broke copy-paste).
 │           │   │   ├── impact_stats.py
 │           │   │   └── secret_scan.py
 │           │   └── SKILL.md
-│           ├── shaughv-cdn
-│           │   ├── assets
-│           │   │   ├── crests
-│           │   │   │   ├── crest-info.json
-│           │   │   │   ├── Shaughnessy-Crest-Footer.svg
-│           │   │   │   ├── Shaughnessy-Crest-Mono.svg
-│           │   │   │   └── Shaughnessy-Crest.svg
-│           │   │   ├── figurines
-│           │   │   │   ├── transparent
-│           │   │   │   │   ├── figurine-404.webp
-│           │   │   │   │   ├── figurine-footer.webp
-│           │   │   │   │   ├── figurine-header.webp
-│           │   │   │   │   ├── figurine-look-at-this.webp
-│           │   │   │   │   └── figurine-mail.webp
-│           │   │   │   ├── figurine-404.svg
-│           │   │   │   ├── figurine-404.webp
-│           │   │   │   ├── figurine-footer.webp
-│           │   │   │   ├── figurine-header.svg
-│           │   │   │   ├── figurine-header.webp
-│           │   │   │   ├── figurine-look-at-this.webp
-│           │   │   │   └── figurine-mail.webp
-│           │   │   ├── animated-brand-mark.js
-│           │   │   ├── AnimatedBrandMark.jsx
-│           │   │   ├── SHAUGHV-Favicon-Dark-Alt.svg
-│           │   │   ├── SHAUGHV-Favicon-Dark.svg
-│           │   │   ├── SHAUGHV-Favicon-Light-Alt.svg
-│           │   │   ├── SHAUGHV-Favicon-Light.svg
-│           │   │   ├── SHAUGHV-Footer-Wordmark.svg
-│           │   │   ├── SHAUGHV-Green.png
-│           │   │   ├── shaughv-loader.js
-│           │   │   ├── SHAUGHV-Official.svg
-│           │   │   └── SHAUGHV-Orange.png
-│           │   ├── examples
-│           │   │   ├── footer.css
-│           │   │   └── footer.html
-│           │   ├── references
-│           │   │   ├── fonts.md
-│           │   │   ├── footer.md
-│           │   │   ├── motion-studies.md
-│           │   │   ├── motion.md
-│           │   │   └── site-design.md
-│           │   ├── BRANDMARK.md
-│           │   ├── README.md
-│           │   └── SKILL.md
-│           ├── ttdr
-│           │   └── SKILL.md
-│           └── workflow-optimization
+│           └── shaughv-cdn
+│               ├── assets
+│               │   ├── crests
+│               │   │   ├── crest-info.json
+│               │   │   ├── Shaughnessy-Crest-Footer.svg
+│               │   │   ├── Shaughnessy-Crest-Mono.svg
+│               │   │   └── Shaughnessy-Crest.svg
+│               │   ├── figurines
+│               │   │   ├── transparent
+│               │   │   │   ├── figurine-404.webp
+│               │   │   │   ├── figurine-footer.webp
+│               │   │   │   ├── figurine-header.webp
+│               │   │   │   ├── figurine-look-at-this.webp
+│               │   │   │   └── figurine-mail.webp
+│               │   │   ├── figurine-404.svg
+│               │   │   ├── figurine-404.webp
+│               │   │   ├── figurine-footer.webp
+│               │   │   ├── figurine-header.svg
+│               │   │   ├── figurine-header.webp
+│               │   │   ├── figurine-look-at-this.webp
+│               │   │   └── figurine-mail.webp
+│               │   ├── animated-brand-mark.js
+│               │   ├── AnimatedBrandMark.jsx
+│               │   ├── SHAUGHV-Favicon-Dark-Alt.svg
+│               │   ├── SHAUGHV-Favicon-Dark.svg
+│               │   ├── SHAUGHV-Favicon-Light-Alt.svg
+│               │   ├── SHAUGHV-Favicon-Light.svg
+│               │   ├── SHAUGHV-Footer-Wordmark.svg
+│               │   ├── SHAUGHV-Green.png
+│               │   ├── shaughv-loader.js
+│               │   ├── SHAUGHV-Official.svg
+│               │   └── SHAUGHV-Orange.png
+│               ├── examples
+│               │   ├── footer.css
+│               │   └── footer.html
 │               ├── references
-│               │   ├── business-process-reengineering.md
-│               │   ├── checklists.md
-│               │   ├── core-principles.md
-│               │   ├── diagramming.md
-│               │   ├── lean.md
-│               │   ├── meta-workflow-checklist.md
-│               │   ├── prioritization.md
-│               │   ├── process-optimization.md
-│               │   ├── six-sigma.md
-│               │   ├── theory-of-constraints.md
-│               │   └── total-quality-management.md
+│               │   ├── fonts.md
+│               │   ├── footer.md
+│               │   ├── motion-studies.md
+│               │   ├── motion.md
+│               │   └── site-design.md
+│               ├── BRANDMARK.md
+│               ├── README.md
 │               └── SKILL.md
 ├── skills
 │   ├── agentic-prompt-engineering
@@ -529,104 +389,6 @@ in the indent runs, which broke copy-paste).
 │   │   │   ├── prompt-construction.md
 │   │   │   ├── software-data-adapter.md
 │   │   │   └── task-contract.md
-│   │   └── SKILL.md
-│   ├── code-design-patterns
-│   │   ├── references
-│   │   │   ├── behavioral
-│   │   │   │   ├── chain-of-responsibility.md
-│   │   │   │   ├── command.md
-│   │   │   │   ├── iterator.md
-│   │   │   │   ├── mediator.md
-│   │   │   │   ├── memento.md
-│   │   │   │   ├── observer.md
-│   │   │   │   ├── state.md
-│   │   │   │   ├── strategy.md
-│   │   │   │   ├── template-method.md
-│   │   │   │   └── visitor.md
-│   │   │   ├── creational
-│   │   │   │   ├── abstract-factory.md
-│   │   │   │   ├── builder.md
-│   │   │   │   ├── factory-method.md
-│   │   │   │   ├── prototype.md
-│   │   │   │   └── singleton.md
-│   │   │   ├── structural
-│   │   │   │   ├── adapter.md
-│   │   │   │   ├── bridge.md
-│   │   │   │   ├── composite.md
-│   │   │   │   ├── decorator.md
-│   │   │   │   ├── facade.md
-│   │   │   │   ├── flyweight.md
-│   │   │   │   └── proxy.md
-│   │   │   ├── _template.md
-│   │   │   ├── anti-patterns.md
-│   │   │   ├── INDEX.md
-│   │   │   ├── pattern-relationships.md
-│   │   │   ├── recognition.md
-│   │   │   ├── recommendations.md
-│   │   │   └── solid-principles.md
-│   │   └── SKILL.md
-│   ├── critical-thinking
-│   │   ├── references
-│   │   │   ├── strategic
-│   │   │   │   ├── annexes
-│   │   │   │   │   ├── 36-stratagems-full.md
-│   │   │   │   │   ├── 5-rings-full.md
-│   │   │   │   │   └── art-of-war-full.md
-│   │   │   │   ├── art-of-war.md
-│   │   │   │   ├── book-of-five-rings.md
-│   │   │   │   ├── game-theory-and-mental-levels.md
-│   │   │   │   └── thirty-six-stratagems.md
-│   │   │   ├── visual-models
-│   │   │   │   ├── html
-│   │   │   │   │   ├── 01-pros-cons-fixes.html
-│   │   │   │   │   ├── 02-sorting-timeline.html
-│   │   │   │   │   ├── 03-causal-flow.html
-│   │   │   │   │   ├── 04-matrix-2x2.html
-│   │   │   │   │   ├── 05-decision-tree.html
-│   │   │   │   │   ├── 06-weighted-ranking.html
-│   │   │   │   │   ├── 07-hypothesis-testing.html
-│   │   │   │   │   ├── 08-devils-advocacy.html
-│   │   │   │   │   ├── 09-probability-tree.html
-│   │   │   │   │   ├── 10-utility-tree.html
-│   │   │   │   │   ├── 11-utility-matrix.html
-│   │   │   │   │   ├── 12-advanced-utility.html
-│   │   │   │   │   ├── 13-triage-card.html
-│   │   │   │   │   └── README.md
-│   │   │   │   ├── causality.md
-│   │   │   │   ├── comparison.md
-│   │   │   │   ├── interactive.md
-│   │   │   │   ├── probability.md
-│   │   │   │   └── structure.md
-│   │   │   ├── cognitive-scaffolds.md
-│   │   │   ├── contemplating.md
-│   │   │   ├── cross-cutting-disciplines.md
-│   │   │   ├── decision-making.md
-│   │   │   ├── design.md
-│   │   │   ├── devils-advocacy.md
-│   │   │   ├── problem-solving.md
-│   │   │   ├── scientific-inquiry.md
-│   │   │   ├── sensemaking.md
-│   │   │   ├── strategic.md
-│   │   │   └── working-canvas.md
-│   │   └── SKILL.md
-│   ├── debugging-framework
-│   │   ├── references
-│   │   │   ├── agent-assisted-debugging.md
-│   │   │   ├── anti-patterns.md
-│   │   │   ├── bug-report-template.md
-│   │   │   ├── bug-shapes.md
-│   │   │   ├── investigation-playbook.md
-│   │   │   ├── lightweight-triage.md
-│   │   │   ├── scientific-method.md
-│   │   │   └── worked-examples.md
-│   │   └── SKILL.md
-│   ├── defensive-programming
-│   │   ├── references
-│   │   │   ├── anti-patterns.md
-│   │   │   ├── by-stack-layer.md
-│   │   │   ├── checklist.md
-│   │   │   ├── examples.md
-│   │   │   └── failure-handling.md
 │   │   └── SKILL.md
 │   ├── git-workflow
 │   │   ├── references
@@ -647,8 +409,6 @@ in the indent runs, which broke copy-paste).
 │   │   │   ├── worktree-add.sh
 │   │   │   └── worktree-list.sh
 │   │   └── SKILL.md
-│   ├── handoff
-│   │   └── SKILL.md
 │   ├── learn
 │   │   ├── references
 │   │   │   ├── chunk-types.md
@@ -659,23 +419,6 @@ in the indent runs, which broke copy-paste).
 │   │   │   ├── learning-loop-session.md
 │   │   │   ├── proficiency-levels.md
 │   │   │   └── weekly-review-session.md
-│   │   └── SKILL.md
-│   ├── logical-reasoning
-│   │   ├── references
-│   │   │   ├── argument-analysis.md
-│   │   │   ├── categorical-logic.md
-│   │   │   ├── deductive-predicate.md
-│   │   │   ├── deductive-propositional.md
-│   │   │   ├── definition-and-classification.md
-│   │   │   ├── explanation.md
-│   │   │   ├── fallacies.md
-│   │   │   ├── inductive-and-statistical.md
-│   │   │   ├── modal-and-advanced.md
-│   │   │   └── notation-and-symbolization.md
-│   │   └── SKILL.md
-│   ├── loop-escape
-│   │   ├── references
-│   │   │   └── convergence-checkpoint.md
 │   │   └── SKILL.md
 │   ├── naming-conventions
 │   │   ├── references
@@ -717,13 +460,6 @@ in the indent runs, which broke copy-paste).
 │   │   ├── LICENSE
 │   │   ├── NOTICE.txt
 │   │   └── SKILL.md
-│   ├── personal-productivity
-│   │   ├── references
-│   │   │   ├── deep-work.md
-│   │   │   ├── finitude.md
-│   │   │   ├── focus-funnel.md
-│   │   │   └── slow-productivity.md
-│   │   └── SKILL.md
 │   ├── pretext
 │   │   ├── references
 │   │   │   ├── api-reference.md
@@ -758,65 +494,49 @@ in the indent runs, which broke copy-paste).
 │   │   │   ├── impact_stats.py
 │   │   │   └── secret_scan.py
 │   │   └── SKILL.md
-│   ├── shaughv-cdn
-│   │   ├── assets
-│   │   │   ├── crests
-│   │   │   │   ├── crest-info.json
-│   │   │   │   ├── Shaughnessy-Crest-Footer.svg
-│   │   │   │   ├── Shaughnessy-Crest-Mono.svg
-│   │   │   │   └── Shaughnessy-Crest.svg
-│   │   │   ├── figurines
-│   │   │   │   ├── transparent
-│   │   │   │   │   ├── figurine-404.webp
-│   │   │   │   │   ├── figurine-footer.webp
-│   │   │   │   │   ├── figurine-header.webp
-│   │   │   │   │   ├── figurine-look-at-this.webp
-│   │   │   │   │   └── figurine-mail.webp
-│   │   │   │   ├── figurine-404.svg
-│   │   │   │   ├── figurine-404.webp
-│   │   │   │   ├── figurine-footer.webp
-│   │   │   │   ├── figurine-header.svg
-│   │   │   │   ├── figurine-header.webp
-│   │   │   │   ├── figurine-look-at-this.webp
-│   │   │   │   └── figurine-mail.webp
-│   │   │   ├── animated-brand-mark.js
-│   │   │   ├── AnimatedBrandMark.jsx
-│   │   │   ├── SHAUGHV-Favicon-Dark-Alt.svg
-│   │   │   ├── SHAUGHV-Favicon-Dark.svg
-│   │   │   ├── SHAUGHV-Favicon-Light-Alt.svg
-│   │   │   ├── SHAUGHV-Favicon-Light.svg
-│   │   │   ├── SHAUGHV-Footer-Wordmark.svg
-│   │   │   ├── SHAUGHV-Green.png
-│   │   │   ├── shaughv-loader.js
-│   │   │   ├── SHAUGHV-Official.svg
-│   │   │   └── SHAUGHV-Orange.png
-│   │   ├── examples
-│   │   │   ├── footer.css
-│   │   │   └── footer.html
-│   │   ├── references
-│   │   │   ├── fonts.md
-│   │   │   ├── footer.md
-│   │   │   ├── motion-studies.md
-│   │   │   ├── motion.md
-│   │   │   └── site-design.md
-│   │   ├── BRANDMARK.md
-│   │   ├── README.md
-│   │   └── SKILL.md
-│   ├── ttdr
-│   │   └── SKILL.md
-│   └── workflow-optimization
+│   └── shaughv-cdn
+│       ├── assets
+│       │   ├── crests
+│       │   │   ├── crest-info.json
+│       │   │   ├── Shaughnessy-Crest-Footer.svg
+│       │   │   ├── Shaughnessy-Crest-Mono.svg
+│       │   │   └── Shaughnessy-Crest.svg
+│       │   ├── figurines
+│       │   │   ├── transparent
+│       │   │   │   ├── figurine-404.webp
+│       │   │   │   ├── figurine-footer.webp
+│       │   │   │   ├── figurine-header.webp
+│       │   │   │   ├── figurine-look-at-this.webp
+│       │   │   │   └── figurine-mail.webp
+│       │   │   ├── figurine-404.svg
+│       │   │   ├── figurine-404.webp
+│       │   │   ├── figurine-footer.webp
+│       │   │   ├── figurine-header.svg
+│       │   │   ├── figurine-header.webp
+│       │   │   ├── figurine-look-at-this.webp
+│       │   │   └── figurine-mail.webp
+│       │   ├── animated-brand-mark.js
+│       │   ├── AnimatedBrandMark.jsx
+│       │   ├── SHAUGHV-Favicon-Dark-Alt.svg
+│       │   ├── SHAUGHV-Favicon-Dark.svg
+│       │   ├── SHAUGHV-Favicon-Light-Alt.svg
+│       │   ├── SHAUGHV-Favicon-Light.svg
+│       │   ├── SHAUGHV-Footer-Wordmark.svg
+│       │   ├── SHAUGHV-Green.png
+│       │   ├── shaughv-loader.js
+│       │   ├── SHAUGHV-Official.svg
+│       │   └── SHAUGHV-Orange.png
+│       ├── examples
+│       │   ├── footer.css
+│       │   └── footer.html
 │       ├── references
-│       │   ├── business-process-reengineering.md
-│       │   ├── checklists.md
-│       │   ├── core-principles.md
-│       │   ├── diagramming.md
-│       │   ├── lean.md
-│       │   ├── meta-workflow-checklist.md
-│       │   ├── prioritization.md
-│       │   ├── process-optimization.md
-│       │   ├── six-sigma.md
-│       │   ├── theory-of-constraints.md
-│       │   └── total-quality-management.md
+│       │   ├── fonts.md
+│       │   ├── footer.md
+│       │   ├── motion-studies.md
+│       │   ├── motion.md
+│       │   └── site-design.md
+│       ├── BRANDMARK.md
+│       ├── README.md
 │       └── SKILL.md
 ├── .gitattributes
 ├── .gitignore
