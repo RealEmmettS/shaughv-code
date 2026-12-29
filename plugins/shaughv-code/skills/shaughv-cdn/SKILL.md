@@ -71,11 +71,13 @@ and anything unverified. Never claim a visual check based on code alone.
   and footer crest with **© {viewer’s current year} SHAUGHV and ES Development LLC**
   in every CDN site’s [footer](references/footer.md). Adapt the [paired examples](examples/footer.html)
   to the site. For a full-height main view keep the footer after it in normal flow.
-- Explore [the live players](https://cdn.shaughv.com/motion#try-the-three-sites),
-  [techniques](references/motion-studies.md) and [all 33 motion studies](references/motion.md).
+- Explore [the live players](https://cdn.shaughv.com/motion#try-the-motion-player),
+  [techniques](references/motion-studies.md) and [all 45 motion examples](references/motion.md).
   Follow `usage.motion_examples`. Use the typing fingers, screens, cutter,
   pointing rigs, reactive title, icons and paper scenes to learn how one action
-  drives another. Study the level of detail, including what stays still and
+  drives another. For linked gestures, study [Giltpip](https://cdn.shaughv.com/motion#giltpip).
+  Trace a force through both hands, a change of scale through the camera or a
+  small delay through material already in flight. Study the level of detail, including what stays still and
   how the response survives interruption. Create original interactions around
   the new content and audience. Leave the example scenes, compositions and
   choreography with their sites. Inspect contact, interruption,

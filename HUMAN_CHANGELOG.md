@@ -1,5 +1,10 @@
 # Human Changelog
 
+## Inside the Giltpip illustrations
+
+### Added
+- Explore how two hands pass a pear, a drawing becomes a model and a star lands on a letter. Follow each gesture in both directions and see how the technique could fit a different project.
+
 ## A smaller collection of tools
 
 ### Removed

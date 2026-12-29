@@ -14,7 +14,8 @@ or the standalone download. The live interactive studies and fonts load online.
   explain the identity. [Footer examples](examples/footer.html) demonstrate the
   CDN pair and notice in isolation. Any surrounding navigation belongs to the project.
 - [Rigging and interaction](references/motion-studies.md) explains how to build from
-  the artwork. The [study index](references/motion.md) includes 33 worked examples.
+  the artwork. The [study index](references/motion.md) includes 45 worked examples, including Giltpip’s two-handed tools,
+  camera changes and interruptible playback.
   Reuse the relationship between input and response. Remeasure the new subject.
 - The artwork, crest metadata, mark renderers and loader in `assets/` are copies
   from the CDN at release. An illustration’s filename describes its source.
