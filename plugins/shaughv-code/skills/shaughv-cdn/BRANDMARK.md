@@ -15,7 +15,7 @@ The SHAUGHV brand mark is **always one of three things**:
 2. **Static wordmark** — use the CSS mask for the paired footer. Use `<shaughv-mark data-static>` for small or quiet web placements, or static artwork in a fixed export.
 3. **Static icon mark** — the mustache-and-glasses-only variant. Used at favicon scale or when the wordmark would be illegibly small.
 
-**The JS-rendered variants inherit `currentColor`.** Their host's CSS `color` is the color control. An external SVG `<img>` does not inherit its parent's color; the standalone wordmark has a square canvas and the supplied favicon variants have baked colors. For a monochrome image, use a CSS mask with `background: currentColor`, or `filter: brightness(0) invert(1)` for white on dark. Preserve original asset bytes.
+**The JS-rendered variants inherit `currentColor`.** Their host's CSS `color` is the color control. An external SVG `<img>` does not inherit its parent's color; the standalone wordmark has a square canvas and the supplied favicon variants have baked colors. For a monochrome image, use a CSS mask with `background: currentColor` and set `color: var(--shaughv-white, #FAF8F3)` for ivory on dark. Preserve original asset bytes.
 
 ---
 
