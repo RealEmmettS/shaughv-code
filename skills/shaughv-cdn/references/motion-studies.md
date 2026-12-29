@@ -58,14 +58,14 @@ as examples. Their measurements belong to those drawings.
   touch reveal the useful content without waiting for hover.
 
 For detailed timing, grip and interruption examples, see the
-[puppeteering notes and 33 examples](../references/motion.md).
+[puppeteering notes and 45 examples](../references/motion.md).
 A different subject needs its own response. In a music library, for example,
 the selected track can drive a waveform, title and duration. Ignore late
 callbacks for a track the listener has already left.
 
 ### Choose a working example
 
-Open the [Motion player](https://cdn.shaughv.com/motion#try-the-three-sites).
+Open the [Motion player](https://cdn.shaughv.com/motion#try-the-motion-player).
 Read `usage.motion_examples` in [tree.json](https://cdn.shaughv.com/tree.json).
 Each key gives a direct `study` link, the source site in `url`, a visitor
 `action` and three notes. The historical key `recreate` explains how the
@@ -86,6 +86,17 @@ Describe the source accurately and identify any untested behavior.
 | Magic Pantry | `pantry-opening`, `pantry-tour`, `pantry-bag` | Keep real screens intact. Commit the latest decoded image with its caption. Let one selection set drive the illustration and count. |
 | [Qork.me](https://qork.me/) | `paper-opening`, `paper-hinges`, `plane-and-wake`, `return-flight` | Hold type still, offset six overlapping sheets by depth and hinge local folds. Drive tail, wake, scale and unwrapped heading from the same path distance. |
 | Qork state changes | `sealed-envelope`, `paper-passage`, `link-feedback`, `ink-and-light`, `lost-link` | Match the covered frame across views. Wait for real success. Roll only changed labels. Keep the HTML under masked light and stop the finite pointer trail. |
+| [Giltpip](https://giltpip.shaughv.com/) · tools | `burnished-gold`, `binding-a-graft`, `picking-the-pear`, `pear-handoff` | Locate the contact first. Keep the polished patch on the surface, measure both ends of a cord, release a branch under load and keep one silhouette through a change of grip. |
+| Giltpip · scale | `through-the-leaf`, `workshop-hoist`, `held-drawing`, `tilting-model` | Let a leaf become a mask. Derive wheel angle from rope travel. Match the four corners of the paper before changing cameras. Project feet and shadows with the model. |
+| Giltpip · cause and timing | `pruning-shears`, `reading-stops`, `star-flight`, `watering-can` | Solve two wrists from one tool. Hand playback back to the reader. Measure a landing in actual type. Sample the earlier spout position for water already in flight. |
+
+For [Giltpip](https://cdn.shaughv.com/motion#giltpip), select a pose and
+scrub backward over the change of contact. Story shows position on the source
+page. Time isolates a single gesture. [Trace the mechanics](https://cdn.shaughv.com/motion-and-interaction#giltpip)
+from the driving object to the part that responds. Remeasure both after
+layout changes. Preserve a complete painted pose until all its moving parts
+are ready. An interaction as small as a line following a selected item can
+use this approach.
 
 Use [Qork’s frame studies](https://cdn.shaughv.com/motion-and-interaction#qorkme)
 to inspect one depth at a time, scrub either side of the 960 ms seal and check

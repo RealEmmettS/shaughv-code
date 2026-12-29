@@ -1,5 +1,10 @@
 # Changelog
 
+## [3.1.0] - 2026-12-28
+
+### Added
+- Add 12 Giltpip studies to `shaughv-cdn`. Cover two-handed constraints, articulated tools, projected drawings, motion through masks, timed reading stops, measured typography and delayed water trajectories. Link the 45 working examples and preserve the existing design defaults.
+
 ## [3.0.0] - 2026-12-28
 
 ### Removed

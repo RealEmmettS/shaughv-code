@@ -1,9 +1,9 @@
 # Rigging, puppeteering and interaction
 
 Use the [live guide](https://cdn.shaughv.com/motion#inside-the-two-portfolios)
-and the [player](https://cdn.shaughv.com/motion#try-the-three-sites) to inspect
+and the [player](https://cdn.shaughv.com/motion#try-the-motion-player) to inspect
 the original material. These notes explain the mechanical and visual relationships
-from the three sites. The measurements describe these drawings. Remeasure for
+from four sites. The measurements describe these drawings. Remeasure for
 the destination. A subtle response to focus or a still page can suit the work.
 
 ## From artwork to a performance
@@ -66,6 +66,32 @@ A list can move its own rules in turn, a meter its needle, a record its label
 and grooves. Design each response around the subject. Keep the anchor still.
 Check focus, tap, early exit and rapid reentry. In a reading interface a short
 underline shift, slight icon turn or focus preview can be enough.
+
+### Giltpip
+
+Start with [the pear](https://cdn.shaughv.com/motion-studies#pear-handoff).
+Step from Carry to Catch. The receiving hand has a back layer for the palm
+and a front layer for the thumb. The fruit stays between them. A whole hand
+covers the jointed version until every part decodes. Commit the two textured
+halves together. For a different object, measure its silhouette at several
+angles before deciding how far the grips must separate.
+
+For a rigid tool, transform the two grips with the same rotation and translation.
+Subtract the rotated palm offset to find each wrist. Move the tool into the
+overlap of the two arms’ reach before solving either elbow. Keep each bend on
+its original side and subtract the inherited forearm turn from the desired
+palm angle. Check both handles, the blade crossing and the severed material
+one frame before and after release.
+
+For a reversible change of view, express the old landmark in screen pixels
+and then in the new parent’s coordinates. The cords, clipped leaf, paper and
+last star all depend on this. Recompute on resize and font load. Hand control
+back at the current pose when someone touches a slider or uses the keyboard.
+Use the [original site](https://giltpip.shaughv.com/) for the full journey
+and the [player](https://cdn.shaughv.com/motion#giltpip) for bounded passages.
+The examples start paused. Story measures page progress and Time isolates an
+idle action. The hoist has a fixed camera and the chart replaces a form with
+a legend. Only adopt techniques that serve the new subject and audience.
 
 ## Direct studies
 
@@ -402,3 +428,123 @@ The wider 404 composition uses the same letter mask. Each activation increments 
 **Another use.** For an empty search, pulse the outline of the missing object on request. Keep Clear filters and the query available at all times. Preserve the real error or empty state when the effect finishes.
 
 **Look closely.** Activate twice. The ring should restart without shifting the recovery links. Check the hint without motion, with WebGPU unavailable and with only a keyboard. The original route intentionally returns HTTP 404.
+
+### [Pear handoff](https://cdn.shaughv.com/motion-studies#pear-handoff)
+
+[Original site](https://giltpip.shaughv.com/?p=0.165) · Choose Carry, then Catch. Move slowly through Split. Try pulling the pear apart with the small slider in the painting.
+
+The receiving palm passes behind the same pear while the thumb comes forward. Both grips share the position, rotation and scale of the carried fruit. Once both textured halves are ready, the wrists move apart by the projected width of each turning face. The left half starts turning just before the right.
+
+**Another use.** When a ticket passes from a dispenser to a hand, keep one ticket visible. Draw the palm behind the paper and let the finger overlap its edge before moving it.
+
+**Look closely.** Reverse at 15.3% and again at 16.5%. Watch for a second outline, a missing thumb or a gap between palm and rind. The seed needs room before it falls.
+
+### [Burnished gold](https://cdn.shaughv.com/motion-studies#burnished-gold)
+
+[Original site](https://giltpip.shaughv.com/?p=0) · Play one polishing stroke. Drag Time back over the same patch of gold and compare the cloth, the elbow and the jug.
+
+The cloth traces a path over three patches cut from the gold. Their shine follows contact on both passes. The arm lengths come from the painting’s pixel scale, so the elbow can bend without stretching. Another figure tips a jug by subtracting the shoulder and elbow rotations from the intended pour angle.
+
+**Another use.** In a restoration story, let a brush reveal varnish only where the bristles have passed. Leave the highlight attached to the wood as the hand lifts.
+
+**Look closely.** Pause on the turn. The gold should stay on the fruit and the handle should stay in the hand. Check the shoulder behind the robe.
+
+### [Binding a graft](https://cdn.shaughv.com/motion-studies#binding-a-graft)
+
+[Original site](https://giltpip.shaughv.com/?p=0.061) · Compare the two loops at Grip and Tight. Scrub past Release and follow the leaves after the fingers let go.
+
+Each hand and the knot live in different drawings. Transform their anchors into screen pixels, then into the cord’s SVG. Draw the shadow and ridge on one curve. As the wrists pull apart, the two slack curves lose 35 and 43 units of sag, leaving three at full tension. The leaves rebound at different angles.
+
+**Another use.** For a tent configurator, connect the eyelet and stake through their actual transforms. Give the rope slack until the pole stands upright.
+
+**Look closely.** Resize from Wide to Phone. Both ends should stay attached through the wrist turn. The string disappears as the painted tails leave the knot.
+
+### [Picking the pear](https://cdn.shaughv.com/motion-studies#picking-the-pear)
+
+[Original site](https://giltpip.shaughv.com/?p=0.115) · Step from Load to Snap. Track the stem, then move backward until the thumb opens and the branch takes the weight again.
+
+The branch and fruit first rotate together around the fork. The fingers close as the twig bends 1.9°. At 53% of the picking passage the hand takes the load. The branch alone springs past rest, corrects twice and settles while the grip carries the pear away.
+
+**Another use.** For a magnetic charging plug, pull the cable taut before release. Let the loose cable recoil as the hand continues with the plug.
+
+**Look closely.** Look at the last frame before separation. The fingers should already hold the fruit. Only the empty branch should bounce back.
+
+### [Through the leaf](https://cdn.shaughv.com/motion-studies#through-the-leaf)
+
+[Original site](https://giltpip.shaughv.com/?p=0.189) · Follow the falling pip into Sprout. Stop at Window. Back up until the opening is exactly the size of the leaf.
+
+The seed drops on a quadratic path. A painted alpha mask reveals roots and stem, then four leaves unfold around separate pivots. The camera centers on a point inside one leaf. Its painted enlargement slows while the matching SVG outline keeps expanding to uncover the workshop behind it.
+
+**Another use.** On a map, move toward a station marker and use its outline to reveal a floor plan. Keep the entrance at the same point through the change of scale.
+
+**Look closely.** Test both viewport shapes. Check the tip of the leaf when the mask takes over, the farthest corner when it fills the screen and the seed on reverse.
+
+### [Workshop hoist](https://cdn.shaughv.com/motion-studies#workshop-hoist)
+
+[Original site](https://giltpip.shaughv.com/?p=0.278) · Play from Strike. Follow the rope from the wheel to the load as the gold gives way to ink. This view holds the camera still so you can see both ends.
+
+The scaffold, axle and architect share one 1,300 × 1,950 painting. Scale and center the crop once, then map the axle into that crop. Divide the length hauled by the wheel radius to get the rotation in radians. The load swings during travel and settles at either end. Separate patches of gold give way to the line drawing at different times.
+
+**Another use.** In a theatre program, tie the counterweight and pulley to the curtain’s actual travel. Let the last oscillation finish before the new act title appears.
+
+**Look closely.** Check that the rope stays tangent to the wheel, the axle stays on its bracket and the last gold patch clears the correct part of the drawing.
+
+### [Held drawing](https://cdn.shaughv.com/motion-studies#held-drawing)
+
+[Original site](https://giltpip.shaughv.com/?p=0.338) · Choose Lift. Track the lower hand as the sheet rises. Scrub through Match until the four corners fill the view.
+
+One hand raises the upper curl. The paper keeps its dimensions as it rolls. The second arm solves backward from the lower pinch. Project the four measured corners through the camera and map a 512-pixel square onto them. The enlarged print becomes visible before the margins pass out of frame.
+
+**Another use.** Move from a folded museum map to an interactive plan by matching its four printed corners before straightening the page.
+
+**Look closely.** Reverse through 36.7–37.7%. Compare the drawing’s fine lines in both layers. The wrist should follow the corner without stretching either edge.
+
+### [Tilting model](https://cdn.shaughv.com/motion-studies#tilting-model)
+
+[Original site](https://giltpip.shaughv.com/?p=0.484) · Choose Tilt. Drag across the model or use the angle slider to move between 32° and 90°. Watch the two miniature workers.
+
+The base is a projected plane, the fruit is a textured mesh and the workers stand at measured points on the floor. One camera projects all three. The painted figures hold their engraved poses until the pencil marks clear. The slider and a captured pointer then control the same camera pitch.
+
+**Another use.** In a stage plan, turn an overhead seating chart into a view from the balcony. Project the row labels from their seats so they stay attached.
+
+**Look closely.** Drag away from the model while pressed. The angle control should agree when you release. Check the feet, leaf, shadow and bucket at both limits.
+
+### [Pruning shears](https://cdn.shaughv.com/motion-studies#pruning-shears)
+
+[Original site](https://giltpip.shaughv.com/?p=0.5533) · Go one step either side of Cut. Follow the severed sprig through the wipe to the right branch of the incoming canopy.
+
+Two blades turn around one pin. Move the pin within both arms’ reach before solving the wrists. The sprig releases when the edges cross the fibre, 46.2% through the pruning passage. During the wipe a copy of that same crop travels above both masks. Its contact sends a delayed response through the leaves and fruit.
+
+**Another use.** For fabric scissors, solve both handles from the screw. Let the offcut curl away only where the two cutting edges have met.
+
+**Look closely.** At Cut inspect both grips. At Brush look for one sprig at the original scale, then a small reaction on the next branch. Reverse to check the join.
+
+### [Reading stops](https://cdn.shaughv.com/motion-studies#reading-stops)
+
+[Original site](https://giltpip.shaughv.com/?p=0.643) · Choose First and press Play. Use a question arrow during the hold, then resume. Watch the line from the fruit to the selected card.
+
+Play Naturally uses a timed curve through the same positions as native scrolling. On the original site each question repeats its position for 4.2 seconds with zero speed at the hold. Elsewhere the harmonic mean of adjacent speeds eases the journey. Only the nearest card stays available to assistive technology. Its moving corner and the swinging fruit determine the line and the bead’s path.
+
+**Another use.** In a narrated gallery tour, pause on a caption and let the reader take over. Preserve the remaining reading time if the reader pauses without moving.
+
+**Look closely.** Interrupt during a hold. Only the active card should be available. Try the arrows at both ends and compare the single-card phone composition with Wide.
+
+### [Star flight](https://cdn.shaughv.com/motion-studies#star-flight)
+
+[Original site](https://giltpip.shaughv.com/?p=0.937) · Begin at Point. Follow the astronomer’s wrist up the chart, then trace the last light around the final p. The study replaces the application form with a key to the stars.
+
+Map a chart point back into the astronomer’s arm coordinates to aim the wrist. As the gesture ends, eight lights cross both masks on one screen layer. Five land on fruit stems, two on opposite frame corners and one on the measured period. Sample each arc slightly earlier twice to draw a tapered tail that also works in reverse.
+
+**Another use.** In a results view, let a small set of map points resolve into the matching chart marks. Measure their destinations after the type settles.
+
+**Look closely.** Try both widths and reverse at the last letter. The dot should meet the actual punctuation. Check that a light follows the turning highlight after it reaches a stem.
+
+### [Watering can](https://cdn.shaughv.com/motion-studies#watering-can)
+
+[Original site](https://giltpip.shaughv.com/?p=1) · Press Play. Watch both wrists as the can tips. Drag Time toward Tail to see the last water land after the spout rises.
+
+Both grips follow one rigid can, which tips up to 26°. Four jets start at the moving rose, the pierced cap on the spout. Across 24 intervals the painter looks back as far as 850 ms to find the pose that launched each part of the stream. A quadratic drop brings it to the foot of the tree. The other gardener’s thumb and spring respond to the moving blade.
+
+**Another use.** For a kettle pouring into a cup, sample the earlier spout pose along the stream. The last drops should keep falling after the kettle straightens.
+
+**Look closely.** Compare the beginning and end of the pour at the spout. A gap should open at the top while the tail still reaches the ground. Check both grips and the opposite thumb.
