@@ -50,9 +50,20 @@ Use the project’s tokens or follow `usage.documentation.palettes` and
 `palette_catalog`. Resolve the chosen roles in `colors` and attribution in
 `sources`. Scope copied CSS to the intended surface. Keep text and background,
 action and label, and selection pairs together. Check links, muted text,
-focus, hover and selection on the final backgrounds in every theme. Start
-with `--shaughv-white` (ivory, `#FAF8F3`) where white is needed. True white
-may fit contrast, artwork or print. A motion color alone enables no effect.
+focus, hover and selection on the final backgrounds in every theme. A motion
+color alone enables no effect.
+
+Apply the [light color standard](https://cdn.shaughv.com/quickstart#design-white)
+to every product using the CDN. Never author pure white in any notation,
+including translucent overlays, icons, light text on dark backgrounds or
+loading states. Keep the brightest neutral at or below `#FCFAF6` with a hint
+of beige. Use Ivory (`--shaughv-white`, `#FAF8F3`) for the default canvas
+and `--shaughv-light-surface` (`#FCFAF6`) for raised surfaces. For Soft Beige,
+pair `--shaughv-beige` (`#F1EBE1`) with `--shaughv-beige-surface` (`#F7F3EB`).
+Map the same values to native theme tokens. Carry warmth through dialogs,
+fields and menus. Use charcoal or olive text and deepen the ink if needed.
+Check at least 4.5:1 for ordinary text and 3:1 for large text, focus indicators
+and essential control boundaries. Preserve user-selected system colors.
 
 ### Choose the right mark
 

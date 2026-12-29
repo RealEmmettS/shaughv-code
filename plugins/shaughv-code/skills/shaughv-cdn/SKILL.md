@@ -63,6 +63,12 @@ and anything unverified. Never claim a visual check based on code alone.
 
 ## Use the shared identity
 
+- Every product using the CDN, including native apps and websites, follows
+  `usage.site_defaults.design_white`. Never use pure white (`#FFFFFF` or any
+  equivalent) for UI in any theme. The brightest neutral is `#FCFAF6`.
+  Keep light screens subtly beige. Start with Ivory `#FAF8F3` or use Soft Beige
+  `#F1EBE1` for a warmer canvas. Check contrast in every state and respect
+  system forced colors.
 - For a site, read [design and implementation](references/site-design.md) and
   `usage.site_defaults` before building. Check `fonts.all.defaults`, the
   [font guidance](references/fonts.md), palettes, licenses and `usage.components`.

@@ -1,5 +1,10 @@
 # Changelog
 
+## [3.2.0] - 2026-12-29
+
+### Changed
+- Apply the CDN off-white ceiling to every product using `shaughv-cdn`. Document Ivory and Soft Beige surface tokens, contrast checks and an ivory wordmark on dark backgrounds.
+
 ## [3.1.0] - 2026-12-28
 
 ### Added

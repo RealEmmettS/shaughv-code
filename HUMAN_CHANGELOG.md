@@ -1,5 +1,10 @@
 # Human Changelog
 
+## Softer light screens
+
+### Improved
+- Websites and apps now use a hint of beige wherever the interface needs white. Choose Ivory for a lighter page or Soft Beige for a warmer one, with clear text and controls in both.
+
 ## Inside the Giltpip illustrations
 
 ### Added
